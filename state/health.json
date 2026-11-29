@@ -344,11 +344,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-11-29T17:49:01Z",
+  "last_attempt": "2026-11-29T17:58:16Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T17:49:01Z",
+  "last_error_at": "2026-11-29T17:58:16Z",
   "last_status": "403",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO",
@@ -871,10 +871,10 @@
   "site": "https://www.bertverbeek.nl"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 40,
-  "last_attempt": "2026-11-29T17:49:01Z",
+  "consecutive_failures": 41,
+  "last_attempt": "2026-11-29T17:58:16Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T17:49:01Z",
+  "last_error_at": "2026-11-29T17:58:16Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
