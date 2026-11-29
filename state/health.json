@@ -226,6 +226,15 @@
   "newest_item": "2026-11-17",
   "site": "http://www.theworkbench.blog/"
  },
+ "https://dynamicslifestyle.wordpress.com/feed/": {
+  "consecutive_failures": 0,
+  "item_count": 20,
+  "last_status": "ok",
+  "last_success": "2026-11-29",
+  "name": "365 BC UG Egypt",
+  "newest_item": "2024-09-05",
+  "site": "https://dynamicslifestyle.wordpress.com"
+ },
  "https://dynamicspowerplay.com/feed/": {
   "consecutive_failures": 0,
   "item_count": 10,
@@ -346,11 +355,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "item_count": 20,
-  "last_attempt": "2026-11-29T21:03:21Z",
+  "last_attempt": "2026-11-29T21:09:25Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T21:03:21Z",
+  "last_error_at": "2026-11-29T21:09:25Z",
   "last_status": "403",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO",
