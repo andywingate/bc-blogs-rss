@@ -126,12 +126,11 @@
   "site": "https://blog.wingate365.com/"
  },
  "https://businesscentralgeek.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-11-29T15:37:59Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='businesscentralgeek.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-11-29T15:37:59Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-11-29",
   "name": "Business Central Geek",
   "newest_item": "2024-06-27",
@@ -345,11 +344,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-11-29T15:39:10Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T15:16:00Z",
-  "last_status": "ok",
+  "last_error_at": "2026-11-29T15:39:10Z",
+  "last_status": "403",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -871,10 +871,10 @@
   "site": "https://www.bertverbeek.nl"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 24,
-  "last_attempt": "2026-11-29T15:37:59Z",
+  "consecutive_failures": 25,
+  "last_attempt": "2026-11-29T15:39:10Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T15:37:59Z",
+  "last_error_at": "2026-11-29T15:39:10Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
@@ -897,11 +897,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
+  "last_attempt": "2026-11-29T15:39:10Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-11-29T15:12:26Z",
-  "last_status": "ok",
+  "last_error_at": "2026-11-29T15:39:10Z",
+  "last_status": "415",
   "last_success": "2026-11-29",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
