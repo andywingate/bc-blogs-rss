@@ -1,0 +1,325 @@
+#!/usr/bin/env python3
+"""Post new feed items to WhatsApp groups via the 360messenger API.
+Replaces the Make.com scenarios (RSS watch -> data store check -> send -> store).
+
+Runs at the end of every aggregator run (aggregate.py calls run()). What it
+does is set by the WHATSAPP_MODE environment variable (a GitHub repo variable):
+
+  off      do nothing
+  dry-run  (default) behave exactly like live, but don't call the API; what
+           "would have been sent" is recorded in its own log (sent-dryrun.json)
+  test     send to the BC Bot Test group only (WA_GROUP_TEST); own sent log
+  live     send to each feed's real group, for feeds with whatsapp.post: true
+
+Secrets (GitHub Actions secrets, never in the repo):
+  MESSENGER360_API_KEY   360messenger API key
+  WA_GROUP_TEST          BC Bot Test group id
+  WA_GROUP_BLOGS / WA_GROUP_LEARN / WA_GROUP_GITHUB   (names set in feeds.yaml)
+
+Sent logs: state/sent.json (live), sent-test.json (test), sent-dryrun.json:
+  {output: {guid: {"at": iso, "id": message id | null, "how": "sent"|"dry-run"|"baseline"|"make"|"too-old"}}}
+A feed's first live/test run records everything already in it as "baseline",
+so switching on never floods a group; after that only new items are posted.
+
+CLI (needs MESSENGER360_API_KEY in the environment):
+  python aggregator/notify.py --list-groups
+  python aggregator/notify.py --send-latest 3 --output blogs   # to the TEST group only
+  python aggregator/notify.py --seed-from-make keys.txt --output blogs
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+API = "https://api.360messenger.com"
+MODES = ("off", "dry-run", "test", "live")
+ALERT_AFTER_FAILED_RUNS = 3
+ALERT_TITLE = "WhatsApp posting is failing"
+
+
+def now_utc() -> datetime:
+    return datetime.now(timezone.utc).replace(microsecond=0)
+
+
+def iso(dt: datetime) -> str:
+    return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_iso(s: str) -> datetime:
+    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def save(path: Path, data: dict) -> None:
+    text = json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8", newline="\n")
+
+
+# --------------------------------------------------------------------------
+# 360messenger API
+# --------------------------------------------------------------------------
+
+class SendError(Exception):
+    pass
+
+
+def api_key() -> str:
+    key = os.environ.get("MESSENGER360_API_KEY", "").strip()
+    if not key:
+        raise SendError("MESSENGER360_API_KEY is not set")
+    return key
+
+
+def send_group(group_id: str, text: str, link_preview: bool) -> str | None:
+    """Send a text message to a group; returns the message id if the API gives one."""
+    resp = requests.post(
+        f"{API}/v2/sendGroup",
+        headers={"Authorization": f"Bearer {api_key()}", "Content-Type": "application/json"},
+        json={"groupId": group_id, "type": "text", "text": text, "options": {"linkPreview": link_preview}},
+        timeout=30,
+    )
+    try:
+        body = resp.json()
+    except ValueError:
+        body = {}
+    if resp.status_code >= 300 or body.get("success") is False:
+        detail = body.get("error") or body.get("message") or resp.text[:200]
+        raise SendError(f"HTTP {resp.status_code}: {detail}")
+    data = body.get("data") or body.get("result") or {}
+    return (data.get("id") or data.get("messageId")) if isinstance(data, dict) else None
+
+
+def list_groups() -> list[dict]:
+    resp = requests.get(f"{API}/v2/groupChat/getGroupList",
+                        headers={"Authorization": f"Bearer {api_key()}"}, timeout=30)
+    resp.raise_for_status()
+    return (resp.json().get("data") or {}).get("groups", [])
+
+
+# --------------------------------------------------------------------------
+# Posting
+# --------------------------------------------------------------------------
+
+def message_text(item: dict) -> str:
+    return f"{item['title']} {item['link']}"  # same format as the Make scenarios
+
+
+def run(config: dict, published: dict[str, list[dict]], now: datetime | None = None) -> str:
+    """Called by aggregate.py after the feeds are built. Returns a markdown summary."""
+    now = now or now_utc()
+    mode = os.environ.get("WHATSAPP_MODE", "dry-run").strip().lower() or "dry-run"
+    if mode not in MODES:
+        return f"\n## WhatsApp\n\nUnknown WHATSAPP_MODE '{mode}', nothing sent.\n"
+    if mode == "off":
+        return ""
+    settings = config["settings"].get("whatsapp", {})
+    max_per_run = settings.get("max_per_run", 10)
+    delay = settings.get("delay_seconds", 3)
+    max_age = timedelta(days=settings.get("max_post_age_days", 3))
+    log_path = STATE / {"live": "sent.json", "test": "sent-test.json", "dry-run": "sent-dryrun.json"}[mode]
+    log = load(log_path)
+    meta = log.setdefault("_meta", {})
+    lines = [f"\n## WhatsApp ({mode})\n"]
+    errors: list[str] = []
+
+    for key, out in config["outputs"].items():
+        wa = out.get("whatsapp")
+        if not wa or out.get("publish", True) is False:
+            continue
+        if mode == "live" and not wa.get("post", False):
+            lines.append(f"- **{key}**: not switched on (`whatsapp.post: false`)")
+            continue
+        group_env = "WA_GROUP_TEST" if mode == "test" else wa["group_secret"]
+        group_id = os.environ.get(group_env, "").strip()
+        out_log = log.setdefault(key, {})
+        items = sorted(published.get(key, []), key=lambda m: (m["date"], m["guid"]))  # oldest first
+
+        if not out_log:  # first run for this feed: don't flood the group with the backlog
+            for it in items:
+                out_log[it["guid"]] = {"at": iso(now), "id": None, "how": "baseline"}
+            lines.append(f"- **{key}**: first run, {len(items)} existing item(s) marked as already sent; "
+                         "new items post from now on")
+            continue
+
+        pending = [it for it in items if it["guid"] not in out_log]
+        too_old = [it for it in pending if now - parse_iso(it["date"]) > max_age]
+        pending = [it for it in pending if it not in too_old]
+        for it in too_old:  # e.g. the backlog of a newly added source
+            out_log[it["guid"]] = {"at": iso(now), "id": None, "how": "too-old"}
+        batch = pending[:max_per_run]
+
+        if mode == "dry-run":
+            for it in batch:
+                out_log[it["guid"]] = {"at": iso(now), "id": None, "how": "dry-run"}
+            lines.append(f"- **{key}**: would have sent {len(batch)}"
+                         + (f", {len(pending) - len(batch)} waiting" if len(pending) > len(batch) else "")
+                         + (f", skipped {len(too_old)} older than {max_age.days} days" if too_old else ""))
+            lines += [f"  - {message_text(it)}" for it in batch]
+        elif batch and not group_id:
+            errors.append(f"{key}: secret {group_env} is not set")
+            continue
+        sent = 0
+        for i, it in enumerate(batch if mode != "dry-run" else []):
+            if i:
+                time.sleep(delay)
+            try:
+                msg_id = send_group(group_id, message_text(it), wa.get("link_preview", True))
+            except (SendError, requests.RequestException) as exc:
+                errors.append(f"{key}: {exc}")
+                break  # keep the rest for the next run
+            out_log[it["guid"]] = {"at": iso(now), "id": msg_id, "how": "sent"}
+            save(log_path, log)  # record each send at once, so a crash can't cause a repost
+            sent += 1
+        if mode != "dry-run":
+            lines.append(f"- **{key}**: sent {sent}" + (f", {len(pending) - sent} waiting" if len(pending) > sent else ""))
+
+        # Keep the log small: forget entries for items long gone from the feed.
+        live_guids = {it["guid"] for it in published.get(key, [])}
+        cutoff = iso(now - timedelta(days=60))
+        log[key] = {g: r for g, r in out_log.items() if g in live_guids or r["at"] >= cutoff}
+
+    meta["failed_runs"] = meta.get("failed_runs", 0) + 1 if errors else 0
+    if errors:
+        meta["last_error"] = "; ".join(errors)[:500]
+        meta["last_error_at"] = iso(now)
+    save(log_path, log)
+    if mode != "dry-run":
+        manage_alert(errors, meta, mode)
+    if errors:
+        lines += ["", "**Errors:**"] + [f"- {e}" for e in errors]
+    return "\n".join(lines) + "\n"
+
+
+# --------------------------------------------------------------------------
+# Alerts: open a GitHub issue after repeated failures, close it on recovery
+# --------------------------------------------------------------------------
+
+def manage_alert(errors: list[str], meta: dict, mode: str) -> None:
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not token or not repo:
+        return
+    gh = requests.Session()
+    gh.headers.update({"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+    try:
+        found = gh.get(f"https://api.github.com/repos/{repo}/issues",
+                       params={"state": "open", "labels": "whatsapp-alert"}, timeout=20).json()
+        open_issue = next((i for i in found if isinstance(i, dict) and i.get("title") == ALERT_TITLE), None)
+        if errors and meta["failed_runs"] >= ALERT_AFTER_FAILED_RUNS and not open_issue:
+            gh.post(f"https://api.github.com/repos/{repo}/issues", timeout=20, json={
+                "title": ALERT_TITLE, "labels": ["whatsapp-alert"],
+                "body": f"WhatsApp posting ({mode}) has failed {meta['failed_runs']} runs in a row.\n\n"
+                        f"Last error: `{meta.get('last_error', '')}`\n\n"
+                        "Check the 360messenger API key, the group ids and that the WhatsApp session is "
+                        "connected. Unsent items are kept and will go out once it works again. "
+                        "This issue closes itself when posting recovers."})
+        elif not errors and open_issue:
+            gh.post(f"https://api.github.com/repos/{repo}/issues/{open_issue['number']}/comments", timeout=20,
+                    json={"body": "Posting is working again."})
+            gh.patch(f"https://api.github.com/repos/{repo}/issues/{open_issue['number']}", timeout=20,
+                     json={"state": "closed"})
+    except requests.RequestException:
+        pass  # alerting must never break the run
+
+
+# --------------------------------------------------------------------------
+# Cutover: seed the sent log from a Make data store export
+# --------------------------------------------------------------------------
+
+def _norm_link(link: str) -> str:
+    import re
+    s = re.sub(r"^https?://", "", link.strip().lower())
+    return re.sub(r"^www\.", "", s).rstrip("/")
+
+
+def _norm_title(title: str) -> str:
+    import re
+    return re.sub(r"\s+", " ", title.strip().lower())
+
+
+def make_key(item: dict, output: str) -> str:
+    """The key the Make scenario stored for this item (see the handover doc)."""
+    link_md5 = hashlib.md5(_norm_link(item["link"]).encode()).hexdigest()
+    if output == "github":
+        return link_md5
+    if output == "learn":
+        return link_md5  # Make adds "-<updated>"; we match on the link part only
+    return link_md5 + "-" + hashlib.md5(_norm_title(item["title"]).encode()).hexdigest()
+
+
+def seed_from_make(output: str, keys_file: str, published: list[dict], log_path: Path) -> str:
+    keys = {k.strip() for k in Path(keys_file).read_text(encoding="utf-8").split() if k.strip()}
+    if output == "learn":
+        keys = {k.split("-")[0] for k in keys}
+    log = load(log_path)
+    out_log = log.setdefault(output, {})
+    stamp = iso(now_utc())
+    marked = unmatched = 0
+    for it in published:
+        if make_key(it, output) in keys:
+            out_log.setdefault(it["guid"], {"at": stamp, "id": None, "how": "make"})
+            marked += 1
+        else:
+            unmatched += 1
+    save(log_path, log)
+    return (f"{output}: {marked} item(s) marked as already sent by Make; "
+            f"{unmatched} not in Make's store will be posted on the next live run")
+
+
+def _published_from_xml(output: str) -> list[dict]:
+    import xml.etree.ElementTree as ET
+    root = ET.parse(ROOT / "docs" / f"{output}.xml").getroot()
+    from email.utils import parsedate_to_datetime
+    return [{"guid": i.findtext("guid"), "title": i.findtext("title"), "link": i.findtext("link"),
+             "date": iso(parsedate_to_datetime(i.findtext("pubDate")).astimezone(timezone.utc))}
+            for i in root.findall("channel/item")]
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--list-groups", action="store_true", help="print the groups this 360messenger account is in")
+    ap.add_argument("--send-latest", type=int, metavar="N", help="send the N newest items to the TEST group")
+    ap.add_argument("--seed-from-make", metavar="KEYS_FILE", help="mark items Make already sent (one key per line)")
+    ap.add_argument("--output", default="blogs")
+    args = ap.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
+    if args.list_groups:
+        for g in list_groups():
+            print(f"{g.get('id', '')}\t{g.get('name', '')}")  # use the id exactly as shown
+        return 0
+    if args.send_latest:
+        group = os.environ.get("WA_GROUP_TEST", "").strip()
+        if not group:
+            print("WA_GROUP_TEST is not set; refusing to send (test sends only go to the test group).")
+            return 1
+        items = _published_from_xml(args.output)[: args.send_latest]
+        for i, it in enumerate(reversed(items)):
+            if i:
+                time.sleep(3)
+            msg_id = send_group(group, message_text(it), True)
+            print(f"sent to test group: {message_text(it)} (id {msg_id})")
+        return 0
+    if args.seed_from_make:
+        print(seed_from_make(args.output, args.seed_from_make, _published_from_xml(args.output), STATE / "sent.json"))
+        return 0
+    ap.print_help()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

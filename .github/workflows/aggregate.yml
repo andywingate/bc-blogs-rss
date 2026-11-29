@@ -2,11 +2,16 @@ name: Aggregate feeds
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 min, off the hour
+    - cron: "3-59/10 * * * *"   # every 10 min (:03, :13, ...), off the hour
   workflow_dispatch:
+    inputs:
+      send_latest_to_test:
+        description: "Also send the N newest blog posts to the BC Bot Test group (0 = no)"
+        default: "0"
 
 permissions:
   contents: write
+  issues: write   # WhatsApp failure alerts
 
 concurrency:
   group: aggregate
@@ -16,6 +21,16 @@ jobs:
   aggregate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # WhatsApp posting (aggregator/notify.py). Mode: repo variable WHATSAPP_MODE
+      # = off | dry-run (default) | test | live. Key and group ids are secrets.
+      WHATSAPP_MODE: ${{ vars.WHATSAPP_MODE || 'dry-run' }}
+      MESSENGER360_API_KEY: ${{ secrets.MESSENGER360_API_KEY }}
+      WA_GROUP_TEST: ${{ secrets.WA_GROUP_TEST }}
+      WA_GROUP_BLOGS: ${{ secrets.WA_GROUP_BLOGS }}
+      WA_GROUP_LEARN: ${{ secrets.WA_GROUP_LEARN }}
+      WA_GROUP_GITHUB: ${{ secrets.WA_GROUP_GITHUB }}
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,8 +51,14 @@ jobs:
           key: fetch-cache-${{ github.run_id }}
           restore-keys: fetch-cache-
 
-      - name: Aggregate
+      - name: Aggregate (and post to WhatsApp)
         run: python aggregator/aggregate.py
+
+      - name: Send latest to test group
+        if: github.event_name == 'workflow_dispatch' && inputs.send_latest_to_test != '0'
+        env:
+          N: ${{ inputs.send_latest_to_test }}
+        run: python aggregator/notify.py --send-latest "$N" --output blogs
 
       - name: Save fetch cache
         if: always()
@@ -47,17 +68,18 @@ jobs:
           key: fetch-cache-${{ github.run_id }}
 
       - name: Commit outputs and state
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs history state/seen.json state/health.json state/report.md
+          git add docs history state   # state/cache.json is gitignored
           if git diff --cached --quiet; then
             echo "No changes."
           else
             git commit -m "Update feeds"
             # feeds.yaml may have been changed meanwhile (feed requests); the
-            # bot only touches docs/ and state/, so a rebase is always clean.
-            for i in 1 2 3; do
+            # bot only touches docs/, history/ and state/, so a rebase is clean.
+            for i in 1 2 3 4 5; do
               git pull --rebase && git push && exit 0
               sleep 5
             done

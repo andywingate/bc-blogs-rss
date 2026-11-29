@@ -59,6 +59,38 @@ and paste the output into `settings.whatsapp_invite` in `feeds.yaml`.
 
 Preview the site locally with `python -m http.server 8765 --directory docs`.
 
+## WhatsApp posting (replaces Make)
+
+Every run (every 10 minutes, around the clock) ends by posting new items to the WhatsApp
+groups through the [360messenger API](https://developer.360messenger.com/)
+([`aggregator/notify.py`](aggregator/notify.py)). Each message is `title link`, as before.
+
+- **Mode**: repo variable `WHATSAPP_MODE` (Settings → Secrets and variables → Actions →
+  Variables): `off`, `dry-run` (default: records what it *would* send in
+  `state/sent-dryrun.json`, calls nothing), `test` (everything goes to the BC Bot Test group
+  only) or `live`.
+- **Per feed**: `whatsapp.post: true` in `feeds.yaml` switches a feed on for live mode, so the
+  groups can move over one at a time. `link_preview` is set per feed.
+- **Secrets**: `MESSENGER360_API_KEY`, `WA_GROUP_TEST`, `WA_GROUP_BLOGS`, `WA_GROUP_LEARN`,
+  `WA_GROUP_GITHUB`. Never in the repo.
+- **No duplicates**: sent items are recorded by GUID in `state/sent.json` (`sent-test.json` in
+  test mode), saved after each message. The first run for a feed marks everything already in it
+  as sent, so switching on never floods a group. Items older than 3 days are never posted
+  (e.g. a new source's backlog). At most 10 per feed per run; the rest go 10 minutes later.
+- **Alerts**: after 3 failed runs in a row the Action opens a "WhatsApp posting is failing"
+  issue, and closes it when posting recovers. Unsent items wait and go out once it works.
+
+Tools (run locally with the API key in the environment):
+
+```
+python aggregator/notify.py --list-groups                    # find the group ids
+python aggregator/notify.py --send-latest 3 --output blogs   # test group only
+python aggregator/notify.py --seed-from-make keys.txt --output blogs   # cutover
+```
+
+The Action can also send the newest N blog posts to the test group: Actions → Aggregate
+feeds → Run workflow → "send_latest_to_test".
+
 ## Suggesting a new blog
 
 Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.yml)** form.

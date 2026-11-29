@@ -13,6 +13,12 @@ settings:
   max_workers: 8
   auto_skip_after_failures: 48   # ~1 day at 30-min runs; skipped sources retry once a day
   description_chars: 300
+  # WhatsApp posting via 360messenger (aggregator/notify.py). The mode is the
+  # WHATSAPP_MODE repo variable: off | dry-run (default) | test | live.
+  whatsapp:
+    max_per_run: 10          # per feed; the rest go 10 minutes later
+    delay_seconds: 3         # between messages
+    max_post_age_days: 3     # never post items older than this (e.g. a new source's backlog)
   # WhatsApp community invite, encoded so it isn't in plain text in the repo or
   # page source. To change it:
   #   python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
@@ -29,6 +35,10 @@ outputs:
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title
+    whatsapp:
+      post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
+      group_secret: WA_GROUP_BLOGS  # GitHub secret holding the group id
+      link_preview: true
     sources:
       - name: "Wingate365"
         url: "https://blog.wingate365.com/index.xml"
@@ -502,6 +512,10 @@ outputs:
     max_items: 300
     max_age_days: 21
     dedupe: link_and_updated
+    whatsapp:
+      post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
+      group_secret: WA_GROUP_LEARN  # GitHub secret holding the group id
+      link_preview: false
     sources:
       - name: "Microsoft Learn - in dynamics365-bc-app"
         url: "https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us"
@@ -521,6 +535,10 @@ outputs:
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title
+    whatsapp:
+      post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
+      group_secret: WA_GROUP_GITHUB  # GitHub secret holding the group id
+      link_preview: false
     sources:
       - name: "Recent Commits to alguidelines:main"
         url: "https://github.com/microsoft/alguidelines/commits/main.atom"
