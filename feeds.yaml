@@ -385,6 +385,10 @@ outputs:
         url: "https://www.wanamics.fr/feed/"
         group: "Requested"
         note: "Added 2026-11-29 via issue #8"
+      - name: "365 BC UG Egypt"
+        url: "https://dynamicslifestyle.wordpress.com/feed/"
+        group: "Requested"
+        note: "Added 2026-11-29 via issue #10"
 
   learn:
     title: "D365 BC Learn Updates"
