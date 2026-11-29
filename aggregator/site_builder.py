@@ -30,6 +30,74 @@ def safe_url(u: str | None) -> str:
     return u if u.lower().startswith(("http://", "https://")) else ""
 
 
+# --------------------------------------------------------------------------
+# WhatsApp invite: kept out of plain text (repo and page source) so scrapers
+# don't pick it up. Not security, just a step bots won't take.
+#   python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
+# then paste the output into feeds.yaml settings.whatsapp_invite.
+# --------------------------------------------------------------------------
+
+_KEY = b"d365bc-feeds"
+
+
+def obfuscate(text: str) -> str:
+    import base64
+    raw = text.encode("utf-8")
+    return base64.b64encode(bytes(c ^ _KEY[i % len(_KEY)] for i, c in enumerate(raw))).decode()
+
+
+def deobfuscate(blob: str) -> str:
+    import base64
+    raw = base64.b64decode(blob)
+    return bytes(c ^ _KEY[i % len(_KEY)] for i, c in enumerate(raw)).decode("utf-8")
+
+
+def qr_svg(link: str) -> str:
+    import io
+    import segno
+    buf = io.BytesIO()
+    segno.make(link, error="m").save(buf, kind="svg", scale=6, border=2, dark="#0f1e2a", light="#ffffff",
+                                     xmldecl=False, svgns=True, nl=False)
+    return buf.getvalue().decode("utf-8")
+
+
+def join_page(invite_blob: str) -> str:
+    link = deobfuscate(invite_blob)
+    payload = obfuscate(json.dumps({"link": link, "qr": qr_svg(link)}))
+    body = f"""
+<p class="crumb"><a href="./">← All feeds</a></p>
+<h1>Join the WhatsApp community</h1>
+<p class="lede">New Business Central posts from these feeds, posted to WhatsApp as they're published. The community has three groups:</p>
+<ul class="groups">
+  <li><strong>D365 Business Central</strong><span>Community blogs, videos, podcasts and newsletters (<a href="blogs.html">D365 BC Blogs</a>)</span></li>
+  <li><strong>MS Learn Updates</strong><span>New and updated Business Central pages on Microsoft Learn (<a href="learn.html">D365 BC Learn Updates</a>)</span></li>
+  <li><strong>Recent Commits</strong><span>Commits to Microsoft's BC repos on GitHub (<a href="github.html">D365 BC Repo Commits</a>)</span></li>
+</ul>
+
+<div class="join" data-invite="{e(payload)}">
+  <form class="join-step" id="join-form">
+    <label for="join-answer">Quick question first: what does BC stand for in D365 BC?</label>
+    <div class="join-row">
+      <input id="join-answer" name="answer" type="text" autocomplete="off" required>
+      <button class="button" type="submit">Continue</button>
+    </div>
+  </form>
+  <div class="join-step" id="join-result" hidden>
+    <p class="join-thanks">Thanks! Scan the code with your phone's camera, or tap the button on your phone.</p>
+    <div class="join-grid">
+      <div class="qr" id="join-qr" role="img" aria-label="QR code for the WhatsApp community invite"></div>
+      <div>
+        <p><a class="button" id="join-link" href="#" rel="noopener">Open the WhatsApp invite</a></p>
+        <p class="note">Once you're in the community, join whichever groups you want.</p>
+      </div>
+    </div>
+  </div>
+  <noscript><p class="note">This page needs JavaScript to show the invite.</p></noscript>
+</div>
+"""
+    return body
+
+
 PROXY_HOSTS = ("rss.app", "feeds.feedburner.com", "feeds.buzzsprout.com", "www.youtube.com", "zapier.com")
 
 
@@ -90,7 +158,8 @@ def page(title: str, body: str, description: str = "") -> str:
 <header class="site-header"><div class="wrap">
   <a class="brand" href="./">D365 BC <span class="brand-accent">Feeds</span></a>
   <nav><a href="blogs.html">Blogs</a><a href="learn.html">Learn</a><a href="github.html">GitHub</a>
-  <a href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a></nav>
+  <a href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a>
+  <a href="join.html">Join on WhatsApp</a></nav>
 </div></header>
 <main class="wrap">
 {body}
@@ -345,6 +414,11 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
   {item_list(published.get('blogs', []), blogs_names, 12)}
 </section>
 <section class="suggest">
+  <h2>Get new posts on WhatsApp</h2>
+  <p>Every new post in these feeds goes out to the D365 Business Central WhatsApp community, with separate groups for blogs, Microsoft Learn updates and GitHub commits.</p>
+  <p><a class="button" href="join.html">Join the community</a></p>
+</section>
+<section class="suggest">
   <h2>Know a blog we're missing?</h2>
   <p>Suggest it with a GitHub issue. A bot checks the feed straight away, then a maintainer approves it.</p>
   <p><a class="button" href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a></p>
@@ -352,5 +426,20 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
 """
     write_if_changed(DOCS / "index.html", page("D365 BC Feeds", home,
                                                "Merged RSS feeds of Dynamics 365 Business Central blogs, Learn updates and GitHub commits."))
+    if settings.get("whatsapp_invite"):
+        write_if_changed(DOCS / "join.html", page("Join the WhatsApp community · D365 BC Feeds",
+                                                  join_page(settings["whatsapp_invite"]),
+                                                  "Join the D365 Business Central WhatsApp community."))
     for f in ASSETS.iterdir():
         write_if_changed(DOCS / "assets" / f.name, f.read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser(description="Site helpers")
+    ap.add_argument("--encode-invite", metavar="URL", help="print the encoded form of a WhatsApp invite link for feeds.yaml")
+    a = ap.parse_args()
+    if a.encode_invite:
+        print(obfuscate(a.encode_invite.strip()))
+    else:
+        ap.print_help()

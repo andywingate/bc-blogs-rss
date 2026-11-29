@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 128 sources in 7.3s.
+Fetched 128 sources in 20.3s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 100 | 119/121 |
+| blogs | 100 | 120/121 |
 | learn | 183 | 2/2 |
 | github | 7 | 5/5 |
 
@@ -12,8 +12,7 @@ Fetched 128 sources in 7.3s.
 
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
-| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 18 | HTTP 403 | never |
-| [fajdiga.info](https://www.fajdiga.info/feed/) | 1 | HTTP 415 | 2026-11-29 |
+| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 20 | HTTP 403 | never |
 
 ## Sources returning no items
 

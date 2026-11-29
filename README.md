@@ -46,6 +46,17 @@ source feed URL, post date, first-seen time, title and link. It's never pruned. 
 started on 29 Nov 2026 by recording every post still in each source's feed that day, so
 the months before that are incomplete.
 
+**Join page.** `join.html` replaces the old MS Form: it asks "What does BC stand for in
+D365 BC?" (any answer is accepted; it's only a step bots won't take) and then shows the
+WhatsApp community QR code and invite link. The invite is kept encoded, never in plain text
+in the repo or the page source. To change it:
+
+```
+python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
+```
+
+and paste the output into `settings.whatsapp_invite` in `feeds.yaml`.
+
 Preview the site locally with `python -m http.server 8765 --directory docs`.
 
 ## Suggesting a new blog

@@ -11,6 +11,10 @@ settings:
   max_workers: 8
   auto_skip_after_failures: 48   # ~1 day at 30-min runs; skipped sources retry once a day
   description_chars: 300
+  # WhatsApp community invite, encoded so it isn't in plain text in the repo or
+  # page source. To change it:
+  #   python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
+  whatsapp_invite: "DEdCRRFZAkkGDQUHSkReVBYQTBYVSwccCRx+YjpXdScDHzIQUgRMVANaHlUtLCUW"
   # Items whose link matches any of these regexes are dropped (e.g. rss.app
   # scraping LinkedIn's login wall instead of an article).
   exclude_link_patterns:

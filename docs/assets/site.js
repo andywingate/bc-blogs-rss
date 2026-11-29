@@ -69,4 +69,24 @@
     el.addEventListener("blur", hide);
   });
   window.addEventListener("scroll", hide, { passive: true });
+
+  // Join page: the invite is only decoded after the question is answered.
+  var join = document.querySelector(".join[data-invite]");
+  if (join) {
+    var key = "d365bc-feeds";
+    var form = document.getElementById("join-form");
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (!form.answer.value.trim()) return;
+      var raw = atob(join.dataset.invite), bytes = new Uint8Array(raw.length);
+      for (var i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i) ^ key.charCodeAt(i % key.length);
+      var data = JSON.parse(new TextDecoder().decode(bytes));
+      document.getElementById("join-qr").innerHTML = data.qr;
+      document.getElementById("join-link").href = data.link;
+      form.hidden = true;
+      var result = document.getElementById("join-result");
+      result.hidden = false;
+      result.querySelector("a").focus();
+    });
+  }
 })();
