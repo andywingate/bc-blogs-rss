@@ -1,5 +1,5 @@
 # Source list for the BC feed aggregator.
-# Generated from feedinformer-sources.csv on 2026-11-29, then maintained by hand.
+# Generated from the Feed Informer source list on 2026-11-29, then maintained by hand.
 #
 # Per source: name, url, group (optional label), enabled (default true), note (optional).
 # ignore_pub_date: true (optional) dates each new post by when it first shows up in the
