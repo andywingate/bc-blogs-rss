@@ -203,3 +203,5 @@ details.disabled li { margin: .15rem 0; }
   .site-header { position: relative; }
   .data th, .data td { padding: .5rem .6rem; }
 }
+.suggest.has-icon { display: grid; grid-template-columns: 3rem 1fr; gap: 1.1rem; align-items: start; }
+.suggest-icon { width: 3rem; height: 3rem; display: block; }
