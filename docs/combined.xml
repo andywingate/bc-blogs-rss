@@ -377,6 +377,14 @@
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
+      <title>De un Excel a Business Central con Copilot, y de ahí a una skill reutilizable</title>
+      <link>https://javiarmesto.substack.com/p/de-un-excel-a-business-central-con</link>
+      <guid isPermaLink="false">f928c1a86e89c5b45729c4a50ad557a35594b972</guid>
+      <pubDate>Tue, 17 Nov 2026 14:04:20 GMT</pubDate>
+      <description>Editar con Copilot en Business Central: crea grupo de precios, cliente, producto y precios desde un Excel, y luego guarda el proceso como skill.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
+    <item>
       <title>First Look at AL 30.0: What's Coming in Business Central 2027 Wave 1</title>
       <link>https://ssosic.com/development/first-look-at-al-30-0-business-central-2027-wave-1/</link>
       <guid isPermaLink="false">ece4f0c4207d1295926aaadb847e2fe9349a91f6</guid>
@@ -798,14 +806,6 @@
       <guid isPermaLink="false">18c929a246d9c3ddfca2d56188cf3e73499176ae</guid>
       <pubDate>Mon, 09 Nov 2026 14:46:45 GMT</pubDate>
       <description>How to set up a warehouse location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 03: Full Warehouse without Directed.</title>
-      <link>https://www.youtube.com/watch?v=vsMhbxYQdXY</link>
-      <guid isPermaLink="false">bf1c57707528959ee61b95fd1f55a7e0db2cb7a0</guid>
-      <pubDate>Mon, 09 Nov 2026 14:42:36 GMT</pubDate>
-      <description>How to set up a full warehouse location in Dynamics 365 Business Central without directed put-away and pick. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call:…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
   </channel>

@@ -377,18 +377,21 @@ def main() -> int:
     for url, r in results.items():
         h = health.setdefault(url, {})
         h["name"] = to_fetch[url]
-        h["last_attempt"] = iso(NOW)
+        # Health only changes when something real changes (a failure, a new day,
+        # a different item count), so most runs don't commit anything.
         if r.ok:
-            h["last_success"] = iso(NOW)
+            h["last_success"] = iso(NOW)[:10]
             h["consecutive_failures"] = 0
             h["item_count"] = len(r.items)
-            h["last_status"] = "304" if r.not_modified else r.status
+            h["last_status"] = "ok"
+            h.pop("last_attempt", None)
             new_cache[url] = {
                 "etag": r.etag, "last_modified": r.last_modified, "feed_title": r.feed_title,
                 "items": [i.to_cache() for i in r.items],
             }
         else:
             h["consecutive_failures"] = h.get("consecutive_failures", 0) + 1
+            h["last_attempt"] = iso(NOW)
             h["last_error"] = r.error
             h["last_error_at"] = iso(NOW)
             h["last_status"] = r.status or "error"
@@ -400,6 +403,19 @@ def main() -> int:
     # Drop health entries for sources no longer in feeds.yaml.
     all_urls = {s["url"] for o in outputs.values() for s in o["sources"]}
     health = {u: h for u, h in health.items() if u in all_urls}
+
+    # Items per source for this run. A source that failed or was skipped falls
+    # back to its last good items, so a brief outage doesn't pull its posts out
+    # of the feed (and put them back next run).
+    items_by_url: dict[str, list[Item]] = {}
+    stale: set[str] = set()
+    for url in list(results) + skipped:
+        r = results.get(url)
+        if r and r.ok:
+            items_by_url[url] = r.items
+        elif cache.get(url, {}).get("items") is not None:
+            items_by_url[url] = [Item.from_cache(d) for d in cache[url]["items"]]
+            stale.add(url)
 
     summary = {}
     for key, out in outputs.items():
@@ -414,11 +430,12 @@ def main() -> int:
             if src.get("enabled", True) is False:
                 continue
             total += 1
-            r = results.get(src["url"])
-            if not r or not r.ok:
+            src_items = items_by_url.get(src["url"])
+            if src_items is None:
                 continue
-            ok += 1
-            for item in r.items:
+            if src["url"] not in stale:
+                ok += 1
+            for item in src_items:
                 fp = fingerprint(item, mode)
                 rec = out_seen.get(fp)
                 if rec is None:
