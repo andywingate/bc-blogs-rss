@@ -17,8 +17,8 @@ settings:
     - '^https?://([a-z]+\.)?linkedin\.com/(login|authwall|signup|in/)'
 
 outputs:
-  combined:
-    title: "D365 BC Combined"
+  blogs:
+    title: "BC Blogs"
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title

@@ -8,7 +8,7 @@ to WhatsApp.
 
 | Output | URL | Make scenario |
 |---|---|---|
-| combined | https://andywingate.github.io/bc-blogs-rss/combined.xml | D365 BC Blogs ALL PROD |
+| blogs | https://andywingate.github.io/bc-blogs-rss/blogs.xml | D365 BC Blogs ALL PROD |
 | learn | https://andywingate.github.io/bc-blogs-rss/learn.xml | D365 BC Learn Updates |
 | github | https://andywingate.github.io/bc-blogs-rss/github.xml | D365 BC GitHub |
 

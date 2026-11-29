@@ -266,12 +266,11 @@
   "name": "Business Central - Ivan Singleton"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-11-29T14:24:24Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-11-29T14:24:24Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO"
  },
@@ -675,10 +674,10 @@
   "name": "Discover Microsoft Business Central"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 8,
-  "last_attempt": "2026-11-29T14:24:24Z",
+  "consecutive_failures": 9,
+  "last_attempt": "2026-11-29T14:26:09Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T14:24:24Z",
+  "last_error_at": "2026-11-29T14:26:09Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
