@@ -1,0 +1,812 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>D365 BC Combined</title>
+    <link>https://andywingate.github.io/bc-blogs-rss/</link>
+    <description>D365 BC Combined: merged and de-duplicated feed</description>
+    <language>en</language>
+    <atom:link href="https://andywingate.github.io/bc-blogs-rss/combined.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <ttl>30</ttl>
+    <item>
+      <title>M365 Cowork Plugins for Business Central and Everything Else</title>
+      <link>https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html</link>
+      <guid isPermaLink="false">152f43bea5370488cca7cfe2f9365100b292d63f</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+      <description>Adding M365 Copilot/Cowork to D365 Business Central was a major stepping stone on the ERP’s AI journey. So were the improvements to the MCP layer for Business Central: the ability to query any table, and its availability at mcp.businesscentral.dynamics.com for external hosts . These are key…</description>
+      <source url="https://blog.wingate365.com/index.xml">Wingate365</source>
+    </item>
+    <item>
+      <title>I Need Coffee - Episode 233 - In Turkey We Celebrate</title>
+      <link>https://www.youtube.com/watch?v=FiL3PcgTXEk</link>
+      <guid isPermaLink="false">faeb2147930cce6ab92749b540d35e38fa01ac78</guid>
+      <pubDate>Sat, 28 Nov 2026 05:56:37 GMT</pubDate>
+      <description>Standardizing development documentation, 2027 conference sessions, securing MacOS, AI diagrams, and more!</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
+    </item>
+    <item>
+      <title>Boosting Software Development with AI: Manage Your Agents</title>
+      <link>https://aardvarklabs.blog/2026/11/27/boosting-software-development-with-ai-manage-your-agents/</link>
+      <guid isPermaLink="false">37a6aa9ab46a917a2a37362b8be5a3ea9fe3b419</guid>
+      <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
+      <description>The author discusses their experience using AI agents in software development, enhancing productivity but posing management challenges. They introduce the Middle Management Simulator, a web app that visualizes agent activities and statuses. The app includes features like a couch for breaks and a…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
+    <item>
+      <title>BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/bc285-upgrade-fixing-opentelemetry.html</link>
+      <guid isPermaLink="false">33c70ff544e0b4736e56f2e0f54c62bebdbc6131</guid>
+      <pubDate>Fri, 27 Nov 2026 08:32:04 GMT</pubDate>
+      <description>During a Business Central 25 to 28.5 on-prem upgrade, Invoke-NAVApplicationDatabaseConversion failed with an OpenTelemetry error before it even touched the database. Here's the problem and the fix. The problem I ran this in PowerShell ISE as administrator: Import-Module "C:\Program Files\Microsoft…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Best Linux Laptops Under €2,000: A honest Buyer’s Guide Beyond Marketing Sprech</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/26/best-linux-laptops-under-e2000-a-honest-buyers-guide-beyond-marketing-sprech/</link>
+      <guid isPermaLink="false">4a29a4b2ed3792ce2251b8356dc3dc6d5323fd5a</guid>
+      <pubDate>Thu, 26 Nov 2026 21:30:30 GMT</pubDate>
+      <description>If you search online for the “Best Linux Laptop“, you will mostly find recycled tech-blog lists recommending ultra-thin consumer notebooks with shiny OLED screens, soldered RAM and hidden firmware traps. In the real world running Linux reliably on a laptop has nothing to do with which Distribution…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>Microsoft Business Central Pricing and Implementation Cost: 12 Costs Behind $80 a User</title>
+      <link>https://www.abccgroup.com/post/microsoft-business-central-pricing-1</link>
+      <guid isPermaLink="false">7ec263ccc357222548f49cd892c1f0b415b29ae7</guid>
+      <pubDate>Thu, 26 Nov 2026 16:23:15 GMT</pubDate>
+      <description>Key Takeaways: Microsoft Business Central Pricing License prices and the renewal catch. Microsoft raised Business Central prices on November 1, 2025, for the first time in over five years, and many existing customers only feel it at renewal. Your license mix. Moving light users to $8 Team Members…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central, Power BI and Microsoft Fabric: The Next Generation of ERP Reporting</title>
+      <link>https://dara365.blogspot.com/2026/11/dynamics-365-business-central-power-bi.html</link>
+      <guid isPermaLink="false">25c008b00def39f1d8ef43ed53842124674f2a95</guid>
+      <pubDate>Thu, 26 Nov 2026 15:59:26 GMT</pubDate>
+      <description>The way businesses use data is changing, and Microsoft is continuing to evolve the relationship between Dynamics 365 Business Central, Power BI and its wider data platform. Traditionally, extracting data from Business Central for reporting and analytics has involved connecting Power BI directly to…</description>
+      <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)</title>
+      <link>https://yzhums.com/77663/</link>
+      <guid isPermaLink="false">e94706f2499cb297783e1e5022e9d84c0e3ffea8</guid>
+      <pubDate>Thu, 26 Nov 2026 04:25:51 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central. When developing in AL, sometimes we may need to fill a string with a specific character until it reaches a specified length.For example:1. TEST -&gt; TESTAAAAAA2. TEST -&gt; ***TEST Of course, we can write this logic…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>BC29 AL Builds: Keep the Warnings After the Build Finishes</title>
+      <link>https://www.linkedin.com/pulse/bc29-al-builds-keep-warnings-after-build-finishes-ammolh-saallvi-29dkf</link>
+      <guid isPermaLink="false">87cf04b12c8fca5e1c128bf89c694deacb427700</guid>
+      <pubDate>Thu, 26 Nov 2026 03:56:33 GMT</pubDate>
+      <description>A developer fixes a compiler error and runs the build again. The extension compiles.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central Licensing: 7 Traps Hiding in Your Microsoft Invoice</title>
+      <link>https://www.abccgroup.com/post/business-central-licensing</link>
+      <guid isPermaLink="false">050c313bc004db47669cb792317c4453ee3c1e02</guid>
+      <pubDate>Wed, 25 Nov 2026 15:49:05 GMT</pubDate>
+      <description>Business Central Licensing Snapshot The 2026 price roster: Essentials is $80, Premium is $110, Team Members is $8, and Device is $45 per month on an annual term. The one-tier rule: every full user in one Business Central environment must sit on the same tier, Essentials or Premium. The compliance…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>The Custom Linux Kernel – Compiling a Minimal, High Performance Core specific for the own system 🐧</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/25/the-custom-linux-kernel-compiling-a-minimal-high-performance-core-specific-for-the-own-system-%f0%9f%90%a7/</link>
+      <guid isPermaLink="false">05b29b4a8ae250833a6d7852c5394c1b040a86c5</guid>
+      <pubDate>Wed, 25 Nov 2026 15:23:22 GMT</pubDate>
+      <description>Modern Linux distributions like Ubuntu, Linux Mint or Fedora are marvels of hardware compatibility. You can take a single USB stick, boot it on a 15-year-old ThinkPad, a cutting-edge AMD Ryzen workstation or a 128-core enterprise server and almost everything just works out of the box. The price…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>20261123 - GitHub for Azure DevOps users</title>
+      <link>https://www.youtube.com/watch?v=KN-X4gBu8nE</link>
+      <guid isPermaLink="false">10f3013bbe971588ebfa6e28283a8850ab5b826d</guid>
+      <pubDate>Wed, 25 Nov 2026 08:56:18 GMT</pubDate>
+      <description>Are you using Azure DevOps (AD) force (e.g. for your Business Central AL code repos)? Are you thinking about moving to GitHub dark force? Are you afraid that you will lose too much? Come to this session and I will tell you which options you have and what you need to know to decide what to do.…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
+    </item>
+    <item>
+      <title>Copilot &amp; Agents in Business Central</title>
+      <link>https://msdyn365bc.blogspot.com/2026/11/copilot-agents-in-business-central.html</link>
+      <guid isPermaLink="false">0dfadc7d172d5156af4005c4ee175ebaddcf78bf</guid>
+      <pubDate>Wed, 25 Nov 2026 06:33:00 GMT</pubDate>
+      <description>25 November 2026 Evento: https://lnkd.in/p/eRGhEUt3 TD Synnex BizzApps Fall Edition Tipo: Presencial Copilot &amp; Agents in Business Central</description>
+      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
+    </item>
+    <item>
+      <title>Prepayment Process in Business Central Shouldn’t Be This Hard</title>
+      <link>https://www.apcdynamics.com/articles/prepayment-process-in-business-central-shouldnt-be-this-hard/</link>
+      <guid isPermaLink="false">0569476a7bfb39baeab18d82ccfc996067f663af</guid>
+      <pubDate>Wed, 25 Nov 2026 04:46:18 GMT</pubDate>
+      <description>Written by Alex Chow of APC Dynamics Overview If you’ve ever managed prepayments in Dynamics 365 Business Central, you already know the standard process is a hassle. One of the most common frustrations we hear from accounting teams isn’t about creating prepayment invoices. The invoice itself takes…</description>
+      <source url="https://www.apcdynamics.com/articles/feed/">Confessions of a Dynamics 365 Business Central Consultant</source>
+    </item>
+    <item>
+      <title>Your Business Central Agent Needs Attention. What Should You Look At?</title>
+      <link>https://www.linkedin.com/pulse/your-business-central-agent-needs-attention-what-should-saallvi-vvjgf</link>
+      <guid isPermaLink="false">c731ed811d04e2d5ca98245431c9aed7dd80fe95</guid>
+      <pubDate>Wed, 25 Nov 2026 03:37:33 GMT</pubDate>
+      <description>An AI agent pauses while preparing a business document. The draft is visible, and a notification asks for attention.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central: How to clear all Customized Pages for a Profile (Role)</title>
+      <link>https://yzhums.com/75960/</link>
+      <guid isPermaLink="false">2c0e3b379e4fb7688723a5635e3f234ccc49b8b4</guid>
+      <pubDate>Wed, 25 Nov 2026 02:16:30 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another simple but useful feature in Business Central, how to clear all Customized Pages for a Profile (Role).As you might know, administrators can customize pages for a specific profile in Business Central. These customizations apply to users who are…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Sales Pricing: Why the Cheapest Seat Can Cost You the Most</title>
+      <link>https://www.abccgroup.com/post/dynamics-365-sales-pricing</link>
+      <guid isPermaLink="false">8a3bb680e2898ec3af5acd66223ba8bf03379f29</guid>
+      <pubDate>Tue, 24 Nov 2026 21:47:42 GMT</pubDate>
+      <description>Dynamics 365 Sales Pricing Snapshot Dynamics 365 Sales pricing starts at $65 per user per month, but licensing rules can raise your real cost well above the sticker price. Sales Professional can't share an environment with Enterprise or Premium, so a cheap start can force a costly upgrade later.…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Webhooks, Business Events, or Polling? Reliable Change Detection for Business Central Integrations</title>
+      <link>https://oussamasabbouh.com/2026/11/24/webhooks-business-events-or-polling-reliable-change-detection-for-business-central-integrations/</link>
+      <guid isPermaLink="false">2fb051fbc0b310ce36381b68d1a26e7a4d93b5dc</guid>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <description>A webhook subscription in Business Central lives for three days. If the job that renews it fails on a Friday, the subscription can lapse over the weekend, and neither system reports an error. The receiver sees a quiet weekend while the target system drifts. That is the trouble with treating…</description>
+      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
+    </item>
+    <item>
+      <title>Business Central 29: What’s New in Page Scripting?</title>
+      <link>https://thinkaboutit.be/2026/11/business-central-29-whats-new-in-page-scripting/</link>
+      <guid isPermaLink="false">560a398c376594cb30587c74dffe50e5583416fe</guid>
+      <pubDate>Tue, 24 Nov 2026 08:24:40 GMT</pubDate>
+      <description>With Business Central 2026 release wave 2, the Page Scripting tool moves out of preview and becomes generally available (GA). Besides improvements to localization, accessibility, and usability, Microsoft introduces two new capabilities that make page scripts more useful for user acceptance…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)</title>
+      <link>https://yzhums.com/77607/</link>
+      <guid isPermaLink="false">3e2a226368242a415e8b950acdea06fe2acba2b1</guid>
+      <pubDate>Tue, 24 Nov 2026 01:26:23 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share a new feature in Business Central that makes it much easier to view all available APIs in the current environment.A few years ago, I shared a simple way to view the list of all APIs in Business Central using the Page Metadata virtual table. More details:…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>ERP Implementation Cost, X-Rayed: What Your Quote Leaves Out</title>
+      <link>https://www.abccgroup.com/post/erp-implementation-cost</link>
+      <guid isPermaLink="false">bf9de8b39bf4d0331ece986eb830b0a3a6d837b5</guid>
+      <pubDate>Mon, 23 Nov 2026 21:49:28 GMT</pubDate>
+      <description>ERP Implementation Cost Snapshot The real range: Using the industry's 1 to 3 times license rule, most Business Central projects for small and midsize companies land between roughly $10K and $200K. What's in a quote: Consulting hours drive the bill. In our 25-user example, the subscription is only…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Second Opinion: Healthcare ERP Vendors Sorted by Who They Serve</title>
+      <link>https://www.abccgroup.com/post/healthcare-erp-vendors</link>
+      <guid isPermaLink="false">c50a04ae3192783fd340c9c6fe3746d39100b898</guid>
+      <pubDate>Mon, 23 Nov 2026 20:37:00 GMT</pubDate>
+      <description>Healthcare ERP Vendors Snapshot ERP and EHR do different jobs. Your EHR holds the clinical record. Your ERP holds the business record. Healthcare ERP vendors live in the second category. Fit depends on your size and shape. A 40-location clinic network and a 900-bed health system need different…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>An Open Call to Linux’s Major Backers: Why Adopting TAME Is an Economic Imperative 💰🐧</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/23/an-open-call-to-linuxs-major-backers-why-adopting-tame-is-an-economic-imperative-%f0%9f%92%b0%f0%9f%90%a7/</link>
+      <guid isPermaLink="false">13338aff83563179bcc042fcabc5c6df213a58b7</guid>
+      <pubDate>Mon, 23 Nov 2026 20:27:07 GMT</pubDate>
+      <description>Let’s drop the romantic folklore about how the Linux kernel gets built. While hobbyists still make valuable contributions, the reality in late 2026 is clear: Linux is engineered, maintained, and funded by a concentrated group of global tech giants. [1] According to LWN.net kernel development…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>ERP Implementation Failure Rarely Starts at Go-Live: 11 Quiet Warning Signs</title>
+      <link>https://www.abccgroup.com/post/erp-implementation-failure</link>
+      <guid isPermaLink="false">3e5f7de9eeb39418e32c6a2d2e0c869e6a5e420d</guid>
+      <pubDate>Mon, 23 Nov 2026 19:44:53 GMT</pubDate>
+      <description>ERP Implementation Failure Snapshot ERP implementation failure is a slow build. Most projects show warning signs months before anyone uses the word "failure." The statistics disagree because definitions disagree. Failure rates range from about 1 in 5 to over 70%, depending on how "failure" gets…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Keith Atherton - AI in Power Apps, but also the impact of AI on Power Apps</title>
+      <link>https://www.buzzsprout.com/2032825/episodes/20169605-keith-atherton-ai-in-power-apps-but-also-the-impact-of-ai-on-power-apps</link>
+      <guid isPermaLink="false">9d3ea8f31c0680c93d7d62072a78744f8aa72de9</guid>
+      <pubDate>Mon, 23 Nov 2026 18:00:00 GMT</pubDate>
+      <description>Send us Fan Mail Keith Atherton, Power Platform &amp; Copilot Studio Architect, joins the show to discuss the latest and greatest AI features in Power Apps, including the Copilot Managed Runtime and skills from Power Apps to be used by your agents. Then we discuss on why Power Apps are even needed…</description>
+      <source url="https://feeds.buzzsprout.com/2032825.rss">Window on Technology</source>
+    </item>
+    <item>
+      <title>Business Central Trivia Recap: November 16–20, 2026</title>
+      <link>https://www.dvlprlife.com/2026/11/business-central-trivia-recap-november-16-20-2026/</link>
+      <guid isPermaLink="false">8743024176b9c1bf2d813688fb754769bc248dd9</guid>
+      <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
+      <description>The November 16–20 round of Business Central Trivia had 250 questions and 1,398 answers, 52 percent of them correct.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
+    <item>
+      <title>Performance Optimisation: Making AL Code Work Smarter, Not Harder</title>
+      <link>https://dara365.blogspot.com/2026/11/performance-optimisation-making-al-code.html</link>
+      <guid isPermaLink="false">985e0e174652d4e592c06330a0d1e0dced68d0b7</guid>
+      <pubDate>Mon, 23 Nov 2026 11:04:08 GMT</pubDate>
+      <description>As Business Central environments grow, performance becomes increasingly important. Working with thousands — or even millions — of Customer Ledger Entries, Vendor Ledger Entries or Detailed Ledger Entries can introduce significant performance challenges. A report or processing routine that works…</description>
+      <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
+    </item>
+    <item>
+      <title>Building the World’s Best ControlAddIn for AL Code</title>
+      <link>https://www.hougaard.com/building-the-worlds-best-controladdin-for-al-code/</link>
+      <guid isPermaLink="false">ee9cc2cd3896d45dded80241c109121a362f5579</guid>
+      <pubDate>Mon, 23 Nov 2026 11:01:00 GMT</pubDate>
+      <description>ControlAddIns are becoming increasingly important to state-of-the-art Business Central apps. But they come with their own set of challenges. I have packaged up a suite of tips and tricks that I’ve been using to make my ControlAddIns as open-source so your ControlAddIns can be even better. The code…</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
+    <item>
+      <title>Edit Business Central with Copilot: Just Ask (Early Access, BC 30)</title>
+      <link>https://www.youtube.com/watch?v=c8IMAe7aBpY</link>
+      <guid isPermaLink="false">fd00dcbd9e974293b60e94a4e88a83030ee77fb8</guid>
+      <pubDate>Mon, 23 Nov 2026 05:00:09 GMT</pubDate>
+      <description>Copilot in Business Central can now do more than answer questions. In the early access preview for BC 30.0, you tell it what you need in plain language and it works through the Business Central UI for you: creating, editing and deleting records, and running actions like posting an order. In this…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
+    </item>
+    <item>
+      <title>Your Job Queue Passed in the Sandbox. Will It Finish in Production?</title>
+      <link>https://www.linkedin.com/pulse/your-job-queue-passed-sandbox-finish-production-ammolh-saallvi-k9tkf</link>
+      <guid isPermaLink="false">b676b37eeaa9f7356a011b65058b6bb60a367e71</guid>
+      <pubDate>Mon, 23 Nov 2026 02:30:22 GMT</pubDate>
+      <description>A catalogue pricing job finishes in a sandbox, so the team schedules it overnight. The next morning, the website still has yesterday’s prices.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central as the IFRS Book of Record: My BC Waves Barcelona Session, Written Up</title>
+      <link>https://bcforfinance.com/post/business-central-as-the-ifrs-book-of-record-my-bc-waves-barcelona-session-written-up</link>
+      <guid isPermaLink="false">5b5424e1d6aaeb5dde2e4cf1f1d2da57b5dc566e</guid>
+      <pubDate>Sun, 22 Nov 2026 13:34:00 GMT</pubDate>
+      <description>Business Central can keep your main books of account under IFRS, with no shadow ledger and no year-end conversion workbook. That was the message of my session, "One Ledger, IFRS-Ready: The Business Central Roadmap", at BC Waves Barcelona on Saturday 14 November 2026, at the Centre d'Estudis Politècn</description>
+      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
+    </item>
+    <item>
+      <title>I Need Coffee - Episode 232 - Another Crazy Week</title>
+      <link>https://www.youtube.com/watch?v=bXV5yYXHkA4</link>
+      <guid isPermaLink="false">99fcbfd5d55d4526e973a5036a64ba4b203e1226</guid>
+      <pubDate>Sat, 21 Nov 2026 06:15:55 GMT</pubDate>
+      <description>Vibe Coding is out, Proof Engineering is in. Navigating BC + SaaS integrations. El Salvador DUG Meetup! 2027 Call for Speakers! And a potential Intel CPU failure!</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
+    </item>
+    <item>
+      <title>🚀 TAME v0.5: Engineering the Post-Monolithic, Field-Oriented Linux Kernel</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/21/%f0%9f%9a%80-tame-v0-5-engineering-the-post-monolithic-field-oriented-linux-kernel/</link>
+      <guid isPermaLink="false">67f415d87534efe386cfeeee0678057bdb7bc373</guid>
+      <pubDate>Fri, 20 Nov 2026 22:51:51 GMT</pubDate>
+      <description>How hardware-driven DMA diffusion, causal morphism algebras, NMI-safe EPT traps and epigenetic code resurrection scale Linux to 1,024+ cores — without breaking ABIs or suffocating coder creativity. Read also: TAME v0.3: From Coexistence to Complete Kernel Transformation TAME v0.2: Scaling the…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>Edita Business Central con Copilot: Nuevas oportunidades</title>
+      <link>https://msdyn365bc.blogspot.com/2026/11/edita-business-central-con-copilot.html</link>
+      <guid isPermaLink="false">fe0ea5d6590a40e44db513b68065fe0dc1422eda</guid>
+      <pubDate>Fri, 20 Nov 2026 15:56:00 GMT</pubDate>
+      <description>20 november 2026 Evento: https://lnkd.in/p/efB9hgEj Albacete Power BI &amp; Fabric User Group Business Central en la era agéntica Tipo: Presencial Edita Business Central con Copilot: Nuevas oportunidades</description>
+      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
+    </item>
+    <item>
+      <title>Configuring Cues in Business Central</title>
+      <link>https://www.youtube.com/watch?v=PLgosFAwx_4</link>
+      <guid isPermaLink="false">ffb3ac17dfb38585300020e29d4be3b78c4dc4a7</guid>
+      <pubDate>Fri, 20 Nov 2026 15:52:41 GMT</pubDate>
+      <description>Cues (the interactive activity tiles on your home screen) are a great way to monitor key metrics at a glance, but configuring their colour thresholds makes it immediately obvious when an action requires your attention. In this step-by-step tutorial, I’ll show you how to set up and adjust Cue…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg">Gurdeep Bahra</source>
+    </item>
+    <item>
+      <title>Business Central v29: Using AL Interfaces with Default Method Support</title>
+      <link>https://aardvarklabs.blog/2026/11/20/business-central-v29-using-al-interfaces-with-default-method-support/</link>
+      <guid isPermaLink="false">124e20e399955a6736d906a01ac074d2692126eb</guid>
+      <pubDate>Fri, 20 Nov 2026 13:00:00 GMT</pubDate>
+      <description>The introduction of Default Interface Methods in Business Central 29.0 addresses limitations in modular software design, allowing developers to create interfaces that provide default implementations. This helps avoid breaking existing implementations when adding new procedures. The feature…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
+    <item>
+      <title>The Future of ERP Consulting Through My Lens</title>
+      <link>https://www.linkedin.com/pulse/future-erp-consulting-through-my-lens-ammolh-saallvi-h0zaf</link>
+      <guid isPermaLink="false">b8643e28f43f55ffb3671b5b4ca9f8257cbcb026</guid>
+      <pubDate>Fri, 20 Nov 2026 10:47:43 GMT</pubDate>
+      <description>After more than 20 years working with Microsoft Dynamics NAV and Business Central, I’m watching AI change how we develop solutions, investigate issues, prepare documentation, and support customers. What does that mean for the people doing this work? I recently joined The Future of Work podcast to di</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central: How to easily check users and their licenses (User Details)</title>
+      <link>https://yzhums.com/77046/</link>
+      <guid isPermaLink="false">619dce97ceb097b93d3e0737dce8082539af2d0e</guid>
+      <pubDate>Fri, 20 Nov 2026 01:31:41 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to easily check users and their assigned licenses. A few years ago, I discussed how to view all licensed users in Business Central. More details: Dynamics 365 Business Central: How to view all licensed users…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>GP to Business Central Migration Checklist: 9 Phases From Planning to Go-Live</title>
+      <link>https://www.abccgroup.com/post/gp-to-business-central-migration-checklist</link>
+      <guid isPermaLink="false">bf57b7542bf461c9236b8dfe4bd5caa0a087b2a0</guid>
+      <pubDate>Thu, 19 Nov 2026 20:30:44 GMT</pubDate>
+      <description>Key Takeaways: GP to Business Central Migration Checklist Most of the work happens before data moves. Discovery, licensing, data cleanup and history decisions decide whether the migration goes smoothly. Microsoft's tool moves the data; your team proves it's right. The cloud migration tool handles…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Dynamics GP End of Support: What It Means and When to Move</title>
+      <link>https://www.abccgroup.com/post/dynamics-gp-end-of-support</link>
+      <guid isPermaLink="false">090f656b2b41e90f7fb6c55b53361c9ab4e87c75</guid>
+      <pubDate>Thu, 19 Nov 2026 20:04:42 GMT</pubDate>
+      <description>Key Takeaways: Dynamics GP End of Support Two dates matter. Microsoft ends product enhancements, regulatory and tax updates and technical support on December 31, 2029. Security patches end on April 30, 2031. GP won't stop working overnight. The risk builds gradually: no tax updates, no bug fixes,…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Finance Guide 10: Expense Management Walkthrough</title>
+      <link>https://www.youtube.com/watch?v=QejaRsEUrfY</link>
+      <guid isPermaLink="false">db5bb623d2149fa1fa020c101f9175f35a486578</guid>
+      <pubDate>Thu, 19 Nov 2026 12:31:43 GMT</pubDate>
+      <description>Simple walkthrough on how to process expenses in Dynamics 365 Business Central without expense agent. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines</title>
+      <link>https://yzhums.com/74858/</link>
+      <guid isPermaLink="false">6ae7c9e80e2c2752f25a0f03654dc343b7e104e9</guid>
+      <pubDate>Thu, 19 Nov 2026 01:37:34 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to hide the header and footer on a Worksheet page to show more content.A Worksheet page lets users view and manage entries in tabular or matrix form. Use it when custom filters or default field values provide…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>GP to BC Migration Data: What Moves to Business Central (and What Doesn't)</title>
+      <link>https://www.abccgroup.com/post/gp-to-bc-migration-data</link>
+      <guid isPermaLink="false">6ed3e1bd71647846b569866f743bbca3c0b1780c</guid>
+      <pubDate>Wed, 18 Nov 2026 20:30:03 GMT</pubDate>
+      <description>Key Takeaways: GP to BC Migration Data Most of your day-one data moves automatically. Microsoft's cloud migration tool brings over setup, master records, open receivables and payables, open purchase orders, inventory quantities and unreconciled bank transactions. History moves as summaries, not…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>GP to BC Migration Cost: How Much Does a Move to Business Central Really Cost?</title>
+      <link>https://www.abccgroup.com/post/gp-to-bc-migration-cost</link>
+      <guid isPermaLink="false">b4aef5496932b903c3a99748044d1225bc664b8d</guid>
+      <pubDate>Wed, 18 Nov 2026 19:36:47 GMT</pubDate>
+      <description>Key Takeaways: GP to BC Migration Cost Your cost has three parts. Business Central subscriptions, one-time implementation and data migration, and ongoing support. Implementation is usually the biggest number in year one. Licensing is published and predictable. Microsoft lists Business Central at…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Finance Guide 09: Expense Management Setup without Agent</title>
+      <link>https://www.youtube.com/watch?v=PANikAYf9hg</link>
+      <guid isPermaLink="false">5ad2b0bbf71220e1f3f41843959c5904dd115093</guid>
+      <pubDate>Wed, 18 Nov 2026 13:28:10 GMT</pubDate>
+      <description>Set up the new expense management module in Business Central without the Expense Agent. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203 4111 064…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)</title>
+      <link>https://yzhums.com/77505/</link>
+      <guid isPermaLink="false">d6e0e8794089e1e3e4cc1c02a931c6451e6305d5</guid>
+      <pubDate>Wed, 18 Nov 2026 00:39:48 GMT</pubDate>
+      <description>Hi, Readers.Today, I want to share an important feature removal coming in the next release, 2027 release wave 1 (version 30.0): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages).This is mentioned in the official Microsoft…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>De un Excel a Business Central con Copilot, y de ahí a una skill reutilizable</title>
+      <link>https://javiarmesto.substack.com/p/de-un-excel-a-business-central-con</link>
+      <guid isPermaLink="false">f928c1a86e89c5b45729c4a50ad557a35594b972</guid>
+      <pubDate>Tue, 17 Nov 2026 14:04:20 GMT</pubDate>
+      <description>Editar con Copilot en Business Central: crea grupo de precios, cliente, producto y precios desde un Excel, y luego guarda el proceso como skill.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
+    <item>
+      <title>First Look at AL 30.0: What's Coming in Business Central 2027 Wave 1</title>
+      <link>https://ssosic.com/development/first-look-at-al-30-0-business-central-2027-wave-1/</link>
+      <guid isPermaLink="false">ece4f0c4207d1295926aaadb847e2fe9349a91f6</guid>
+      <pubDate>Tue, 17 Nov 2026 13:47:32 GMT</pubDate>
+      <description>The first AL Language builds for Business Central 2027 release wave 1 are out, and the version jumped from 18 to 30. I ran the 30.0 compiler and language server against real code - multi-field ModifyAll, Markdown page fields, and the new formatter that will touch files you didn't change.</description>
+      <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
+    </item>
+    <item>
+      <title>Move the Column Yourself: Personalization Versus Configuration</title>
+      <link>https://kimdandnavbc.com/move-the-column-yourself-personalization-versus-configuration/</link>
+      <guid isPermaLink="false">351650c8e00f5f1143c796d657dc539b0ef04bca</guid>
+      <pubDate>Tue, 17 Nov 2026 13:45:34 GMT</pubDate>
+      <description>Kim’s Korner · Hiding in Plain Sight, Article 5 of 7 | By Kim Dallefeld, Microsoft MVP A support ticket arrives. The credit limit column is too far to the right on the customer list, and could someone please move it. The ticket gets logged, prioritized, assigned, scheduled into a sprint, tested in…</description>
+      <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
+    </item>
+    <item>
+      <title>Copilot Studio | Five Tools, Fifty-One Actions</title>
+      <link>http://www.theworkbench.blog/2026/11/copilot-studio-five-tools-fifty-one.html</link>
+      <guid isPermaLink="false">22f86552a3192acd80ceaa1cada169731261d00a</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
+      <description>I pointed an MCP client at Microsoft's new Copilot Studio MCP server and asked it what tools it had. It answered with nine, and not one of the nine appears in the documentation. That is not a bug, and by the end of this you will see why it is close to unavoidable. It is also the first thing that…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
+    <item>
+      <title>YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.</title>
+      <link>https://demiliani.com/2026/11/17/yampi-dynamics-365-business-central-admin-mcp-server-version-2-0-x-a-ground-up-refresh/</link>
+      <guid isPermaLink="false">801a2d9d1bd7bee6f54ec474e086c07b3c27d80e</guid>
+      <pubDate>Tue, 17 Nov 2026 11:35:36 GMT</pubDate>
+      <description>YAMPI (the open source D365 Business Central Admin MCP Server I’ve released last year at Directions EMEA) lets AI assistants … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
+    <item>
+      <title>🚀 TAME v0.3: From Coexistence to Complete Kernel Transformation</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/17/%f0%9f%9a%80-tame-v3-0-from-coexistence-to-complete-kernel-transformation/</link>
+      <guid isPermaLink="false">0ac33c8828ba0d56291c6f7454e244f4f712b805</guid>
+      <pubDate>Tue, 17 Nov 2026 09:39:11 GMT</pubDate>
+      <description>How to dissolve legacy C bottlenecks, eliminate global locks under extreme mixed workloads and systematically replace technical debt using data-oriented Rust, dynamic contract mining and L1 read-forwarding. Read also: TAME v0.5: Engineering the Post-Monolithic, Field-Oriented Linux Kernel TAME…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>🚀 TAME v0.2: Scaling the Linux Kernel to 512+ Cores Without Breaking ABI or Burning Out Maintainers</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/17/%f0%9f%9a%80-tame-v2-0-scaling-the-linux-kernel-to-512-cores-without-breaking-abi-or-burning-out-maintainers/</link>
+      <guid isPermaLink="false">3e181ff6904f08761db6eecec95805845afdeaf4</guid>
+      <pubDate>Tue, 17 Nov 2026 09:37:31 GMT</pubDate>
+      <description>A pragmatic, data-driven architecture combining hardware PMU observability, double-buffered Rust CRDTs, architectural entropy auditing and automated invariant verification. 💡 Introduction: Beyond the “Rewrite vs. Stagnate” False Dichotomy In late 2026, the Linux kernel ecosystem faces a dual…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>Business Central 29.1 Adds Fixed Asset Journal Approvals. What Should Finance Review?</title>
+      <link>https://www.linkedin.com/pulse/business-central-291-adds-fixed-asset-journal-what-should-saallvi-a2t5f</link>
+      <guid isPermaLink="false">3cef3592fad79feee909c69e4013f547b83d0ea8</guid>
+      <pubDate>Tue, 17 Nov 2026 02:30:04 GMT</pubDate>
+      <description>A controller is reviewing a fixed asset journal before month-end. The amounts match the supporting worksheet, but one line uses the wrong depreciation book.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365</title>
+      <link>https://yzhums.com/77475/</link>
+      <guid isPermaLink="false">483d15094ac05b641fe10ec995fd7259647f2950</guid>
+      <pubDate>Tue, 17 Nov 2026 01:31:32 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to enter Company Details quickly using information from Microsoft 365.Business Central organizes business entities in companies. For each company, you must fill in some of the basic company details and relevant…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>Deep Linux Kernel Refactoring means TAME</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/16/solving-linuxs-scaling-wall-without-breaking-the-kernel/</link>
+      <guid isPermaLink="false">1ef4bfba3e0e74456241d7fa6bc3aea9343e3504</guid>
+      <pubDate>Mon, 16 Nov 2026 17:05:36 GMT</pubDate>
+      <description>Currently the Linux kernel team, especially the mantainers team, has hard times. Too much reviewing tasks. One reason is the by AI systems found mass of exploits. If you spend enough time staring at perf traces on a 128-core machine or reviewing diffs in mm/ and fs/ a hard truth emerges: Linux is…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>From an Excel file to Business Central with Copilot, then to a reusable skill</title>
+      <link>https://techspheredynamics.com/2026/11/16/copilot-business-central-excel-to-skill/</link>
+      <guid isPermaLink="false">3a4d054b6f77c74266d88dadf54fbfbec39fb3ce</guid>
+      <pubDate>Mon, 16 Nov 2026 15:01:00 GMT</pubDate>
+      <description>I tried Edit with Copilot in Business Central: it set up a price group, customer, item and prices from an Excel agreement, then saved the process as a skill.</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
+    <item>
+      <title>Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.</title>
+      <link>https://demiliani.com/2026/11/16/fewer-tools-better-agents-curating-the-dynamics-365-business-central-mcp-catalog/</link>
+      <guid isPermaLink="false">99b65e2f0af4d5183f20c1380f52aa292e440e92</guid>
+      <pubDate>Mon, 16 Nov 2026 13:52:57 GMT</pubDate>
+      <description>Model Context Protocol (MCP) makes it easy to turn REST APIs into tools that AI clients can discover, and that … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
+    <item>
+      <title>Business Central Mirroring to Microsoft Fabric: Power BI, Monitoring and Running It Well</title>
+      <link>https://tharangac.com/2026/11/business-central-mirroring-to-microsoft-fabric-power-bi-monitoring-and-running-it-well.html</link>
+      <guid isPermaLink="false">2feadc899afd8e1782b3f6a51134e185c4c2044c</guid>
+      <pubDate>Mon, 16 Nov 2026 12:11:13 GMT</pubDate>
+      <description>Getting Business Central data into a lake used to be the hard part. Now the hard part is knowing it is still arriving. That shift sounds small. It changes what the job looks like. This is the second of two posts on the native Business Central integration with Microsoft Fabric in 2026 release wave…</description>
+      <source url="https://www.tharangac.com/feed">TharangaC</source>
+    </item>
+    <item>
+      <title>Business Central Mirroring to Microsoft Fabric – How It Actually Works</title>
+      <link>https://tharangac.com/2026/11/business-central-mirroring-to-microsoft-fabric-how-it-actually-works.html</link>
+      <guid isPermaLink="false">fa02c24ade95bc1b47057d44290b4071ac6780d6</guid>
+      <pubDate>Mon, 16 Nov 2026 12:08:48 GMT</pubDate>
+      <description>How many different ways have you moved Business Central data into a data lake over the last five years? Be honest about the ones you would rather never maintain again. I have seen most of them. Power BI reports pulling straight from API pages. Azure Data Factory pipelines calling OData endpoints…</description>
+      <source url="https://www.tharangac.com/feed">TharangaC</source>
+    </item>
+    <item>
+      <title>Business Central Mirroring to Fabric: The Real Setup, Screen by Screen</title>
+      <link>https://tharangac.com/2026/11/business-central-mirroring-to-fabric-the-real-setup-screen-by-screen.html</link>
+      <guid isPermaLink="false">07cddbb808a22cf85e878d0430ae29b5f0354e7d</guid>
+      <pubDate>Mon, 16 Nov 2026 11:35:03 GMT</pubDate>
+      <description>The documentation always reads cleaner than the first time you click through it. I set up Business Central mirroring to Fabric end to end on a 29.1 sandbox, screenshotted every step, and found three places where the screens and the docs do not quite agree. The post Business Central Mirroring to…</description>
+      <source url="https://www.tharangac.com/feed">TharangaC</source>
+    </item>
+    <item>
+      <title>Going Stargazing with the Business Central Observatory</title>
+      <link>https://www.hougaard.com/going-stargazing-with-the-business-central-observatory/</link>
+      <guid isPermaLink="false">34513fb57f3ba88a888849744fb50939ac6770c8</guid>
+      <pubDate>Mon, 16 Nov 2026 11:01:00 GMT</pubDate>
+      <description>Eric “Waldo” Wauters has created a new, interesting MCP service called the BC Observatory. In this video, I go stargazing at the observatory. Join me:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
+    <item>
+      <title>Manage Per-Tenant Extensions in Business Central Admin Center: Install, Schedule, Update &amp; Uninstall</title>
+      <link>https://www.youtube.com/watch?v=lCgOkVp9_dU</link>
+      <guid isPermaLink="false">82ce1aa96924ab05a0d88a3fce84b3ea9daf9fd4</guid>
+      <pubDate>Mon, 16 Nov 2026 05:00:10 GMT</pubDate>
+      <description>Uploading per-tenant extensions (PTEs) is moving from the in-client Extension Management page to the Business Central Admin Center. Microsoft expects to remove the old upload path in 2027 release wave 1. In this video I take a simple Customer Loyalty extension through its whole lifecycle in the…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
+    </item>
+    <item>
+      <title>🌍 Amount Conversion to Favorite Currencies in Business Central</title>
+      <link>https://gerardorenteria.blog/2026/11/15/%f0%9f%8c%8d-amount-conversion-to-favorite-currencies-in-business-central/</link>
+      <guid isPermaLink="false">305072d49a5a4d6268c0786ef9cf43d1926eb580</guid>
+      <pubDate>Sun, 15 Nov 2026 13:56:14 GMT</pubDate>
+      <description>🌍 Amount Conversion to Favorite Currencies in Business Central (English version) 🌍 Conversión de importes a divisas favoritas en Business Central Seguro te ha pasado: estás en un pedido, un diario o un movimiento de cliente y quieres saber de manera rápida cuánto es ese importe en otras divisas,…</description>
+      <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
+    </item>
+    <item>
+      <title>🛠️ The Open ASRS-AI Engine v2.1: From Architectural Blueprint to the Extended Self-Regulating Edge Appliance</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/14/%f0%9f%9b%a0%ef%b8%8f-tri-hybrid-ai-engine-v2-1-from-architectural-blueprint-to-a-production-safe-self-regulating-edge-appliance/</link>
+      <guid isPermaLink="false">c2656318a5267ec61d1bf38a4086907ae7bd8851</guid>
+      <pubDate>Sat, 14 Nov 2026 18:06:47 GMT</pubDate>
+      <description>When I published the original blueprint for the $3,800 The Open ASRS-AI Workstation — combining Dual AMD GPUs, an always-on Edge TPU and a RISC-V Inference ASIC — the main target was to design a powerful NVIDIA free AI system. But that was just the beginning. Further research raised some…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>🛠️ Breaking the Monolithic GPU Monopoly: Building the Ultimate $3,800 Open ASRS-AI Workstation for Industrial Edge LLMs</title>
+      <link>https://moxie4nav.wordpress.com/2026/11/14/%f0%9f%9b%a0%ef%b8%8f-breaking-the-monolithic-gpu-monopoly-building-the-ultimate-3800-tri-hybrid-ai-workstation-for-industrial-edge-llms/</link>
+      <guid isPermaLink="false">9614a7066f17133b89071d9ebdaae11facfbdc21</guid>
+      <pubDate>Sat, 14 Nov 2026 18:01:58 GMT</pubDate>
+      <description>In my previous architectural teardown, I demonstrated how a dual consumer GPU pool could decisively crush the “Memory Wall” for under $2,000. However, that was the architecture with NVIDIA gpus. That is not the only possible architecture. So let’s start with the deep dive. To build an agile,…</description>
+      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
+    </item>
+    <item>
+      <title>Business Central 29: What’s New in the MCP Server?</title>
+      <link>https://thinkaboutit.be/2026/11/business-central-29-whats-new-in-the-mcp-server/</link>
+      <guid isPermaLink="false">2801fc665391b4df22afedb965b0dc93ad13b21a</guid>
+      <pubDate>Sat, 14 Nov 2026 13:41:26 GMT</pubDate>
+      <description>The Business Central MCP server is becoming more interesting. With 2026 release wave 2, Microsoft introduces: new data query tools that allow AI agents to retrieve and analyze Business Central data without requiring predefined APIs. improvements to MCP server configuration and administration.…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
+    <item>
+      <title>Como los agentes están cambiando nuestros procesos: Caso de uso Business Central</title>
+      <link>https://msdyn365bc.blogspot.com/2026/11/como-los-agentes-estan-cambiando.html</link>
+      <guid isPermaLink="false">546faea8419a63c6865391b8238cf5843c9586c9</guid>
+      <pubDate>Sat, 14 Nov 2026 07:08:00 GMT</pubDate>
+      <description>14 november 2026 Evento: https://www.communitydays.org/event/2026-11-13/ai-virtual-days-2026 Microsoft Speakers Hub en Español AI Virtual Days 2026 Tipo: Virtual I delivered the virtual session “How Agents Are Changing Our Processes: A Business Central Use Case” , focused on how AI and agentic…</description>
+      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
+    </item>
+    <item>
+      <title>I Need Coffee - Episode 231 - Four Things</title>
+      <link>https://www.youtube.com/watch?v=_vQ4yjotOCA</link>
+      <guid isPermaLink="false">bce72d938c49f652273cbbe0d1dc0ef2c4bf6754</guid>
+      <pubDate>Sat, 14 Nov 2026 05:49:43 GMT</pubDate>
+      <description>This morning Steve sips an artisanal latte and talks about adventures with Automated M365 Security Audit, BC Job Queue Reliability, BC Customer Onboarding, Licensing and Payments!</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
+    </item>
+    <item>
+      <title>Business Central v29: ModuleInfo Gets Four New Runtime 18 Values</title>
+      <link>https://aardvarklabs.blog/2026/11/13/business-central-v29-moduleinfo-gets-four-new-runtime-18-values/</link>
+      <guid isPermaLink="false">2dd3840f6dd5fadc56db4ccc734ac3244a6c450b</guid>
+      <pubDate>Fri, 13 Nov 2026 13:00:00 GMT</pubDate>
+      <description>Business Central v29 quietly shipped a nice upgrade for developers working with ModuleInfo. If you’ve ever pulled module metadata using NavApp.GetCurrentModuleInfo, you already know the standard Runtime 17 fields: name, ID, version, publisher, dependencies, and so on. With Runtime 18, we now get…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
+    <item>
+      <title>Copilot Studio | The Copy It Calls (Upgraded)</title>
+      <link>http://www.theworkbench.blog/2026/11/copilot-studio-copy-it-calls-upgraded.html</link>
+      <guid isPermaLink="false">b88777d08bb158313cef71415dac8e76f4f29fe8</guid>
+      <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Copilot Studio will now move an agent from one harness to another, and you start it by typing a sentence into the home page: "upgrade my Coffee Coach agent." It carries over the instructions, the tools and the suggested prompts, and it can rebuild your topics as skills or workflows. It does not…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
+    <item>
+      <title>AI and prompt injections: the invoice that approves itself.</title>
+      <link>https://demiliani.com/2026/11/13/ai-and-prompt-injections-the-invoice-that-approves-itself/</link>
+      <guid isPermaLink="false">268d4d6ecee1fa54371ea914746185d3583ef795</guid>
+      <pubDate>Fri, 13 Nov 2026 10:22:58 GMT</pubDate>
+      <description>Few days ago in a local Azure event I talked about the importance of raising the bar of security in … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
+    <item>
+      <title>20261109 - Not a Developer No Problem! Deploy &amp; Embed Power BI Apps in Business Central</title>
+      <link>https://www.youtube.com/watch?v=7lxkboRGw28</link>
+      <guid isPermaLink="false">b618d8214e2656d79da2bc202c82a29a5e7635e9</guid>
+      <pubDate>Fri, 13 Nov 2026 09:41:21 GMT</pubDate>
+      <description>Want to embed your Power BI reports into Business Central, but you're not a developer? No problem—this session is for you! Whether you're using the new out-of-the-box Power BI app or creating your own custom reports, we’ll walk you through everything you need to know. You’ll learn how to deploy…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29.1): Use batch totals for payment journals</title>
+      <link>https://yzhums.com/77363/</link>
+      <guid isPermaLink="false">81e14e269c4ef6349533486e65c368a3e2491716</guid>
+      <pubDate>Fri, 13 Nov 2026 01:13:19 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>What Is Holding Your Microsoft Dynamics 365 Business Central Back?</title>
+      <link>https://www.smarterd365.com/blog/what-is-holding-your-microsoft-dynamics-365-business-central-back</link>
+      <guid isPermaLink="false">e04783344f0c9f7a8439b3d869a87bbaf2b1fe87</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Still running with spreadsheets at month end after go live? A new system is rarely the answer. Getting more from Microsoft Dynamics 365 Business Central starts with three questions: how it was set up, how your team was trained and what was tested.</description>
+      <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
+    </item>
+    <item>
+      <title>BC Friday Tips #88 Extract Apps from a Docker Container</title>
+      <link>https://thatnavguy.com/blog/2026/bc-friday-tips-88-extract-apps-from-docker-container/</link>
+      <guid isPermaLink="false">ca028f7bb035f5430ce22f7f48a482abbaa70271</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Copy the Applications folder from a Business Central Docker container to your local PC.</description>
+      <source url="https://thatnavguy.com/feed/">That NAV Guy</source>
+    </item>
+    <item>
+      <title>About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)</title>
+      <link>https://duiliotacconi.com/2026/11/12/about-online-upgrades-to-dynamics-365-business-central-2026-wave-2-v29/</link>
+      <guid isPermaLink="false">ef6ae1b0cfc137008ce743e58d1a2fa72ad2bc12</guid>
+      <pubDate>Thu, 12 Nov 2026 17:06:49 GMT</pubDate>
+      <description>Directions EMEA 2026 in Paris was a blast. Chapeau to the organizers. Such beastie is hard to make it happens and satisfy 3.5K attendees. I have learned a new term: “Loopify”. Fun and so real at the same time. But heart throbbed most when I made all the same step as John Wick in Montmartre...…</description>
+      <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
+    </item>
+    <item>
+      <title>The Copilot Bundle Fixes the Per-User Price. It Doesn't Price the Agents.</title>
+      <link>https://www.linkedin.com/pulse/copilot-bundle-fixes-per-user-price-doesnt-agents-ammolh-saallvi-sw1xf</link>
+      <guid isPermaLink="false">83bb68e8073e9f3377716346021948b04eee9a27</guid>
+      <pubDate>Thu, 12 Nov 2026 06:59:17 GMT</pubDate>
+      <description>When Microsoft announced bundles of Business Central with Microsoft 365 Copilot Business at Directions EMEA, the headline numbers were easy to remember: $95 per user per month with Essentials, $125 with Premium, available from January 1, 2027. Those figures answer one question, which is what a seat</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)</title>
+      <link>https://yzhums.com/77184/</link>
+      <guid isPermaLink="false">119843a2b6111a192aeb5d9a689e1b4eed662fb8</guid>
+      <pubDate>Thu, 12 Nov 2026 04:08:56 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>Your CFO Loves It, Your Warehouse Doesn't: 8 Sage Intacct Alternatives Compared</title>
+      <link>https://www.abccgroup.com/post/sage-intacct-alternatives-compared</link>
+      <guid isPermaLink="false">82b169953d1e6c29c187e8bfecc67062007a6dea</guid>
+      <pubDate>Wed, 11 Nov 2026 20:28:46 GMT</pubDate>
+      <description>Sage Intacct Alternatives Snapshot Why teams leave: Sage Intacct alternatives usually come up when operations outgrow a finance-first system, especially once inventory and production enter the picture. The shortlist: Business Central leads for Microsoft 365 companies, while NetSuite suits…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Jet Reports Business Central: Close the Month Without the Copy-Paste Marathon</title>
+      <link>https://www.abccgroup.com/post/jet-reports-business-central</link>
+      <guid isPermaLink="false">cd43acf8df9ef673bd3d344c2c9ca5cfae8aadce</guid>
+      <pubDate>Wed, 11 Nov 2026 19:43:09 GMT</pubDate>
+      <description>Jet Reports Business Central Snapshot What it is: Jet Reports Business Central is an Excel add-in that reads your ERP tables directly. Reports refresh with one click and follow the security you already set in Business Central. Click any number to drill down to the entries behind it. How it…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>DUG Digest November 2027</title>
+      <link>https://www.linkedin.com/pulse/dug-digest-november-2027-dynamics-user-group-70p4e</link>
+      <guid isPermaLink="false">a8e05ca86dbcbbcb7c94b3aa1212af9ef6b9b564</guid>
+      <pubDate>Wed, 11 Nov 2026 18:01:43 GMT</pubDate>
+      <description>Welcome to the November 2026 edition of DUG Digest! November is here, and Convergence is less than a month away. DynamicsCon 2027 is already taking shape.</description>
+      <source url="https://rss.app/feeds/GO9L7VwBjK4ITP1C.xml">DUG Digest | LinkedIn</source>
+    </item>
+    <item>
+      <title>Visual Studio Code – versions</title>
+      <link>https://gerardorenteria.blog/2026/11/11/visual-studio-code-version-updated/</link>
+      <guid isPermaLink="false">4aaad2468977ed1d417cabfa7b3b51bcc6c0e9fa</guid>
+      <pubDate>Wed, 11 Nov 2026 16:52:00 GMT</pubDate>
+      <description>[ESP] En el siguiente enlace puedes ver leer los cambios relacionados a la versión vigente: [ENG] In the following link you can read the changes related to the current version: Versions – Official Page 🔴 VS Code Release Highlights November 2026 (version 1.146) Inbox mode (Experimental) – Focus on…</description>
+      <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
+    </item>
+    <item>
+      <title>Agent Maron &amp; waldo: Mission AL Runner</title>
+      <link>https://waldo.be/2026/11/11/agent-maron-waldo-mission-al-runner/</link>
+      <guid isPermaLink="false">a8d4d8527d07dbfb9cea840d530d27c187bc0e5c</guid>
+      <pubDate>Wed, 11 Nov 2026 13:56:14 GMT</pubDate>
+      <description>A short story. The timestamps, the quotes and the numbers are real. So are the agents. I. The briefing Every mission starts with a problem. Mine was a number: 4 hours and 20 minutes. That’s h…</description>
+      <source url="https://rss.app/feeds/OLxPi6Fw5TwXs8YW.xml">waldo.be (via rss.app)</source>
+    </item>
+    <item>
+      <title>Business Central is transitioning to .NET 10</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/business-central-is-transitioning-to.html</link>
+      <guid isPermaLink="false">20d5ea8e0487a97c80096884bdb39e0d94577590</guid>
+      <pubDate>Wed, 11 Nov 2026 13:13:41 GMT</pubDate>
+      <description>The short version Microsoft is moving supported Business Central releases from .NET 8 to .NET 10, online and on-premises. If you are online, Microsoft does this for you For Business Central online, the transition is handled under the hood. Microsoft migrates the environment during its configured…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Expense Agent just got half as expensive, and you can now try it for free</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/expense-agent-just-got-half-as.html</link>
+      <guid isPermaLink="false">42ffbdc582ec175535761e74fa7181fb1329f45d</guid>
+      <pubDate>Wed, 11 Nov 2026 12:49:09 GMT</pubDate>
+      <description>If you skipped Directions EMEA, you missed the most practical Expense Agent news since it went into preview: the per-expense cost is being cut in half, and a free trial is coming so you can evaluate the agent without opening a billing conversation first. What changed Two things, both landing with…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?</title>
+      <link>https://thinkaboutit.be/2026/11/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-1/</link>
+      <guid isPermaLink="false">07e0bc38909e08b91caabfdea5e839316dd3bf0b</guid>
+      <pubDate>Wed, 11 Nov 2026 09:21:16 GMT</pubDate>
+      <description>Business Central update 29.1 is now available, bringing the first minor update for 2026 release wave 2. Alongside the usual hotfixes, Microsoft has included several new features across finance, agents, administration, and country-specific functionality. Here’s what’s included in this update.…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
+    <item>
+      <title>Who Actually Needs the Business Central + Copilot Bundle?</title>
+      <link>https://www.linkedin.com/pulse/who-actually-needs-business-central-copilot-bundle-ammolh-saallvi-8nglf</link>
+      <guid isPermaLink="false">350909cf141466a59e37c0478b705c2aea8a740c</guid>
+      <pubDate>Wed, 11 Nov 2026 04:49:22 GMT</pubDate>
+      <description>A customer has 40 Business Central users. At renewal, someone asks whether all 40 should move to the new Business Central + Copilot bundle.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29.1): Cross-environment Master Data Management</title>
+      <link>https://yzhums.com/77263/</link>
+      <guid isPermaLink="false">f19d584ba31853d79971eaab9592323b6751bf78</guid>
+      <pubDate>Wed, 11 Nov 2026 01:41:46 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>The Food ERP Wake-Up Call Hiding in Your Supplier Contracts</title>
+      <link>https://www.abccgroup.com/post/the-food-erp</link>
+      <guid isPermaLink="false">f6dc104727840e9acbd3fc81c533dd6afdef5f31</guid>
+      <pubDate>Tue, 10 Nov 2026 21:49:19 GMT</pubDate>
+      <description>Food ERP Snapshot Your customers set the deadline that counts. Major retailers already expect FSMA 204 traceability data, years ahead of FDA enforcement. The 24-hour rule is your test. If your team can't hand the FDA lot records within a day, your system has a gap. Business Central is a proven…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Secrets in Business Central Extensions: SecretText, IsolatedStorage, and Credential Leaks</title>
+      <link>https://oussamasabbouh.com/2026/11/10/secrets-in-business-central-extensions-secrettext-isolatedstorage-and-credential-leaks/</link>
+      <guid isPermaLink="false">2aea844c905b3469c9ea339822085dd08fae6be9</guid>
+      <pubDate>Tue, 10 Nov 2026 14:40:06 GMT</pubDate>
+      <description>Your Business Central extension successfully connects to an external API. Authentication works, requests are processed, and everything looks fine. But that doesn't necessarily mean the API key is secure. Where is the credential stored? Can someone see it while debugging? Could another extension…</description>
+      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
+    </item>
+    <item>
+      <title>Copilot Studio | Scoped for the Agent, Open to the URL</title>
+      <link>http://www.theworkbench.blog/2026/11/copilot-studio-scoped-for-agent-open-to.html</link>
+      <guid isPermaLink="false">652f9241931ab58b5765cf46d0a3e3936430e158</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <description>An order-qualification demo I built for a conference runs on three Copilot Studio specialist agents, and they have genuinely different permissions. The Sales agent cannot pull a credit profile. The Finance agent cannot see inventory. That finding, and why the maker portal hides it behind a single…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
+    <item>
+      <title>Vibe Coding: Just because you can, doesn’t mean you should</title>
+      <link>https://lubenheimer.com/vibe-coding-just-because-you-can-doesnt-mean-you-should/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=vibe-coding-just-because-you-can-doesnt-mean-you-should</link>
+      <guid isPermaLink="false">59051e2589b572ec3e4431e4a2bcbfd3af34b7e3</guid>
+      <pubDate>Tue, 10 Nov 2026 07:32:06 GMT</pubDate>
+      <description>4. Nov. 2026 · @Marco Lubig How much of your AL do you still type yourself? That is the question I opened my second session at Directions EMEA 2026 in Paris with, together with the answer from my own team: 17 BC developers, last month, self-reported. Median 50 percent typed...</description>
+      <source url="https://lubenheimer.com/feed/">Lubenheimer</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 08: Stock adjustment with Directed.</title>
+      <link>https://www.youtube.com/watch?v=jAq1WOQ_Ly8</link>
+      <guid isPermaLink="false">fbfdd785939c08cf5ef8f972f3eb2f73923e0b4f</guid>
+      <pubDate>Tue, 10 Nov 2026 06:10:33 GMT</pubDate>
+      <description>How to adjust stock at a location with directed put-away and pick in Dynamics 365 Business Central using warehouse item journal followed by calculate warehouse adjustment in item journal. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website:…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory &amp; Warehousing Guide 07: Moving Stock from Directed location.</title>
+      <link>https://www.youtube.com/watch?v=paZfafHo5ko</link>
+      <guid isPermaLink="false">0a65845f5057fed6683ed628898509253d2111c8</guid>
+      <pubDate>Tue, 10 Nov 2026 06:07:02 GMT</pubDate>
+      <description>How to move stock out of a location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics después de Directions EMEA 2026</title>
+      <link>https://msdyn365bc.blogspot.com/2026/11/dynamics-despues-de-directions-emea-2026.html</link>
+      <guid isPermaLink="false">f86c5f1edf29e23b8973ccea45d6cdfd72947e47</guid>
+      <pubDate>Tue, 10 Nov 2026 06:06:00 GMT</pubDate>
+      <description>10 november 2026 Evento: https://companial.com/es/connect-espana-2026/ Companial Connect Tipo: in person Dynamics después de Directions EMEA 2026</description>
+      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 06: Walkthrough with Directed</title>
+      <link>https://www.youtube.com/watch?v=XlOwbxv8msQ</link>
+      <guid isPermaLink="false">578a2073aee90430686af2239eaece238161c9d8</guid>
+      <pubDate>Tue, 10 Nov 2026 06:04:41 GMT</pubDate>
+      <description>Walk through a purchase and a sale through a directed put away and pick warehouse location in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 05: Walkthrough without Directed</title>
+      <link>https://www.youtube.com/watch?v=JtwC_tDOS8Y</link>
+      <guid isPermaLink="false">c6a7b691a9a867eadedb59db8715e5ba5ccd1db9</guid>
+      <pubDate>Tue, 10 Nov 2026 06:01:52 GMT</pubDate>
+      <description>Walkthrough a purchase and sales through warehouse without Directed put away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>November 2026 Cumulative Updates for Dynamics 365 Business Central</title>
+      <link>https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/</link>
+      <guid isPermaLink="false">4e21d0ea8720664ec897a8c0f9e53866635e7fcb</guid>
+      <pubDate>Mon, 09 Nov 2026 14:50:21 GMT</pubDate>
+      <description>November 2026 cumulative updates, covering Business Central on-premises 29.1, 28.7 and 27.13. Online tenants move to 29.1 over the coming weeks.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 04: Directed Put away and Pick Setup</title>
+      <link>https://www.youtube.com/watch?v=mQ8TDokcX7o</link>
+      <guid isPermaLink="false">18c929a246d9c3ddfca2d56188cf3e73499176ae</guid>
+      <pubDate>Mon, 09 Nov 2026 14:46:45 GMT</pubDate>
+      <description>How to set up a warehouse location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+  </channel>
+</rss>

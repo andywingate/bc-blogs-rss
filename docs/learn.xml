@@ -1,0 +1,1476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>D365 BC Learn Updates</title>
+    <link>https://andywingate.github.io/bc-blogs-rss/</link>
+    <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
+    <language>en</language>
+    <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 27 Nov 2026 13:03:00 GMT</lastBuildDate>
+    <ttl>30</ttl>
+    <item>
+      <title>Using Event Log to Monitor Long-Running SQL Queries - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log</link>
+      <guid isPermaLink="false">f849c1419e6dd9c63484877e152933aaa60fc913</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Use Windows Event Viewer to investigate long-running SQL queries in Business Central and inspect SQL statements and AL call stacks for optimization.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Business Central Offer FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer</link>
+      <guid isPermaLink="false">f156710abf0b5244f7a956eb63bbbb7badc3f99c</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Find answers about Business Central Marketplace package types, app identity, automated submissions, and installation for Contact me listings.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Marketplace App Previews FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview</link>
+      <guid isPermaLink="false">e09e456233f930e7ee1de621ba2be299c5b9fafa</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to install and publish preview versions of Business Central Marketplace apps, manage preview keys, and validate preview dependencies.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Troubleshooting: Long Running SQL Queries Involving FlowFields - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshooting-queries-involving-flowfields-by-disabling-smartsql</link>
+      <guid isPermaLink="false">d93595c4cc753c2f4786dca04c3a829154c974b6</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Troubleshoot slow pages in Business Central on-premises by disabling SmartSQL to isolate FlowField queries and investigate their execution plans.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>FAQ about Library &amp; Dependency Apps in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries</link>
+      <guid isPermaLink="false">d0b4951124f0ea2f07eb064f2323dfa7baa0ef18</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how Business Central library and dependency apps are installed, validated, and updated, including manifest requirements and Marketplace offers.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Technical Validation Checklist - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission</link>
+      <guid isPermaLink="false">cb3aa54851ea2356adf87c6cb86c23f9bfa590fb</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Server instance settings - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/server-instance-settings</link>
+      <guid isPermaLink="false">a5dab831a6c33893757dc25872e8a34dba990733</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Configure Business Central Server instance settings for security, extensions, APIs, and performance. Find keys fast and apply changes with PowerShell.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Optimizing SQL Server Performance with Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance</link>
+      <guid isPermaLink="false">909f5497d7cf944de29e2ab52a08e0b5078eb987</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Describes how to optimize performance when accessing data from the SQL Server database.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Technical Validation Process FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process</link>
+      <guid isPermaLink="false">896908f0786713f63a5f78c66fc80381b89d6521</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Performance of Business Central On-Premises Installations - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/performance/performance-onprem</link>
+      <guid isPermaLink="false">88a46a62d3d211348c234a4ad38abd90cc8afcd3</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to tune the technology stack, scale components, and measure performance for Business Central on-premises installations.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Configure Microsoft Entra authentication with OpenID Connect - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-openid-connect</link>
+      <guid isPermaLink="false">71b3b92fd2d595b167c216283a960239f65e1f6e</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to authentication Business Central users by using Microsoft Entra ID with OpenID Connect.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Authenticating Business Central Users with Microsoft Entra ID - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview</link>
+      <guid isPermaLink="false">6a0e4867638ecd06ea4c275c7088b0c406b034f1</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview about using Microsoft Entra authentication in Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Marketplace App Identity FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-identity</link>
+      <guid isPermaLink="false">65918f45fbfc7207322595c2df60db8cf11fa892</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to rename Marketplace apps, change publishers, and manage app IDs and dependencies when submitting extensions for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Develop and Maintain Marketplace Apps FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-develop-maintain</link>
+      <guid isPermaLink="false">4d82c987d983f9e00d2b2bee7fdc230a7aa99f88</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Describes the most common questions you might have when developing and maintaining Marketplace apps for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Channels for Questions and Issues FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-channels</link>
+      <guid isPermaLink="false">4c72ea8f09f587080c1d70f05793a81b476162fa</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Find the right support channel for Business Central Marketplace submissions, validation failures, app installation issues, and BcContainerHelper questions.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Performance Articles for AL Developers - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/performance/performance-developer</link>
+      <guid isPermaLink="false">47f38f212f3c5560c3fb5537a61808bf97041e21</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Names, Affixes, and ID Ranges FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-name-affix-range</link>
+      <guid isPermaLink="false">42ca0bc4351e252351d9961258f8af2df005ad71</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Find answers about publisher affixes, object ID ranges, namespaces, and object name limits when preparing Business Central apps for Marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Manage and Submit Business Central Offers FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-offer</link>
+      <guid isPermaLink="false">35e662a737c575276c6cf3af3f473da2a864666d</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to submit and publish Business Central offers in Partner Center, update Marketplace listings, and monitor technical validation results.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Technical Validation FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq</link>
+      <guid isPermaLink="false">28f1ebdc880dfd93791540a2a34c799597f9bc22</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Find answers about technical validation, app identity, previews, offers, and support channels when submitting Business Central apps to Marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Troubleshoot SAML2 Token Errors in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshooting-saml2-token-not-valid-because-validity-period-ended</link>
+      <guid isPermaLink="false">2564a278cbaccd466cd8ec0a3b4c352f5c681646</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Troubleshoot expired SAML2 tokens in legacy Business Central deployments that use Microsoft Entra ID, and identify guidance for the Windows client.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Configuring Business Central Server for outdated versions - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived</link>
+      <guid isPermaLink="false">24b8bd346d0205367d0e611ba8f4bd5eee587d66</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Configure and modify settings in the Setup or Installed Business Central Server using the Administration Console and PowerShell Cmdlets.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central App Testing FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-test</link>
+      <guid isPermaLink="false">1cc55e1e631aabef00dee206fab8237464ba1da9</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to test Business Central Marketplace apps across releases and countries/regions, verify upgrade paths, and distinguish testing from validation.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>User Authentication with NavUserPassword - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-navuserpassword</link>
+      <guid isPermaLink="false">19e224c4e8e26c02268a513f75ea4e918ae5a70a</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to set up NAVUserPassword for authenticating users.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Lifecycle of Apps and Extensions FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq</link>
+      <guid isPermaLink="false">1405730bb05a07c2949fc8d36534bc5416d0110a</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to submit Marketplace app updates for Business Central, manage compatible versions, test upgrades, and handle critical customer hotfixes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Code-Signing Validation FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign</link>
+      <guid isPermaLink="false">0d2f96f36d186b507a2f465bd892109def6cd9df</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Find answers about signing Business Central apps for Marketplace, including certificate requirements, Azure Key Vault, and PFX signing.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>User Authentication with Microsoft Entra ID for Single Sign-on - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-active-directory</link>
+      <guid isPermaLink="false">0b9fcca91be423cfd903d367c62c1ac4e5f6cf06</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Associate an existing Microsoft account with user account to achieve single sign-on between the Web client and Microsoft 365.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Monitoring Long-Running SQL Queries in the Event Log - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log</link>
+      <guid isPermaLink="false">00f9a47e00e39d45dfb1d65a58dac5d72a17c903</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Monitor long-running SQL queries from Business Central Server in the Windows event log and Application Insights to investigate slow database operations.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Autofill fields with Copilot (preview) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot</link>
+      <guid isPermaLink="false">f3c65c4e30587af5dc44c4f522d0aca0772df66e</guid>
+      <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
+      <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Data movement across geographies for Business Central Copilot and agent capabilities - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ai-copilot-data-movement</link>
+      <guid isPermaLink="false">d625a70b26ca96356100236129cd282c07c57b06</guid>
+      <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
+      <description>Learn how data that's used in copilot features in Dynamics 365 Business Central moves across geographies where Azure OpenAI Service isn't available by default.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Save Business Contacts to Microsoft Outlook - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/save-business-contacts-to-outlook</link>
+      <guid isPermaLink="false">95e504d48775fd54a978cc1eb78f4987d69c74fd</guid>
+      <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
+      <description>Learn how to synchronize Business Central contacts with Microsoft Outlook and Teams to streamline communication and access contact details effortlessly.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Responsible AI FAQ for Autofill (preview) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-autofill</link>
+      <guid isPermaLink="false">33c3f670d1ba4c6626bc577b5c5256af81be60a0</guid>
+      <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
+      <description>Learn about the AI technology of Autofill in Business Central, considerations, details about how AI is used, tested, evaluated, and limitations.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>System requirements for Business Central 2026 release wave 2 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v29</link>
+      <guid isPermaLink="false">a766072602d8b2475a6af69b1ed6c763d4c3445e</guid>
+      <pubDate>Thu, 26 Nov 2026 13:03:00 GMT</pubDate>
+      <description>This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 29 on-premises.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>System requirements for Business Central 2025 release wave 2 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v27</link>
+      <guid isPermaLink="false">a5fd57469ef909239819a0e9b8e41e4391861557</guid>
+      <pubDate>Thu, 26 Nov 2026 13:03:00 GMT</pubDate>
+      <description>This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 27 on-premises.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>System requirements for Business Central 2026 release wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v28</link>
+      <guid isPermaLink="false">96ce20f3d320790529751ecc304f6632d7d59eff</guid>
+      <pubDate>Thu, 26 Nov 2026 13:03:00 GMT</pubDate>
+      <description>This article provides the specifications of minimum hardware and software requirements to install and run Business Central version 28 on-premises.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Analyzing Marketplace Submission Validation Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace</link>
+      <guid isPermaLink="false">65e876d437b2f540630c31b3edae5e87b838ef30</guid>
+      <pubDate>Wed, 25 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze Business Central Marketplace submission validation telemetry to track validation stages, identify diagnostics, and investigate publication failures.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central AI Resources for Copilot Development - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources</link>
+      <guid isPermaLink="false">1f0def379e21c44e805c3e14c8ab84ba3fba30ef</guid>
+      <pubDate>Wed, 25 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to choose between Microsoft-managed Business Central AI resources and your own Azure OpenAI subscription for Copilot in Marketplace extensions.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Mirroring to Microsoft Fabric FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/fabric-faq</link>
+      <guid isPermaLink="false">f721e2a1c6e471b9e92c50639be7f435fb3c8b77</guid>
+      <pubDate>Mon, 23 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get answers about availability, setup, supported data, synchronization, capacity, and licensing for mirroring Business Central data to Fabric.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Country/Regional Availability and Supported Languages - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-countries-and-translations</link>
+      <guid isPermaLink="false">4abe810095752bc7824798b282647af9d277d582</guid>
+      <pubDate>Mon, 23 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn where Business Central is available, which languages are supported, and how partners deliver localized solutions through Microsoft commercial marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central and Microsoft Teams FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/teams-faq</link>
+      <guid isPermaLink="false">870174b79137ffad8ed5144b199de3a286a59f2f</guid>
+      <pubDate>Thu, 19 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Get answers about Business Central in Microsoft Teams, including contact search, shared cards, tabs, permissions, guest access, and card details.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>OneDrive in Business Central FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-onedrive-faq</link>
+      <guid isPermaLink="false">0cb87636ab326de4dd9389a940d938a67ca4169c</guid>
+      <pubDate>Thu, 19 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Get answers for some typical questions about working with OneDrive for work or school (formerly known as OneDrive for Business) and Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service overview for Business Central online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/service-overview</link>
+      <guid isPermaLink="false">9c6c82b60d7302dc6f96b217d81324be4febf364</guid>
+      <pubDate>Thu, 19 Nov 2026 19:03:00 GMT</pubDate>
+      <description>Find links to information about the underlying service's maintenance schedule, and the systems that make Business Central online a reliable platform for your business.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 25.3 for Microsoft Dynamics 365 Business Central 2024 release wave 2 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-25-3</link>
+      <guid isPermaLink="false">10c4fab530b03cc443fa7bbd24ce1b7287f76599</guid>
+      <pubDate>Thu, 19 Nov 2026 19:03:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 25.3 update of Business Central online, which is part of 2024 release wave 2.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Azure OpenAI Service and Business Central data - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/azure-openai-data</link>
+      <guid isPermaLink="false">d98f1e1c97fe0e320277d008286aa02539d235ed</guid>
+      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
+      <description>Understand how Azure OpenAI Service processes Business Central data when using Copilot. Learn security, privacy, and compliance aspects.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Local functionality and localization strategy - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/about-localization</link>
+      <guid isPermaLink="false">a8c817fca664dba064d7f439f608165d84080b20</guid>
+      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
+      <description>Learn about local availability and regulatory compliance in Business Central for the countries/regions where Microsoft provides the local functionality.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Audit Trail and Edit Logs for Accounting Software in India - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/india/india-audit-trail-edit-logs-accounting-software</link>
+      <guid isPermaLink="false">61dd90aa2ae0af1712d511aabd0cd15e725b5035</guid>
+      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
+      <description>Review audit registers, configurable change logs, and accounting record controls in Business Central for India, with historical legislation context.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Troubleshoot Issues with Self-Service Sign-Up - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ui-troubleshoot-self-signup</link>
+      <guid isPermaLink="false">5b3ab93ba778c8d2eeb7252a4460bbef80fac618</guid>
+      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
+      <description>Learn about the most common reasons why you may not be able to complete the signup to Business Central, and ways to work around them.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Deprecated features in the application - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/deprecated-features-w1</link>
+      <guid isPermaLink="false">9ae7dc8249c13077fb5ef4b74083ed789ee40e8b</guid>
+      <pubDate>Wed, 18 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes the features that have been moved, removed, or replaced in the W1 version.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>What's New or Changed in Business Central 2026 release wave 2 - Update 29.1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-1</link>
+      <guid isPermaLink="false">ea8c0c17be27dcf3bc5a848eb5836c51027733ce</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 29.1 update of Business Central online, which is part of 2026 release wave 2.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>FAQ for suggest item substitutions with Copilot - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/faq-suggest-item-substitutions-with-copilot</link>
+      <guid isPermaLink="false">e91caceea485ec900f1d0d7cb1cfe9e077ec2ef3</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>This FAQ provides information about an AI feature in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Managing Updates in the Admin Center - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-update-management</link>
+      <guid isPermaLink="false">e8743572557ac59672b8345d21b41472f53376aa</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Use the Business Central administration center to manage environment updates, including setting update windows and update dates.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central On-Premises to Online Migration Overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises</link>
+      <guid isPermaLink="false">e0409d81f60c03c4d1139b837845dd30d51e93d2</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>This article provides an overview of how the migration works from Business Central on-premises and the necessary tasks for completing the migration.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Monitoring and Analyzing Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-overview</link>
+      <guid isPermaLink="false">de3689e8918fb400843086a8791fae3b16e083ae</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Monitor Business Central environments and extensions with Application Insights telemetry to diagnose errors, analyze performance, and track usage.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Run and Manage Cloud Migration Data Replication - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run</link>
+      <guid isPermaLink="false">d9e62ac3c27d138f32c1dd25a74c7afa1352c8b1</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to run and monitor cloud migration data replication from an on-premises database to Business Central online and resolve replication errors.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Managing Production and Sandbox Environments - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-environments</link>
+      <guid isPermaLink="false">d493160c3f13d1320c67903c287b703743637f15</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to use Business Central admin center to manage tenant environments, both sandbox and production.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>What's New or Changed in Business Central 2025 Release Wave 1 Update 26.0 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-26-0</link>
+      <guid isPermaLink="false">d29bad52a0230d0fdf280e2a9f4f3e0a6670e560</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 26.0 update of Business Central online, which is part of 2025 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Run a Cloud Migration Data Upgrade - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-data-upgrade</link>
+      <guid isPermaLink="false">cfc8ce5982f1c4eb92fc34e4ae1772fdf98791a7</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to prepare for and run a data upgrade during Business Central cloud migration, monitor progress, and handle upgrade errors.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Resources for partners - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
+      <guid isPermaLink="false">c8ad4cfd8408e4f003263c7de0ba7b522c7551bf</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Dynamics SL Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-sl-overview</link>
+      <guid isPermaLink="false">c4e2d55da4dd7102d51db5f2fce74ecde3b7a023</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Understand how Dynamics SL cloud migration works, from assessment and setup through data replication, company-level transformation, testing, and going live.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Analyzing Extension Lifecycle Trace Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-extension-lifecycle-trace</link>
+      <guid isPermaLink="false">c41c4342709ef815fbfd410d7d9287f1e61710be</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Analyze Business Central extension lifecycle telemetry to track publishing, installation, synchronization, updates, and failures across environments.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Set Up Business Central Data Mirroring to Microsoft Fabric - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-fabric-mirroring</link>
+      <guid isPermaLink="false">c1bb7aa25802bdb936a2741a8495636204fc8096</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Prepare Microsoft Fabric, connect Business Central to an open mirrored database, and select the companies and tables to synchronize.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Business Central Upgrade Planning and Considerations - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/upgrade-considerations</link>
+      <guid isPermaLink="false">c0aa35aef960092febfd80ab836f3c351d4040be</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Review application, customization, schema, and data considerations when upgrading a Dynamics NAV solution to Business Central on-premises.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Optional Features Now Mandatory - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features</link>
+      <guid isPermaLink="false">b905c00be26988606a83d5b6e6a5dcf9982725e9</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn about the features that were optional but are now mandatory.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Connect to Microsoft Dataverse - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-how-to-set-up-a-dynamics-crm-connection</link>
+      <guid isPermaLink="false">b87ccda6f85609e9eec4670399147e42205bbfc1</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Set up a connection between Business Central and Dataverse. Businesses typically create the connection to integrate data with another Dynamics 365 app.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Manage Business Central Cloud Migration - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-manage</link>
+      <guid isPermaLink="false">af784230cd3162b8ae04a7770110642d53faca94</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn which actions are available on the Cloud Migration Management page in Business Central to replicate data, track progress, and complete migration.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Available Business Central Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-available-telemetry</link>
+      <guid isPermaLink="false">a33d23a8af3a0c90074f9116069f0b73feaf57c3</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Find Business Central telemetry by area or event ID to monitor environments and extensions, diagnose errors, and analyze performance.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Tools for Monitoring Performance Counters and Events - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tools-monitor-performance-counters-and-events</link>
+      <guid isPermaLink="false">9ed3a823b617e278e18602666a980dca5cfccada</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Compare tools for monitoring Business Central Server performance counters and event logs, including Performance Monitor, Event Viewer, and PowerShell.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Microsoft Power Platform integration with Business Central via Virtual Tables - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/powerplatform/powerplat-overview</link>
+      <guid isPermaLink="false">9d7f5422258c890d4b902339bd361430056283aa</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn about integration of Power Platform with Business Central via virtual tables.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 27.5 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-5</link>
+      <guid isPermaLink="false">94e0e0965180448b3ac97d8ea77e69ddfdb0c524</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 27.5 update of Business Central online, which is part of 2025 release wave 2</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Monitoring SQL Database Deadlocks in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/monitor-database-deadlocks</link>
+      <guid isPermaLink="false">9429fe24eb19547ad5f889408b64947cdcdbe194</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Configure Business Central on-premises to log SQL Server deadlocks, collect diagnostic details, and analyze the affected transactions and AL code.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 22.3 for Microsoft Dynamics 365 Business Central 2023 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-3</link>
+      <guid isPermaLink="false">87040b736148751544e7ad325ad7dafe570f3a1e</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 22.3 update of Business Central online, which is part of 2023 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>What's New or Changed in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/overview</link>
+      <guid isPermaLink="false">862762a33372fa0e14e7057fecb0660f422f65b8</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>This article points to articles that describe the new and changed features in updates to Dynamics 365 Business Central online.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 28.5 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-5</link>
+      <guid isPermaLink="false">85094ef881721ab026ababbcdade630d26c11ad3</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 28.5 update of Business Central online, which is part of 2026 release wave 1</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Turn Business Central Environment Telemetry On or Off - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-enable-application-insights</link>
+      <guid isPermaLink="false">83e1428718b241bfbab209a7a5440f934016d5f7</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Connect Business Central online or on-premises environments to Azure Application Insights to collect telemetry and troubleshoot issues.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Cloud Migration Setup Overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-setup-overview</link>
+      <guid isPermaLink="false">7fbd2cc8de523bc4a1dff7dcc95f58d2e1898b26</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn what happens when you set up cloud migration from on-premises to Business Central online, including the data pipeline and connection process.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Estimate Compressed Data Size for Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-estimate-compressed-data-size</link>
+      <guid isPermaLink="false">7cf51cfb6b1fcc81a3522c5f24f5aff84aad54d0</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Estimate compressed data size for Business Central online before cloud migration by using SQL Server compression estimates for your source tables.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Analyze Incoming Web Service Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-trace</link>
+      <guid isPermaLink="false">7a8d62777c7f20ed7527cdb127f76dc572df1ba0</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Analyze incoming Business Central web service telemetry to identify callers, investigate failed requests, and troubleshoot endpoint performance.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Set Up Dynamics GP Cloud Migration to Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-setup-gp</link>
+      <guid isPermaLink="false">79cf752874e3a7c5c89bf1fd7a3b601a7b670f28</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to connect Dynamics GP to Business Central online, select companies, configure migration options, and obtain delegated administrator consent.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 28.2 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-2</link>
+      <guid isPermaLink="false">75e9d5c893519531eff49c1644dd50251937886f</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 28.2 update of Business Central online, which is part of 2026 release wave 1</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Creating Custom Telemetry Events for Azure Application Insights - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-instrument-application-for-telemetry-app-insights</link>
+      <guid isPermaLink="false">7446a3d3187e9d53930fd2518c36ee1fed39ff67</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Add custom telemetry events to Business Central extensions with Session.LogMessage, choose their scope, and define dimensions for Application Insights.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>What's New or Changed in Business Central 2025 Release Wave 2 - Update 27.0 preview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-0</link>
+      <guid isPermaLink="false">728c3464f19d11ffce532ad0ec9b6c6c6aa51f10</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 27.0 update of Business Central online, which is part of 2025 release wave 2.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Dynamics GP Migration Prerequisites for Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp</link>
+      <guid isPermaLink="false">725e27088781130df496e67e5b702c62acd55a10</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Check Dynamics GP source database, SQL Server, Business Central permissions, migration apps, and integration runtime requirements before cloud migration.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 22.2 for Microsoft Dynamics 365 Business Central 2023 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-2</link>
+      <guid isPermaLink="false">6664ccb8e3b1e22910c7f46245a7d4454ea7e913</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 22.2 update of Business Central online, which is part of 2023 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>What's New or Changed in Business Central 2026 release wave 1 - Update 28.0 preview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-0</link>
+      <guid isPermaLink="false">63efb72c3e6a9d51798c9238684e44470f5a08dc</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 28.0 update of Business Central online, which is part of 2026 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Analyzing Database Lock Timeout Trace Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-database-locks-trace</link>
+      <guid isPermaLink="false">60b9b088e72a7605c127a23ecdca956688d440b4</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Analyze database lock timeout telemetry in Business Central and correlate lock snapshots to identify blocked sessions and troubleshoot database contention.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Cloud Migration Data Replication Overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-data-replication</link>
+      <guid isPermaLink="false">5f6b2dfd12bd5b8403b2a72bf44c636317b76575</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how cloud migration data replication moves on-premises data to Business Central online, initializes companies, and handles subsequent replication runs.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central 14 Reimplementation for Cloud Migration - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-bc14-reimplementation</link>
+      <guid isPermaLink="false">4f5960e5ef42832a075aacc9fab9439cdae479bc</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to migrate selected Business Central 14 data to Business Central online, configure migration options, and extend the reimplementation tool.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Complete Cloud Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-finish</link>
+      <guid isPermaLink="false">4efce01bd1cca88c8dc690a75e4d97c86aa6fa7c</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to complete Business Central cloud migration, migrate record links and notes, disable migration, and set up users and integrations.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Admin Center API - Environment Settings - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/administration-center-api_environment_settings</link>
+      <guid isPermaLink="false">48d7dff77d2dd94fa6e525d7a935116b797c4472</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Configure Business Central environment settings via Admin Center API, including update windows, App Insights, security groups, and access controls.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Update 28.1 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-1</link>
+      <guid isPermaLink="false">47b48b637435af0d7954f909d6faa6ce10e2dfee</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 28.1 update of Business Central online, which is part of 2026 release wave 1</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Resources for help and support - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/product-help-and-support</link>
+      <guid isPermaLink="false">3512795b3db97624dc5e43f8577adad618b9c3cc</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to get help and support for Business Central. Including chat with Copilot, in-product tips, Help pane, Help &amp; Support page, product documentation, and community forums.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Analyze and Monitor Telemetry with Power BI - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-power-bi-app</link>
+      <guid isPermaLink="false">33ed31ad4e8364f6a23ab0f559303e824c280f32</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Install and configure Power BI apps for Business Central telemetry to analyze usage, investigate errors, and monitor environment performance.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Create item cards for goods or services - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-register-new-items</link>
+      <guid isPermaLink="false">30a9d1e002f611ac669dc48f02bcce3f1f422479</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>You create item cards for services that you sell as hours and for physical products. Examples include assembly items and finished goods that you sell from your inventory.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Analyze and Monitor Telemetry with KQL - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-analyze-with-kql</link>
+      <guid isPermaLink="false">29aba4933a11a73bb55f912bea50d641645937d1</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Query Business Central telemetry with Kusto Query Language to follow sessions and users, investigate performance, and analyze report usage.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Online Data Migration Overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data</link>
+      <guid isPermaLink="false">21e84eb6d4706c3ded681fc9db1e6e8b0eaefbd3</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Integrate with Microsoft Dataverse via data sync - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-common-data-service</link>
+      <guid isPermaLink="false">1ff4f78f8085dbe536ba50d4462dab09fe566343</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Introduction to how to integrate and use Microsoft Dataverse and its components to connect to other Dynamics 365 applications.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Dynamics GP Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview</link>
+      <guid isPermaLink="false">1a2773c1d005ff2673eaa4a9a3b09c64b3fe774f</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Understand how Dynamics GP cloud migration works, from assessment and setup through data replication, transformation, validation, and going live online.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Suggest substitute items with Copilot - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/suggest-item-substitutions-copilot</link>
+      <guid isPermaLink="false">18314fdac1c3874754fea3a6e6bbefbebe13085b</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Assign substitute items faster with assistance from Copilot.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Update 22.5 for Microsoft Dynamics 365 Business Central 2023 Release Wave 1 - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-5</link>
+      <guid isPermaLink="false">1686c7a668de1417c60f46eadbc7901eac259e31</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Get an overview of new and changed capabilities in the 22.5 update of Business Central online, which is part of 2023 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Plan and Prepare for Business Central Cloud Migration - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare</link>
+      <guid isPermaLink="false">166b6a9272a596448e4a004c50d0dd3cf119197b</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>This article provides recommendations to help you define your cloud migration strategy and get environments and users ready for cloud migration.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Troubleshooting Cloud Migration - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting</link>
+      <guid isPermaLink="false">0bf0f8d509ee70f2dc04b97bfa6a5833ec660374</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to troubleshoot problems that you might experience with the cloud migration to Business Central online from on-premises.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Dynamics GP Data Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp</link>
+      <guid isPermaLink="false">0a7c1baa812acc42950192f229add8228d75811c</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn which Dynamics GP master records, outstanding transactions, and historical data you can migrate to Business Central online and how to select them.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Service Load Level in Business Central (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5956</link>
+      <guid isPermaLink="false">ff7f7257712848a55244d9aab554c3252eb02356</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of the service load of your resources. View capacity, usage, unused capacity percentages, sales, and sales percentages.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Production Order - WIP (report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5802</link>
+      <guid isPermaLink="false">fcd25fcb07e70b8a675424adb65065ff5e3f2ce1</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Track the costs of the production process. Review consumption, capacity usage, output, and costs posted to the general ledger for production orders.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Contract Quote (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5972</link>
+      <guid isPermaLink="false">fac13c2f171b0404a9a45de779ca32fa0e7c9564</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service contract quote document that you can send to your customer. Include contract details, discounts, and annual amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Item Worksheet (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5936</link>
+      <guid isPermaLink="false">f924ecb2ceddf1dcd6e4ebab77a0afe022fd447d</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of what is needed for a service repair task, including service item details, warranty information, and repair statuses.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Machine Center Load/Bar (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000786</link>
+      <guid isPermaLink="false">f1c1b00cfd432fe4fd3e06c813d7fe51e2514552</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a list of machine centers that are overloaded according to the plan, with bars showing the load compared with effective capacity in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Contract - Customer (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5977</link>
+      <guid isPermaLink="false">f13286e652179d8c107f6ac656df6e6eddb46434</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of service contracts for each customer in a selected time period, including status, invoice dates, and annual amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Planning Availability (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99001048</link>
+      <guid isPermaLink="false">eeda32c10ce31fe8c0e2f491b6d4451f33db9bef</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Manage inventory levels and item availability with an overview of supply and demand from scheduled transactions in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Fixed Assets Analytics and Reporting - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/fa-analytics-overview</link>
+      <guid isPermaLink="false">ecb8c8c277ce5377057547e4d4e8ec859ed82694</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to gather, analyze, and share data about fixed assets for business intelligence. Explore analysis tools and built-in reports.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Expired Contract Lines - Test (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5987</link>
+      <guid isPermaLink="false">e393cd365dee5e7812ce7007be1a02a35b8e9a42</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze which contract lines are expired and need to be removed from service contracts up to the date that you specify. View line amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contract Gain/Loss Entries (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5983</link>
+      <guid isPermaLink="false">dbdbb7e51f52f18cd372f2c7c0bc5b98b0251cc2</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of all your service contract gain/loss entries, including reason codes, responsibility centers, customers, and types of change.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Project Journal - Test (report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-1005</link>
+      <guid isPermaLink="false">dbc28d472e7ff69560881fe32de0fe38db04a418</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Review the results of posting before you post to the projects ledger. Edit the journal lines if there are errors to correct.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Built-in Cost Accounting Reports in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/finance-cost-accounting-reports</link>
+      <guid isPermaLink="false">d60436dbaa762d32c3bbeced5000b781496f32ef</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Explore the built-in cost accounting reports in the standard version of Business Central. Compare costs, budgets, and allocations.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Quote (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5902</link>
+      <guid isPermaLink="false">d364c402d846430a87581d7b26bbd09eaf208c1e</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service quote document that you can send to your customer. Include the quote number, status, order date, and customer details.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Pricing Profitability (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-6080</link>
+      <guid isPermaLink="false">cda3439d72fbe4ef4b7231121ba5cacd7dbc4c35</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze profit from your service pricing, including usage amounts, invoice amounts, discount amounts, cost amounts, and profit percentages.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Ad-Hoc Analysis of Fixed Assets Data - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-fa</link>
+      <guid isPermaLink="false">c3f85950d2934c7ccf0b5f38ff59883cfd643e6b</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze fixed asset values, value changes, and depreciation with analysis mode on ledger entries and the Fixed Assets Ad-hoc Analysis query.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Single-Level Cost Shares (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000755</link>
+      <guid isPermaLink="false">c018ec5e43465617c0c1b3f789d7037ae0e4d9ad</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a detailed breakdown of material, capacity, subcontracting, and overhead costs for manufactured items with the Single-Level Cost Shares report.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Demand Forecast (Obsolete) Report - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-990003804</link>
+      <guid isPermaLink="false">bc162234bb52cb5eb22ae47b9c19a948fc5bb5f1</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Review existing demand forecast quantities and sales orders to help plan production. Learn about the status of this obsolete report.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Work Center Load/Bar Report in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000785</link>
+      <guid isPermaLink="false">ba1efc43187f0d0500c470c8716891d87bbeb2ef</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a list of work centers that are overloaded according to the plan, with bars showing the load compared with effective capacity in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service - Invoice (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5911</link>
+      <guid isPermaLink="false">b28f7c39c871914d9d7307a874affc3babcd7e5d</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service invoice document that you can send to your customer. Include invoice details, payment terms, prices, and amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Order (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5900</link>
+      <guid isPermaLink="false">aed87f263f1bf73058fe43367a4d59d6f39b8ffa</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service order that you can send to your customer. Include customer details, service items, service lines, and amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Profit (Service Items) (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5938</link>
+      <guid isPermaLink="false">a62fca5f8341b3e2dda30f451e26d5823444e392</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of profit for service items, including service amounts, contract discounts, service discounts, service costs, and profit amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contract Quotes to Be Signed (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5974</link>
+      <guid isPermaLink="false">9d409e74b78a874a38f807e2fb492062ee9b4217</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of contract quotes to sign, including customers, salespeople, probabilities, quoted amounts, and optional forecast amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Maintenance Visit - Planning (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5980</link>
+      <guid isPermaLink="false">9556d5f81a205ab119ea4e50709189fa56a23be4</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a report with all your schedules for maintenance visits, including service dates, service periods, contracts, and responsibility centers.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Maintenance Performance (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5982</link>
+      <guid isPermaLink="false">9406049af2ebc739e59b7e114d9cad2daa2234f2</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze maintenance performance for your responsibility centers, including annual amounts, expected amounts, realized amounts, and percentages.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service - Credit Memo (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5912</link>
+      <guid isPermaLink="false">933d02aebb50c1506d154e919dfb6d1f17c555e0</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service credit memo document that you can send to your customer. Print all or selected posted service credit memos.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Items Out of Warranty (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5937</link>
+      <guid isPermaLink="false">909b8d3a96ece3cb62c52305bd2bc9f2200e745c</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of service items that are out of warranty, including warranty end dates, serial numbers, customer names, and active contracts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contr. Gain/Loss - Resp. Ctr. (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5981</link>
+      <guid isPermaLink="false">8ff62d3d5501a43c97f9f05aee33dcb88db32f07</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze gains and losses made on contracts attached to responsibility centers. View contract numbers, change types, dates, and amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Machine Center List Report in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000760</link>
+      <guid isPermaLink="false">8d0e7b13c7d3a2ff5faf69bef9038d3a41b912dc</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a list of the machine center setup in your company, which can help you manage and schedule production activities efficiently.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Analytics by Functional Area Overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/analytics-by-functional-area</link>
+      <guid isPermaLink="false">8c9b5b566bcdae84ec103382f21e448c80ffc1ee</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Provides an overview of functional area specific landing pages for analytics in Business Central, including finance, sales, and inventory.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Order - Response Time (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5908</link>
+      <guid isPermaLink="false">8719a4a3fb1b77dc1347ed6f7acbf138f122b044</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze response times for service orders that were shipped. View order numbers, customer names, order dates, and actual response times.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Profit (Contracts) (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5976</link>
+      <guid isPermaLink="false">8636f19b33180d6cbe650ebaeb56996934cb9084</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of profit for service contracts based on the difference between service amounts and service costs, including discount details.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Prepaid Contr. Entries (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-6086</link>
+      <guid isPermaLink="false">82d3868692ffa767ae9c1230678a3512537e4e78</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of the transfer of prepaid service contract ledger entry amounts from prepaid accounts to income accounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Rolled-up Cost Shares (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000754</link>
+      <guid isPermaLink="false">81c4518b4dc1a36ddaefab973047cbbe93b784fe</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a view of the costs associated with manufactured items, broken down by material, capacity, capacity overhead, subcontracting, and manufacturing overhead.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contract Price Update - Test (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5985</link>
+      <guid isPermaLink="false">8057369ae69743ec6f0ceb3ca294baa843c93627</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of which service contracts need price updates up to the date that you specify, including amounts, update percentages, and errors.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Project Analytics and Reporting - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/projects-analytics-overview</link>
+      <guid isPermaLink="false">7f1e801954e6f519c18b1a52cefb170eb4a0c99c</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Business Central has features that can help you gather, analyze, and share data from projects for business intelligence and decision-making in your organization.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Work Center Load Report in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000783</link>
+      <guid isPermaLink="false">79f4d4cf01e861c33093cf9f02bf1f215a34c852</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze the load on a work center over specified periods, comparing allocated production order time with effective capacity in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Fixed Asset Insurance List (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5621</link>
+      <guid isPermaLink="false">78e3b05a00f7a95f907f2bc826d55b973a5c9035</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Help monitor and manage insurance coverage for fixed assets. Review policy details when checking that your assets are adequately insured.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Prod. Order - Precalc. Time (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000764</link>
+      <guid isPermaLink="false">7321a15a935e911d73195583075bc1a08c517ddb</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Helps plan and schedule production activities by estimating the time needed to complete each production order based on routing information.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Work Center List Report in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000759</link>
+      <guid isPermaLink="false">728ebeeeeb54df949a7aa3dd5b78b7d4a99965f1</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a list of work center setup in your company, which can help you manage and schedule production activities efficiently.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Manufacturing Analytics and Reporting - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/manufacturing-analytics-overview</link>
+      <guid isPermaLink="false">68f75badb0b855925ae6f3290b8ae55ab77cc345</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Business Central has features to help you gather, analyze, and share manufacturing data for business intelligence and decision-making in your organization.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Tasks in Business Central (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5904</link>
+      <guid isPermaLink="false">636ba8269c1a84d73b0b0915d69ec8eef9a3fa28</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of service tasks, including service order numbers, repair statuses, service item numbers, response dates, and priorities.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Ad-Hoc Analysis of Purchasing Data - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-purchasing</link>
+      <guid isPermaLink="false">5ef8d396e3849bdf8936238a754892111598ac12</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze goods received but not invoiced, vendor balances, and payments on hold in Business Central with analysis mode on purchase and ledger entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Dispatch Board in Business Central (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5955</link>
+      <guid isPermaLink="false">5ef8aad5aca1ac149e2be87529ecb831eb9aa11f</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of your dispatch board, including response dates and times, priorities, order numbers, service zones, and resource allocations.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Project Register Report for Posted Entries - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-1015</link>
+      <guid isPermaLink="false">5e0772db20624fa9e973c05a44d70488f7add2bf</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Document a project register's contents for internal or external audits. Review posted project entries, quantities, costs, and line amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Report Selection for Finance Reports in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/finance-financial-reporting-report-selection</link>
+      <guid isPermaLink="false">5b7fd302d3afd55aa1aaa14fde657c587043acf8</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Describes how to set up which financial report definitions should be used for finance reports such as Balance Sheet, Income Statement, and Retained Earnings.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service - Shipment (Document Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5913</link>
+      <guid isPermaLink="false">555984cf9d03c68d50ea1ce730e7301add416a1b</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Generate a service shipment document that you can send to your customer. Include shipment details and an optional lot and serial number appendix.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Status Report for Inventory Valuation - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-706</link>
+      <guid isPermaLink="false">53672af8a4256e2bfbca55e4c38ad59362cbac4e</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Review inventory quantities, unit costs, and values as of a selected status date. Use the report to monitor inventory and support supply chain decisions.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Contract in Business Central (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5970</link>
+      <guid isPermaLink="false">4c131824c2df3c8d3f480bfd7965de8321aab24a</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of all your service contracts, including contract numbers, item numbers, serial numbers, service periods, and annual amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Inventory Forecasting (Power BI Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-powerbi-inventory-forecasting</link>
+      <guid isPermaLink="false">4950dbc968c78e59c13622226b2d4844f146fd7d</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>The Inventory Forecasting report provides insights into your organization's inventory trends and future stock requirements.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Ad-Hoc Analysis of Sales Data in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-sales</link>
+      <guid isPermaLink="false">42a272ff6b560ce43089428f6c3063eaef868590</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze sales order amounts, customer sales, and outstanding receivables in Business Central with analysis mode on sales orders and ledger entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Item Substitutions Report for Inventory - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5701</link>
+      <guid isPermaLink="false">3d37dca013e79c5734ed33eee28a125fb3d4f419</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Review substitute items, costs, quantities on hand, and interchangeability to help manage substitutions when preferred items aren't available.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Contract Quote-Detail (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5973</link>
+      <guid isPermaLink="false">39d61c2ace356f0572480c6d04090abad2e0235f</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of all your service contract quotes. View service items, service contract discounts, and quoted amounts summarized by contract.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Document - Test (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5915</link>
+      <guid isPermaLink="false">38669525d6a7dcdbc08abd7a5a0661ffdcfde0ab</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Test that service orders, invoices, or credit memos look right before you post them. Verify posting dates and check whether there is anything to post.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Contract-Detail (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5971</link>
+      <guid isPermaLink="false">3357ec6a6f53dcd43e97b1d32634e0c2397491f7</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of your service contracts, including item numbers, serial numbers, service periods, contract values, discounts, and amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Prod. Order - Detailed Calc. (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000768</link>
+      <guid isPermaLink="false">2f863e9284cf1e24ac7c638e603ad3e8bca2f650</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get a comprehensive analysis of the costs associated with production orders broken down to costs by material, capacity, overhead, and other cost components.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Use Key Performance Indicators (KPIs) to Meet Business Goals - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/analytics-about-kpis</link>
+      <guid isPermaLink="false">2e472b183b413151f1836c14a85dadaf07171c49</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Provides an overview of what key performance indicators (KPIs) are and how you can use them to meet your business goals.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Machine Center Load Report in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-99000784</link>
+      <guid isPermaLink="false">2a4505e8113113494a91be64f1832c72577afc8e</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze the load on a machine center over specified periods, comparing allocated production order time with effective capacity in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contr. Serv. Orders - Test (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5988</link>
+      <guid isPermaLink="false">261be9473e32d46627b6e6da8c7facc59092af13</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze which service contracts include service items that are due for service within the specified period, including contract and customer details.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Ad-Hoc Analysis of Sustainability Data - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-sustainability</link>
+      <guid isPermaLink="false">23eb4371d5a4f7b3679da851c336322b6a2e09e4</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze emissions by sustainability account category and scope in Business Central with analysis mode on sustainability ledger entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Serv. Contract - Salesperson (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5978</link>
+      <guid isPermaLink="false">23574fda1e9173a5d9ac29587eb5cb2a2550a30c</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of service contracts for each salesperson for a selected period, including customer numbers, start dates, and annual amounts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Handle Vendor Payment Disputes - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/payables-how-handling-payment-disputes</link>
+      <guid isPermaLink="false">2283a7426e32d0807473f5e9ee66600ec6243314</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to handle vendor payment disputes by placing vendor ledger entries on hold, excluding them from payment suggestions, and reviewing held entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Item Line Labels (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5901</link>
+      <guid isPermaLink="false">20cd1b800af4f0d6982c79283ca2dc019cee468d</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of service items in your service orders, including order numbers, service item numbers, serial numbers, and item names.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Contract Invoicing - Test (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5984</link>
+      <guid isPermaLink="false">1428a475bf5af648a8e59ea54889e81ec9c5decd</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>See which service contracts are due for invoicing up to the date that you specify. View contract invoice periods, amounts, and next invoice dates.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Item - Resource Usage (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5939</link>
+      <guid isPermaLink="false">108abc3be8831498784eea77c5c087df9e8796d4</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze resource usage of service items, including total quantities, usage costs, usage amounts, profit amounts, and profit percentages.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Profit (Serv. Orders) (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5910</link>
+      <guid isPermaLink="false">0e02468ba07c7b19602576a3c008a6286d88348c</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of profit for service orders based on service amounts and service costs. View customer numbers and service ledger details.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Ad-Hoc Analysis of Finance Data - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ad-hoc-analysis-finance</link>
+      <guid isPermaLink="false">0c1031166ff6403c8732314372aca209ac0cacb9</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Analyze receivables, payables, income, and asset transactions in Business Central with analysis mode on general ledger and customer or vendor entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Profit (Resp. Centers) (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5909</link>
+      <guid isPermaLink="false">0962be58ac016203e573226d64616d660ba64941</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of profit for responsibility centers based on the difference between service amounts and service costs for service orders.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Service Items in Business Central (Report) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-5935</link>
+      <guid isPermaLink="false">06f67d503edf0dd53374f8629c715f0548c7abc1</guid>
+      <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Get an overview of registered service items, grouped by customer, including serial numbers, variant codes, and the number of active contracts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Invoice sales - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales</link>
+      <guid isPermaLink="false">f62347275b8d6ff0b336206becb77896e9ca6e02</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to create a sales invoice or sales order to record a sale to a customer.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Make drop shipments - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-drop-shipment</link>
+      <guid isPermaLink="false">f527a7d62619ceb661743fc827082546ac2e0501</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to create a sales order linked to a purchase order to enable shipment directly from the vendor to the customer.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Process returns or cancellations - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-process-purchase-returns-cancellations</link>
+      <guid isPermaLink="false">b63a952f10be7656ada0bdfdbc671735088723f2</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Explains how to create and post a purchase credit memo when you want to return items to a vendor or cancel purchased services.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Record purchases with purchase invoices - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchases</link>
+      <guid isPermaLink="false">b080d2f89f95fad605f0f4edc0d7c42954ef57f2</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to purchase inventory, noninventory items, or resources by creating and posting purchase invoices or orders.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Create a customer sales order and sell products - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-sell-products</link>
+      <guid isPermaLink="false">a9f536dfc67bde8280db16612f24a6c8b6baa95c</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to create a sales order to record your agreement with a customer to sell or trade products under specific terms.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Trial Balance Excel Report for G/L Accounts - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-4405</link>
+      <guid isPermaLink="false">843bd50347070102c015ab7f44a28748b6343109</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Use Excel to view a snapshot of your chart of accounts at a given point to check the debit and credit net change and closing balance.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Overview of tasks to manage to purchase - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-manage-purchasing</link>
+      <guid isPermaLink="false">7eae2a78a0a3a1c6e2c542bd6a3e01b587d30548</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Outlines tasks to manage your purchasing or procurement processes, including how purchase invoices and purchase orders work.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Correct or cancel a posted sales invoice - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice</link>
+      <guid isPermaLink="false">7a88698786b1bb2e61eb6e82da79a8581d885c45</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>This article describes how to correct, undo, or cancel a posted sales invoice and apply a sales credit memo.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Sales Order Agent overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent</link>
+      <guid isPermaLink="false">794f756d198a0fa54b7c8d26667b56ce13bde5cc</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Learn about the sales order Copilot agent in Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Set up Sales Order Agent - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup</link>
+      <guid isPermaLink="false">6c3bb05f165ecf45801f7358d7d724510746ddaf</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Set up Sales Order Agent in Business Central to process sales orders from customer emails. Learn how to activate and configure the agent.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Register new customers by creating a Customer Card - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-register-new-customers</link>
+      <guid isPermaLink="false">680ef31394495153ae2e353299e96765f1190ca1</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to create a customer card to register information about each new customer or client you sell to.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Overview of tasks to manage sales - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-manage-sales</link>
+      <guid isPermaLink="false">4ef9ffa75c023f3501a26d9d15e87a122c298cef</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Read all about how to use Business Central's services to manage your customers' sales activities with sales invoices, orders, quotes, and more.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Reconcile customer payments with the cash receipt journal or from customer ledger entries - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually</link>
+      <guid isPermaLink="false">3a87df04caef31b26a01cb0d329d543f1de74fdd</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Apply customer cash receipts or refunds to one or more open customer ledger entries.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Register a new vendor - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-register-new-vendors</link>
+      <guid isPermaLink="false">2e5a7b6f09ee65e1333caaaf5ef59e0272a02746</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to register vendors, save vendor cards as templates, and set up vendor-specific number series for self-billed purchase invoices.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+  </channel>
+</rss>

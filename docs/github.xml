@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>D365 BC Repo Commits</title>
+    <link>https://andywingate.github.io/bc-blogs-rss/</link>
+    <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
+    <language>en</language>
+    <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 25 Nov 2026 13:58:20 GMT</lastBuildDate>
+    <ttl>30</ttl>
+    <item>
+      <title>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/c19c8a231459490a6f2fcc8b5d0f18a92508eae6</link>
+      <guid isPermaLink="false">55032248efd97441ce0c7a989388a92ef7db68d9</guid>
+      <pubDate>Wed, 25 Nov 2026 13:58:20 GMT</pubDate>
+      <description>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.105 to 1.0.112. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>E2E tests run on private repos (#2469)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/75b9d331df8a53753d70a607b3b10589b4e232d1</link>
+      <guid isPermaLink="false">82997baab110333a0efd0a00659102fd00570380</guid>
+      <pubDate>Wed, 25 Nov 2026 09:19:24 GMT</pubDate>
+      <description>E2E tests run on private repos (#2469) ### ❔What, Why &amp; How Updating E2E tests to run on private temp repos instead of public temp repos. --------- Co-authored-by: spetersenms &lt;spetersenms@users.noreply.github.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Bump the external-dependencies group across 3 directories with 2 upda…</title>
+      <link>https://github.com/microsoft/AL-Go/commit/7ef80515ce1cbb996588a0ffcef7e736b11191dc</link>
+      <guid isPermaLink="false">d540f4b7ad3fa53550c58e18f2c7ed7817cb32d0</guid>
+      <pubDate>Wed, 25 Nov 2026 08:41:35 GMT</pubDate>
+      <description>Bump the external-dependencies group across 3 directories with 2 updates (#2464) Bumps the external-dependencies group with 2 updates in the /.github/workflows directory: [step-security/harden-runner](https://github.com/step-security/harden-runner) and…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Add release notes for version 10.1 (#2471)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/ea8d8a61e8d3968406c09635951edb7f0f95200a</link>
+      <guid isPermaLink="false">1333d582a8db801d07eb4c23d07f5ae8bc4d6525</guid>
+      <pubDate>Tue, 24 Nov 2026 14:16:49 GMT</pubDate>
+      <description>Add release notes for version 10.1 (#2471) Added release notes for version 10.1 detailing the new skipDraftPullRequests setting. ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Implement retry logic for GitHub App token requests to handle transie…</title>
+      <link>https://github.com/microsoft/AL-Go/commit/403f36ab563291207687c513c8dedd93f683f8ce</link>
+      <guid isPermaLink="false">117e79f70640e04047dd1e0bfcc14a9f95c25c67</guid>
+      <pubDate>Thu, 19 Nov 2026 11:46:20 GMT</pubDate>
+      <description>Implement retry logic for GitHub App token requests to handle transient errors (#2444) ### ❔What, Why &amp; How `GetGitHubAppAuthToken` in `Actions/Github-Helper.psm1` exchanges a GitHub App JWT for an installation token with two requests that were not retried: `GET /repos/{owner}/{repo}/installation`…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/187a3f0e03d9d42eb7dc163fcee15e34879d0459</link>
+      <guid isPermaLink="false">12e7638cdd8206decd4e9ba3049926ef902385c9</guid>
+      <pubDate>Tue, 17 Nov 2026 09:54:06 GMT</pubDate>
+      <description>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.104 to 1.0.105. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/957ea1ea2e286bc966ac24c9f24035dbd30d72ed</link>
+      <guid isPermaLink="false">9e3699d53b1f6289cc92366aa782a6ed13aa0c89</guid>
+      <pubDate>Thu, 12 Nov 2026 16:49:37 GMT</pubDate>
+      <description>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457) ### ❔What, Why &amp; How Test discovery in RunTests action fails on PowerShell 5.1 Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit tests) - [x] Update RELEASENOTES.md - [ ] Update documentation (e.g. for new settings…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+  </channel>
+</rss>
