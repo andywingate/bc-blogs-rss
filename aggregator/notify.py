@@ -363,6 +363,33 @@ def seed_from_make(output: str, keys_file: str, published: list[dict], log_path:
             f"{unmatched} not in Make's store will be posted on the next live run")
 
 
+def _norm_link(url: str) -> str:
+    """Compare links loosely: no scheme, www, trailing slash or utm_ tags."""
+    from urllib.parse import parse_qsl, urlencode, urlsplit
+    s = urlsplit(url.strip().rstrip(".,)"))
+    q = urlencode([(k, v) for k, v in parse_qsl(s.query) if not k.startswith("utm_")])
+    return s.netloc.lower().removeprefix("www.") + s.path.rstrip("/") + ("?" + q if q else "")
+
+
+def seed_from_chat(output: str, chat_file: str, published: list[dict], log_path: Path) -> str:
+    """Mark items whose link already appears in a WhatsApp chat export as sent."""
+    import re
+    links = {_norm_link(u) for u in re.findall(r"https?://\S+", Path(chat_file).read_text(encoding="utf-8"))}
+    log = load(log_path)
+    out_log = log.setdefault(output, {})
+    stamp = iso(now_utc())
+    unsent = []
+    for it in published:
+        if _norm_link(it["link"]) in links:
+            out_log.setdefault(it["guid"], {"at": stamp, "id": None, "how": "chat-export"})
+        elif it["guid"] not in out_log:
+            unsent.append(it)
+    save(log_path, log)
+    lines = [f"{output}: {len(published) - len(unsent)} item(s) marked as already sent; "
+             f"{len(unsent)} not in the chat will be posted on the next live run (if within max_post_age_days):"]
+    return "\n".join(lines + [f"  {it['date'][:10]}  {it['title']}" for it in unsent])
+
+
 def _published_from_xml(output: str) -> list[dict]:
     import xml.etree.ElementTree as ET
     root = ET.parse(ROOT / "docs" / f"{output}.xml").getroot()
@@ -397,7 +424,11 @@ def main() -> int:
                     help="post new items from the built docs/*.xml feeds (the Action's posting step)")
     ap.add_argument("--list-groups", action="store_true", help="print the groups this 360messenger account is in")
     ap.add_argument("--send-latest", type=int, metavar="N", help="send the N newest items to the TEST group")
+    ap.add_argument("--send-one", metavar="GUID", help="send one item from --output to a LIVE group (with --to), "
+                    "and record it in state/sent.json so the scheduled run won't repeat it")
+    ap.add_argument("--to", metavar="SECRET", help="env var holding the group id for --send-one, e.g. WA_GROUP_BLOGS")
     ap.add_argument("--seed-from-make", metavar="KEYS_FILE", help="mark items Make already sent (one key per line)")
+    ap.add_argument("--seed-from-chat", metavar="CHAT_TXT", help="mark items whose link is in a WhatsApp chat export as sent")
     ap.add_argument("--output", default="blogs")
     args = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
@@ -443,6 +474,42 @@ def main() -> int:
             log_attempt("test (manual)", args.output, expected, it, "sent", msg_id=msg_id)
             print(f"sent to test group: {message_text(it)} (id {msg_id})")
         render_send_log()
+        return 0
+    if args.send_one:
+        import yaml
+        out = yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["outputs"][args.output]
+        wa = out.get("whatsapp") or {}
+        if not args.to or args.to != wa.get("group_secret"):
+            print(f"--to must be {wa.get('group_secret')} for the {args.output} feed; refusing to send.")
+            return 1
+        group = os.environ.get(args.to, "").strip()
+        expected = wa.get("group_name")
+        actual = {str(g.get("id", "")): g.get("name", "") for g in list_groups()}.get(group.removesuffix("@g.us"))
+        if not group or not expected or actual != expected:
+            print(f"{args.to} is '{actual}', expected '{expected}'; refusing to send.")
+            return 1
+        it = next((i for i in _published_from_xml(args.output) if i["guid"] == args.send_one), None)
+        if it is None:
+            print(f"No item {args.send_one} in docs/{args.output}.xml.")
+            return 1
+        log = load(STATE / "sent.json")
+        if it["guid"] in log.get(args.output, {}):
+            print("Already in state/sent.json; not sending again.")
+            return 1
+        try:
+            msg_id = send_group(group, message_text(it), wa.get("link_preview", True))
+        except (SendError, requests.RequestException) as exc:
+            log_attempt("live (manual)", args.output, expected, it, "failed", error=str(exc))
+            render_send_log()
+            raise
+        log.setdefault(args.output, {})[it["guid"]] = {"at": iso(now_utc()), "id": msg_id, "how": "sent"}
+        save(STATE / "sent.json", log)
+        log_attempt("live (manual)", args.output, expected, it, "sent", msg_id=msg_id)
+        render_send_log()
+        print(f"sent to {expected} ({group}): {message_text(it)} (id {msg_id})")
+        return 0
+    if args.seed_from_chat:
+        print(seed_from_chat(args.output, args.seed_from_chat, _published_from_xml(args.output), STATE / "sent.json"))
         return 0
     if args.seed_from_make:
         print(seed_from_make(args.output, args.seed_from_make, _published_from_xml(args.output), STATE / "sent.json"))
