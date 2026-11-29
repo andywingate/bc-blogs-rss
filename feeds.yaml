@@ -41,7 +41,7 @@ outputs:
       group_secret: WA_GROUP_BLOGS  # GitHub secret holding the group id
       group_name: "D365 Business Central"   # must match the group id's name, or nothing is sent
       link_preview: true
-      translate_titles: true   # non-English titles get "(English: ...)" added (needs ANTHROPIC_API_KEY)
+      translate_titles: true   # non-English titles get an "English: ..." line added (needs ANTHROPIC_API_KEY)
     sources:
       - name: "Wingate365"
         url: "https://blog.wingate365.com/index.xml"
