@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 128 sources in 20.3s.
+Fetched 128 sources in 21.8s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -12,7 +12,7 @@ Fetched 128 sources in 20.3s.
 
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
-| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 20 | HTTP 403 | never |
+| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 21 | HTTP 403 | never |
 
 ## Sources returning no items
 
