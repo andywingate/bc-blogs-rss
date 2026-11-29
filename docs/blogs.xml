@@ -41,14 +41,6 @@
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
     </item>
     <item>
-      <title>Best Linux Laptops Under €2,000: A honest Buyer’s Guide Beyond Marketing Sprech</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/26/best-linux-laptops-under-e2000-a-honest-buyers-guide-beyond-marketing-sprech/</link>
-      <guid isPermaLink="false">4a29a4b2ed3792ce2251b8356dc3dc6d5323fd5a</guid>
-      <pubDate>Thu, 26 Nov 2026 21:30:30 GMT</pubDate>
-      <description>If you search online for the “Best Linux Laptop“, you will mostly find recycled tech-blog lists recommending ultra-thin consumer notebooks with shiny OLED screens, soldered RAM and hidden firmware traps. In the real world running Linux reliably on a laptop has nothing to do with which Distribution…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
-    </item>
-    <item>
       <title>Microsoft Business Central Pricing and Implementation Cost: 12 Costs Behind $80 a User</title>
       <link>https://www.abccgroup.com/post/microsoft-business-central-pricing-1</link>
       <guid isPermaLink="false">7ec263ccc357222548f49cd892c1f0b415b29ae7</guid>
@@ -87,14 +79,6 @@
       <pubDate>Wed, 25 Nov 2026 15:49:05 GMT</pubDate>
       <description>Business Central Licensing Snapshot The 2026 price roster: Essentials is $80, Premium is $110, Team Members is $8, and Device is $45 per month on an annual term. The one-tier rule: every full user in one Business Central environment must sit on the same tier, Essentials or Premium. The compliance…</description>
       <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>The Custom Linux Kernel – Compiling a Minimal, High Performance Core specific for the own system 🐧</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/25/the-custom-linux-kernel-compiling-a-minimal-high-performance-core-specific-for-the-own-system-%f0%9f%90%a7/</link>
-      <guid isPermaLink="false">05b29b4a8ae250833a6d7852c5394c1b040a86c5</guid>
-      <pubDate>Wed, 25 Nov 2026 15:23:22 GMT</pubDate>
-      <description>Modern Linux distributions like Ubuntu, Linux Mint or Fedora are marvels of hardware compatibility. You can take a single USB stick, boot it on a 15-year-old ThinkPad, a cutting-edge AMD Ryzen workstation or a 128-core enterprise server and almost everything just works out of the box. The price…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
     </item>
     <item>
       <title>20261123 - GitHub for Azure DevOps users</title>
@@ -185,14 +169,6 @@
       <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
-      <title>An Open Call to Linux’s Major Backers: Why Adopting TAME Is an Economic Imperative 💰🐧</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/23/an-open-call-to-linuxs-major-backers-why-adopting-tame-is-an-economic-imperative-%f0%9f%92%b0%f0%9f%90%a7/</link>
-      <guid isPermaLink="false">13338aff83563179bcc042fcabc5c6df213a58b7</guid>
-      <pubDate>Mon, 23 Nov 2026 20:27:07 GMT</pubDate>
-      <description>Let’s drop the romantic folklore about how the Linux kernel gets built. While hobbyists still make valuable contributions, the reality in late 2026 is clear: Linux is engineered, maintained, and funded by a concentrated group of global tech giants. [1] According to LWN.net kernel development…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
-    </item>
-    <item>
       <title>ERP Implementation Failure Rarely Starts at Go-Live: 11 Quiet Warning Signs</title>
       <link>https://www.abccgroup.com/post/erp-implementation-failure</link>
       <guid isPermaLink="false">3e5f7de9eeb39418e32c6a2d2e0c869e6a5e420d</guid>
@@ -263,14 +239,6 @@
       <pubDate>Sat, 21 Nov 2026 06:15:55 GMT</pubDate>
       <description>Vibe Coding is out, Proof Engineering is in. Navigating BC + SaaS integrations. El Salvador DUG Meetup! 2027 Call for Speakers! And a potential Intel CPU failure!</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
-    </item>
-    <item>
-      <title>🚀 TAME v0.5: Engineering the Post-Monolithic, Field-Oriented Linux Kernel</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/21/%f0%9f%9a%80-tame-v0-5-engineering-the-post-monolithic-field-oriented-linux-kernel/</link>
-      <guid isPermaLink="false">67f415d87534efe386cfeeee0678057bdb7bc373</guid>
-      <pubDate>Fri, 20 Nov 2026 22:51:51 GMT</pubDate>
-      <description>How hardware-driven DMA diffusion, causal morphism algebras, NMI-safe EPT traps and epigenetic code resurrection scale Linux to 1,024+ cores — without breaking ABIs or suffocating coder creativity. Read also: TAME v0.3: From Coexistence to Complete Kernel Transformation TAME v0.2: Scaling the…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
     </item>
     <item>
       <title>Edita Business Central con Copilot: Nuevas oportunidades</title>
@@ -417,22 +385,6 @@
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
     </item>
     <item>
-      <title>🚀 TAME v0.3: From Coexistence to Complete Kernel Transformation</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/17/%f0%9f%9a%80-tame-v3-0-from-coexistence-to-complete-kernel-transformation/</link>
-      <guid isPermaLink="false">0ac33c8828ba0d56291c6f7454e244f4f712b805</guid>
-      <pubDate>Tue, 17 Nov 2026 09:39:11 GMT</pubDate>
-      <description>How to dissolve legacy C bottlenecks, eliminate global locks under extreme mixed workloads and systematically replace technical debt using data-oriented Rust, dynamic contract mining and L1 read-forwarding. Read also: TAME v0.5: Engineering the Post-Monolithic, Field-Oriented Linux Kernel TAME…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
-    </item>
-    <item>
-      <title>🚀 TAME v0.2: Scaling the Linux Kernel to 512+ Cores Without Breaking ABI or Burning Out Maintainers</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/17/%f0%9f%9a%80-tame-v2-0-scaling-the-linux-kernel-to-512-cores-without-breaking-abi-or-burning-out-maintainers/</link>
-      <guid isPermaLink="false">3e181ff6904f08761db6eecec95805845afdeaf4</guid>
-      <pubDate>Tue, 17 Nov 2026 09:37:31 GMT</pubDate>
-      <description>A pragmatic, data-driven architecture combining hardware PMU observability, double-buffered Rust CRDTs, architectural entropy auditing and automated invariant verification. 💡 Introduction: Beyond the “Rewrite vs. Stagnate” False Dichotomy In late 2026, the Linux kernel ecosystem faces a dual…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
-    </item>
-    <item>
       <title>Business Central 29.1 Adds Fixed Asset Journal Approvals. What Should Finance Review?</title>
       <link>https://www.linkedin.com/pulse/business-central-291-adds-fixed-asset-journal-what-should-saallvi-a2t5f</link>
       <guid isPermaLink="false">3cef3592fad79feee909c69e4013f547b83d0ea8</guid>
@@ -447,14 +399,6 @@
       <pubDate>Tue, 17 Nov 2026 01:31:32 GMT</pubDate>
       <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to enter Company Details quickly using information from Microsoft 365.Business Central organizes business entities in companies. For each company, you must fill in some of the basic company details and relevant…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
-    <item>
-      <title>Deep Linux Kernel Refactoring means TAME</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/16/solving-linuxs-scaling-wall-without-breaking-the-kernel/</link>
-      <guid isPermaLink="false">1ef4bfba3e0e74456241d7fa6bc3aea9343e3504</guid>
-      <pubDate>Mon, 16 Nov 2026 17:05:36 GMT</pubDate>
-      <description>Currently the Linux kernel team, especially the mantainers team, has hard times. Too much reviewing tasks. One reason is the by AI systems found mass of exploits. If you spend enough time staring at perf traces on a 128-core machine or reviewing diffs in mm/ and fs/ a hard truth emerges: Linux is…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
     </item>
     <item>
       <title>From an Excel file to Business Central with Copilot, then to a reusable skill</title>
@@ -519,22 +463,6 @@
       <pubDate>Sun, 15 Nov 2026 13:56:14 GMT</pubDate>
       <description>🌍 Amount Conversion to Favorite Currencies in Business Central (English version) 🌍 Conversión de importes a divisas favoritas en Business Central Seguro te ha pasado: estás en un pedido, un diario o un movimiento de cliente y quieres saber de manera rápida cuánto es ese importe en otras divisas,…</description>
       <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
-    </item>
-    <item>
-      <title>🛠️ The Open ASRS-AI Engine v2.1: From Architectural Blueprint to the Extended Self-Regulating Edge Appliance</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/14/%f0%9f%9b%a0%ef%b8%8f-tri-hybrid-ai-engine-v2-1-from-architectural-blueprint-to-a-production-safe-self-regulating-edge-appliance/</link>
-      <guid isPermaLink="false">c2656318a5267ec61d1bf38a4086907ae7bd8851</guid>
-      <pubDate>Sat, 14 Nov 2026 18:06:47 GMT</pubDate>
-      <description>When I published the original blueprint for the $3,800 The Open ASRS-AI Workstation — combining Dual AMD GPUs, an always-on Edge TPU and a RISC-V Inference ASIC — the main target was to design a powerful NVIDIA free AI system. But that was just the beginning. Further research raised some…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
-    </item>
-    <item>
-      <title>🛠️ Breaking the Monolithic GPU Monopoly: Building the Ultimate $3,800 Open ASRS-AI Workstation for Industrial Edge LLMs</title>
-      <link>https://moxie4nav.wordpress.com/2026/11/14/%f0%9f%9b%a0%ef%b8%8f-breaking-the-monolithic-gpu-monopoly-building-the-ultimate-3800-tri-hybrid-ai-workstation-for-industrial-edge-llms/</link>
-      <guid isPermaLink="false">9614a7066f17133b89071d9ebdaae11facfbdc21</guid>
-      <pubDate>Sat, 14 Nov 2026 18:01:58 GMT</pubDate>
-      <description>In my previous architectural teardown, I demonstrated how a dual consumer GPU pool could decisively crush the “Memory Wall” for under $2,000. However, that was the architecture with NVIDIA gpus. That is not the only possible architecture. So let’s start with the deep dive. To build an agile,…</description>
-      <source url="https://moxie4nav.wordpress.com/feed/">DFK's Tech Blog</source>
     </item>
     <item>
       <title>Business Central 29: What’s New in the MCP Server?</title>
@@ -807,6 +735,54 @@
       <pubDate>Mon, 09 Nov 2026 14:46:45 GMT</pubDate>
       <description>How to set up a warehouse location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 03: Full Warehouse without Directed.</title>
+      <link>https://www.youtube.com/watch?v=vsMhbxYQdXY</link>
+      <guid isPermaLink="false">bf1c57707528959ee61b95fd1f55a7e0db2cb7a0</guid>
+      <pubDate>Mon, 09 Nov 2026 14:42:36 GMT</pubDate>
+      <description>How to set up a full warehouse location in Dynamics 365 Business Central without directed put-away and pick. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call:…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Business Central Trivia Recap: November 2–6, 2026</title>
+      <link>https://www.dvlprlife.com/2026/11/business-central-trivia-recap-november-2-6-2026/</link>
+      <guid isPermaLink="false">dd39636839e01254178cccd034d744c10292c0d2</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <description>The November 2–6 round of Business Central Trivia had 250 questions, and 53 percent of the answers were correct.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
+    <item>
+      <title>FTP, FTPS, SFTP: What’s the difference, and what about AL?</title>
+      <link>https://www.hougaard.com/ftp-ftps-sftp-whats-the-difference-and-what-about-al/</link>
+      <guid isPermaLink="false">a626ed5c3519e4c70f28d1fc8a74fdd5e69cb89f</guid>
+      <pubDate>Mon, 09 Nov 2026 11:01:00 GMT</pubDate>
+      <description>What do you do if you need to transfer from Business Central to a remote SFTP server? A common case when dealing with banks. Now, instead of using Azure Functions, we can do SFTP transfers directly from AL. Check out the video:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 02: Simple Warehouse Setup</title>
+      <link>https://www.youtube.com/watch?v=Hr424KYERak</link>
+      <guid isPermaLink="false">6bbff048e463d1a6d0817d00c5ea25a99e5a33aa</guid>
+      <pubDate>Mon, 09 Nov 2026 08:01:11 GMT</pubDate>
+      <description>How to set up a simple warehouse location in Dynamics 365 Business Central with Require Receive and Shipment, without bins. Complete with a Purchase and Sales walk through. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website:…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 01: Item Templates and New Items</title>
+      <link>https://www.youtube.com/watch?v=HcvMYDW8yss</link>
+      <guid isPermaLink="false">c702e749b148a872047add1e4316bd7f85438565</guid>
+      <pubDate>Mon, 09 Nov 2026 07:58:24 GMT</pubDate>
+      <description>How to set up item templates in Dynamics 365 Business Central and use them to create new items. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203 4111…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Enable Multiple Users to Post (Concurrent Posting)</title>
+      <link>https://www.thedynamicsmindset.com/mindset-blog/feature-management-enable-multiple-users-to-post</link>
+      <guid isPermaLink="false">103f726a110e50ca02a7715e9bfd98121fa30ef0</guid>
+      <pubDate>Sun, 08 Nov 2026 20:15:03 GMT</pubDate>
+      <description>If you use inventory in Business Central, you want to get ahead of these posting changes that could affect your environment. Allowing Concurrent Posting in Feature Management for Inventory, Resources and Projects could introduce nice benefits, but also introduce unintended consequences. Understand…</description>
+      <source url="https://www.thedynamicsmindset.com/mindset-blog?format=rss">The Dynamics Mindset</source>
     </item>
   </channel>
 </rss>
