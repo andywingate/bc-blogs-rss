@@ -376,6 +376,10 @@ outputs:
       - name: "Business Central Onboarding | LinkedIn"
         url: "https://rss.app/feeds/1rWCwGg2STMzUdVQ.xml"
         group: "LinkedIn Newsletters"
+      - name: "MS Dynamics Blogs (Dynamics Insights)"
+        url: "https://msdynamicsblogs.com/feed/"
+        group: "Requested"
+        note: "Added 2026-11-29 via issue #7"
 
   learn:
     title: "D365 BC Learn Updates"
