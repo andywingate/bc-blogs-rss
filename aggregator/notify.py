@@ -189,13 +189,16 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
                          + (f", {len(pending) - len(batch)} waiting" if len(pending) > len(batch) else "")
                          + (f", skipped {len(too_old)} older than {max_age.days} days" if too_old else ""))
             lines += [f"  - {message_text(it)}" for it in batch]
-        elif batch and not group_id:
+        target = settings.get("test_group_name") if mode == "test" else wa.get("group_name")
+        if mode != "dry-run" and batch and not group_id:
             errors.append(f"{key}: secret {group_env} is not set")
+            for it in batch:
+                log_attempt(mode, key, target, it, "refused", error=errors[-1])
             continue
-        elif batch:
-            expected = settings.get("test_group_name") if mode == "test" else wa.get("group_name")
-            if not name_ok(group_id, expected, key):
-                continue
+        if mode != "dry-run" and batch and not name_ok(group_id, target, key):
+            for it in batch:
+                log_attempt(mode, key, target, it, "refused", error=errors[-1])
+            continue
         sent = 0
         for i, it in enumerate(batch if mode != "dry-run" else []):
             if i:
@@ -204,10 +207,13 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
                 msg_id = send_group(group_id, message_text(it), wa.get("link_preview", True))
             except (SendError, requests.RequestException) as exc:
                 errors.append(f"{key}: {exc}")
+                log_attempt(mode, key, target, it, "failed", error=str(exc))
                 break  # keep the rest for the next run
             out_log[it["guid"]] = {"at": iso(now), "id": msg_id, "how": "sent"}
             save(log_path, log)  # record each send at once, so a crash can't cause a repost
+            log_attempt(mode, key, target, it, "sent", msg_id=msg_id)
             sent += 1
+            lines.append(f"  - sent: {message_text(it)}")
         if mode != "dry-run":
             lines.append(f"- **{key}**: sent {sent}" + (f", {len(pending) - sent} waiting" if len(pending) > sent else ""))
 
@@ -225,7 +231,61 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
         manage_alert(errors, meta, mode)
     if errors:
         lines += ["", "**Errors:**"] + [f"- {e}" for e in errors]
+    render_send_log()
     return "\n".join(lines) + "\n"
+
+
+# --------------------------------------------------------------------------
+# Send log: every attempt to call the send API (sent / failed / refused),
+# append-only in logs/whatsapp-YYYY-MM.jsonl, plus a readable logs/whatsapp.md.
+# Group ids are secrets, so only group names are logged.
+# --------------------------------------------------------------------------
+
+LOG_DIR = ROOT / "logs"
+LOG_MD_ROWS = 300
+
+
+def log_attempt(mode: str, feed: str, group: str | None, item: dict, result: str,
+                msg_id: str | None = None, error: str | None = None) -> None:
+    at = now_utc()
+    rec = {"at": iso(at), "mode": mode, "feed": feed, "group": group or "", "result": result,
+           "title": item.get("title", ""), "link": item.get("link", ""), "guid": item.get("guid", ""),
+           "source": item.get("source_name", ""), "source_url": item.get("source_url", ""),
+           "published": item.get("date", ""),
+           "message_id": msg_id, "error": (error or "")[:300] or None}
+    LOG_DIR.mkdir(exist_ok=True)
+    with open(LOG_DIR / f"whatsapp-{iso(at)[:7]}.jsonl", "a", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(rec, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def render_send_log() -> None:
+    recs = []
+    for f in sorted(LOG_DIR.glob("whatsapp-*.jsonl")):
+        recs += [json.loads(line) for line in f.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if not recs:
+        return
+    recs.sort(key=lambda r: r["at"], reverse=True)
+    cell = lambda s: (s or "").replace("|", "\\|").replace("\n", " ")
+    icon = {"sent": "✅ sent", "failed": "❌ failed", "refused": "⛔ refused"}
+    counts = {k: sum(r["result"] == k for r in recs) for k in icon}
+    out = ["# WhatsApp send log", "",
+           "Every attempt to send a message through the 360messenger API, newest first. "
+           f"Last {min(len(recs), LOG_MD_ROWS)} of {len(recs)} "
+           f"({counts['sent']} sent, {counts['failed']} failed, {counts['refused']} refused). "
+           "Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.", "",
+           "| Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |",
+           "|---|---|---|---|---|---|---|---|"]
+    for r in recs[:LOG_MD_ROWS]:
+        post = f"[{cell(r['title'])}]({r['link']})" if r.get("link") else cell(r["title"])
+        src = (f"[{cell(r.get('source'))}]({r['source_url']})" if r.get("source_url")
+               else cell(r.get("source")))
+        detail = cell(r.get("error")) if r["result"] != "sent" else f"`{r.get('message_id') or ''}`"
+        out.append(f"| {r['at'][:16].replace('T', ' ')} | {r['mode']} | {r['feed']} | {cell(r['group'])} | "
+                   f"{icon.get(r['result'], r['result'])} | {post} | {src} | {detail} |")
+    text = "\n".join(out) + "\n"
+    path = LOG_DIR / "whatsapp.md"
+    if not path.exists() or path.read_text(encoding="utf-8") != text:
+        path.write_text(text, encoding="utf-8", newline="\n")
 
 
 # --------------------------------------------------------------------------
@@ -308,7 +368,9 @@ def _published_from_xml(output: str) -> list[dict]:
     root = ET.parse(ROOT / "docs" / f"{output}.xml").getroot()
     from email.utils import parsedate_to_datetime
     return [{"guid": i.findtext("guid"), "title": i.findtext("title"), "link": i.findtext("link"),
-             "date": iso(parsedate_to_datetime(i.findtext("pubDate")).astimezone(timezone.utc))}
+             "date": iso(parsedate_to_datetime(i.findtext("pubDate")).astimezone(timezone.utc)),
+             "source_name": i.findtext("source") or "",
+             "source_url": (i.find("source").get("url") if i.find("source") is not None else "") or ""}
             for i in root.findall("channel/item")]
 
 
@@ -372,8 +434,15 @@ def main() -> int:
         for i, it in enumerate(reversed(items)):
             if i:
                 time.sleep(3)
-            msg_id = send_group(group, message_text(it), True)
+            try:
+                msg_id = send_group(group, message_text(it), True)
+            except (SendError, requests.RequestException) as exc:
+                log_attempt("test (manual)", args.output, expected, it, "failed", error=str(exc))
+                render_send_log()
+                raise
+            log_attempt("test (manual)", args.output, expected, it, "sent", msg_id=msg_id)
             print(f"sent to test group: {message_text(it)} (id {msg_id})")
+        render_send_log()
         return 0
     if args.seed_from_make:
         print(seed_from_make(args.output, args.seed_from_make, _published_from_xml(args.output), STATE / "sent.json"))

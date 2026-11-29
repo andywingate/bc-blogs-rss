@@ -85,6 +85,11 @@ groups through the [360messenger API](https://developer.360messenger.com/)
   test mode), saved after each message. The first run for a feed marks everything already in it
   as sent, so switching on never floods a group. Items older than 3 days are never posted
   (e.g. a new source's backlog). At most 10 per feed per run; the rest go 10 minutes later.
+- **Send log**: every attempt to call the send API is logged, whether sent, failed or refused
+  (e.g. the group-name check). The readable view is [`logs/whatsapp.md`](logs/whatsapp.md),
+  newest first. The full history, never pruned, is `logs/whatsapp-YYYY-MM.jsonl`: time, mode,
+  feed, group name, result, article title and link, source name and feed URL, published date,
+  message id or error. Group ids are never logged.
 - **Alerts**: after 3 failed runs in a row the Action opens a "WhatsApp posting is failing"
   issue, and closes it when posting recovers. Unsent items wait and go out once it works.
 
