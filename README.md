@@ -149,10 +149,11 @@ python -m venv .venv
 
 1. Settings → Pages → Deploy from branch → `main` / `/docs`.
 2. Actions → *Aggregate feeds* → Run workflow (first run).
-3. The schedule then runs every 30 minutes. Each run commits `docs/` and `state/` when
-   they change, which also stops GitHub disabling the schedule after 60 idle days.
+3. The schedule then runs every 10 minutes. Each run commits `docs/`, `history/`, `logs/`
+   and `state/` when they change, which also stops GitHub disabling the schedule after 60
+   idle days.
 
-See [feed-informer-replacement-handover.md](feed-informer-replacement-handover.md) for
-background and the Make cutover plan.
+Background: this replaced Feed Informer digests and Make.com scenarios. The original
+handover notes (with Make account details) are kept locally, not in this public repo.
 
 What's next: see the [roadmap](ROADMAP.md).

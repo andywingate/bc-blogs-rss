@@ -335,7 +335,7 @@ def _norm_title(title: str) -> str:
 
 
 def make_key(item: dict, output: str) -> str:
-    """The key the Make scenario stored for this item (see the handover doc)."""
+    """The key the Make scenario stored for this item (md5 of normalised link, plus "-" + md5 of normalised title for blogs)."""
     link_md5 = hashlib.md5(_norm_link(item["link"]).encode()).hexdigest()
     if output == "github":
         return link_md5
