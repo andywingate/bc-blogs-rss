@@ -140,6 +140,13 @@ def write_if_changed(path: Path, text: str) -> None:
 # Page shell
 # --------------------------------------------------------------------------
 
+def asset_version(name: str) -> str:
+    """Short content hash, so browsers fetch a changed CSS/JS file straight away
+    instead of using a cached copy (GitHub Pages sends max-age=600)."""
+    import hashlib
+    return hashlib.sha1((ASSETS / name).read_bytes()).hexdigest()[:10]
+
+
 def page(title: str, body: str, description: str = "") -> str:
     return f"""<!doctype html>
 <html lang="en">
@@ -151,7 +158,7 @@ def page(title: str, body: str, description: str = "") -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={asset_version('style.css')}">
 <link rel="alternate" type="application/rss+xml" title="D365 BC Blogs" href="blogs.xml">
 </head>
 <body>
@@ -170,7 +177,7 @@ def page(title: str, body: str, description: str = "") -> str:
   Source on <a href="https://github.com/{e(REPO)}">GitHub</a>.
 </div></footer>
 <div class="tooltip" role="status" hidden></div>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v={asset_version('site.js')}" defer></script>
 </body>
 </html>
 """
