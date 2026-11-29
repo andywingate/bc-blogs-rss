@@ -69,6 +69,7 @@ code { font: 13px/1.4 var(--mono); }
 .site-header nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
 .site-header nav a { color: var(--muted); font-size: .92rem; font-weight: 600; }
 .site-header nav a:hover { color: var(--accent); text-decoration: none; }
+.site-header nav a.external { padding-left: 1.1rem; border-left: 1px solid var(--border); }
 .site-footer { margin-top: 4rem; padding: 1.6rem 0 2rem; border-top: 1px solid var(--border); background: var(--bg-subtle); color: var(--muted); font-size: .88rem; }
 
 /* type */

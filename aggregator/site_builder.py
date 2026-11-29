@@ -171,7 +171,8 @@ def page(title: str, body: str, description: str = "") -> str:
   <a class="brand" href="./">D365 BC <span class="brand-accent">Feeds</span></a>
   <nav><a href="blogs.html">Blogs</a><a href="learn.html">Learn</a><a href="github.html">Commits</a>
   <a href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a>
-  <a href="join.html">Join on WhatsApp</a></nav>
+  <a href="join.html">Join on WhatsApp</a>
+  <a class="external" href="https://github.com/{e(REPO)}" target="_blank" rel="noopener" title="Open the repo on GitHub (new tab)">GitHub <span aria-hidden="true">↗</span></a></nav>
 </div></header>
 <main class="wrap">
 {body}
