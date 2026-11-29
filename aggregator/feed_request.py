@@ -293,7 +293,8 @@ def main() -> int:
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
             f.write(f"ok={'true' if not problems else 'false'}\napplied={'true' if applied else 'false'}\n")
-            f.write(f"name={json.dumps((req.get('name') or '').strip())}\n")
+            name = re.sub(r"[\r\n]+", " ", (req.get("name") or "").strip())  # one line, no quotes
+            f.write(f"name={name}\n")
     return 0
 
 

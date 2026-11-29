@@ -6,184 +6,8 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 14:37:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>Why solo dining is a rising self-care trend</title>
-      <link>https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bc66d3781eaafce66ba932e0183d2f30426e6ea9</guid>
-      <pubDate>Sun, 29 Nov 2026 14:37:52 GMT</pubDate>
-      <description>Catherine Smith says she finds solo dining empowering - but would you book a table for one?</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>No10 shelves immediate plans to strip Lord Mandelson of his peerage</title>
-      <link>https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">168f6df6a1517abb7b3f627f761bc10dc159ac2a</guid>
-      <pubDate>Sun, 29 Nov 2026 14:30:58 GMT</pubDate>
-      <description>The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Switzerland votes to ease strict arms export rules, exit polls suggest</title>
-      <link>https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">f6c425f39307d92ee7e4b4d4a2f30d864dc898d2</guid>
-      <pubDate>Sun, 29 Nov 2026 14:09:46 GMT</pubDate>
-      <description>The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Who had a game to forget? - player ratings for Everton v Liverpool</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">322a87cdd37f1a1de5825297a093c41dc987226a</guid>
-      <pubDate>Sun, 29 Nov 2026 13:53:50 GMT</pubDate>
-      <description>How Everton and Liverpool's players rated in their Premier League match</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Education secretary says curriculum shake-up will help teenagers 'find their passion'</title>
-      <link>https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1b94c5c2c1861430205c93f285e4ed0017bd352d</guid>
-      <pubDate>Sun, 29 Nov 2026 13:38:36 GMT</pubDate>
-      <description>The revamp means teenagers can choose creative or technical options and drop some humanities subjects.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Man charged with 16-year-old girl's murder</title>
-      <link>https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">11a35589f2ceb590c9649ff7fd782efbf4b94f18</guid>
-      <pubDate>Sun, 29 Nov 2026 13:23:00 GMT</pubDate>
-      <description>Milon Matubber is due before magistrates over the death of the teenager at a house in east London.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Scottish health watchdog reviewing death certificates at scandal-hit hospital</title>
-      <link>https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">41e8eacf57e49ffc8346340096c3d3047658c7da</guid>
-      <pubDate>Sun, 29 Nov 2026 13:11:09 GMT</pubDate>
-      <description>It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Israeli leadership rivals seek to 'bridge substantial differences' in talks</title>
-      <link>https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">298799f17726871cb9eb09d1117c6330869195ae</guid>
-      <pubDate>Sun, 29 Nov 2026 12:51:56 GMT</pubDate>
-      <description>Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>England hold nerve to seal T20 series victory</title>
-      <link>https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d9a44236bd8c30fa454e8304b67ce9657bf595e8</guid>
-      <pubDate>Sun, 29 Nov 2026 12:48:26 GMT</pubDate>
-      <description>Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>England hold nerve to seal T20 series victory over Australia</title>
-      <link>https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">b9728fe067459bba8babca99d502c65e81f01355</guid>
-      <pubDate>Sun, 29 Nov 2026 12:48:26 GMT</pubDate>
-      <description>Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Catherine wipes away tears listening to her children's messages during mountain challenge</title>
-      <link>https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">3bdcb0a3a615aa7ab352841f2a5bc01dc61e9871</guid>
-      <pubDate>Sun, 29 Nov 2026 12:45:33 GMT</pubDate>
-      <description>"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children</title>
-      <link>https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">c7fa589bb32cf382e089d8592ee3f0954488631e</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:22 GMT</pubDate>
-      <description>The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>The Beach Boys co-founder Mike Love dies aged 85</title>
-      <link>https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7011b85e85e708a2801cf72511a2ffe1c892d1b9</guid>
-      <pubDate>Sun, 29 Nov 2026 10:50:34 GMT</pubDate>
-      <description>He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Spaniards vote in general election with PM Sanchez in tight race</title>
-      <link>https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">15a492b7aebf237bef7437453d84634cc8a55252</guid>
-      <pubDate>Sun, 29 Nov 2026 08:04:28 GMT</pubDate>
-      <description>Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>More than 150,000 civil servants still chasing pensions a year after admin switch</title>
-      <link>https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">dbc2fe69ef76d5e2ae01bc2533bed3065c97eb01</guid>
-      <pubDate>Sun, 29 Nov 2026 07:16:34 GMT</pubDate>
-      <description>Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict</title>
-      <link>https://www.bbc.co.uk/news/videos/c6vg2rjz7050o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">2ae86d463f154006a392dcd2a3c8eadb180a2e23</guid>
-      <pubDate>Sun, 29 Nov 2026 06:56:11 GMT</pubDate>
-      <description>The actor and comedian Rosie O’Donnell has told the BBC that she was “in shock” when she heard the Russell Brand verdict.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Arsenal v Man City: The title showdown that probably doesn't matter</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e8a9070908065dfba05a2fcc713182daee22330e</guid>
-      <pubDate>Sun, 29 Nov 2026 06:25:57 GMT</pubDate>
-      <description>Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>The backlash over 'fake' assistance dogs</title>
-      <link>https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">71e04042b565d74d8e628216180e2908ddfec81f</guid>
-      <pubDate>Sun, 29 Nov 2026 00:42:38 GMT</pubDate>
-      <description>More people are using medical assistance dogs - but it's creating tensions</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>The return of the vol-au-vent: Britain's biggest Christmas food trends</title>
-      <link>https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">3c44e0b71cf32e5ace02c872b05b0e1097c4a360</guid>
-      <pubDate>Sun, 29 Nov 2026 00:33:05 GMT</pubDate>
-      <description>Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>Coming off the pill: Why it's no longer the automatic choice when it comes to contraception</title>
-      <link>https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">f753a8a29356ff3ffb68973225afd23bf720f3f5</guid>
-      <pubDate>Sun, 29 Nov 2026 00:06:11 GMT</pubDate>
-      <description>The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war</title>
-      <link>https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">5fced7b1861f4211e41b4dc30c3dbed4334d9fbf</guid>
-      <pubDate>Sat, 28 Nov 2026 23:14:55 GMT</pubDate>
-      <description>It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
-    <item>
-      <title>We've released our debut album - nearly 40 years after it was recorded</title>
-      <link>https://www.bbc.co.uk/news/articles/cmlyd2z20l2go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">dd711d9c4e6ac786877bb964407a4eb5f148f0fd</guid>
-      <pubDate>Sat, 28 Nov 2026 09:31:53 GMT</pubDate>
-      <description>The Catburgers will finally perform songs from their album Galashiels in the town it was named after.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
-    </item>
     <item>
       <title>M365 Cowork Plugins for Business Central and Everything Else</title>
       <link>https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html</link>
@@ -239,14 +63,6 @@
       <pubDate>Thu, 26 Nov 2026 15:59:26 GMT</pubDate>
       <description>The way businesses use data is changing, and Microsoft is continuing to evolve the relationship between Dynamics 365 Business Central, Power BI and its wider data platform. Traditionally, extracting data from Business Central for reporting and analytics has involved connecting Power BI directly to…</description>
       <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
-    </item>
-    <item>
-      <title>Binmen save man’s life after he accidentally cuts arm on tin</title>
-      <link>https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1d5497c9f74c2d2bfb627a54138105e3ab871de2</guid>
-      <pubDate>Thu, 26 Nov 2026 06:26:42 GMT</pubDate>
-      <description>Jack Moxon was putting out his recycling when he cut his wrist, causing significant blood loss.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
     </item>
     <item>
       <title>Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)</title>
@@ -335,14 +151,6 @@
       <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
       <description>A webhook subscription in Business Central lives for three days. If the job that renews it fails on a Friday, the subscription can lapse over the weekend, and neither system reports an error. The receiver sees a quiet weekend while the target system drifts. That is the trouble with treating…</description>
       <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
-    </item>
-    <item>
-      <title>Tory plan to sell off London's Victorian jails to raise £1.4bn</title>
-      <link>https://www.bbc.co.uk/news/articles/c607417kgx81o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">a1d47c150cf102e73aa13f6312140a3dec7a7069</guid>
-      <pubDate>Tue, 24 Nov 2026 14:02:03 GMT</pubDate>
-      <description>The party says the move could fund the construction of modern purpose-built prisons elsewhere.</description>
-      <source url="https://feeds.bbci.co.uk/news/rss.xml">BBC News (TEST - remove after)</source>
     </item>
     <item>
       <title>Business Central 29: What’s New in Page Scripting?</title>
@@ -567,6 +375,14 @@
       <pubDate>Wed, 18 Nov 2026 00:39:48 GMT</pubDate>
       <description>Hi, Readers.Today, I want to share an important feature removal coming in the next release, 2027 release wave 1 (version 30.0): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages).This is mentioned in the official Microsoft…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>De un Excel a Business Central con Copilot, y de ahí a una skill reutilizable</title>
+      <link>https://javiarmesto.substack.com/p/de-un-excel-a-business-central-con</link>
+      <guid isPermaLink="false">f928c1a86e89c5b45729c4a50ad557a35594b972</guid>
+      <pubDate>Tue, 17 Nov 2026 14:04:20 GMT</pubDate>
+      <description>Editar con Copilot en Business Central: crea grupo de precios, cliente, producto y precios desde un Excel, y luego guarda el proceso como skill.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
     </item>
     <item>
       <title>First Look at AL 30.0: What's Coming in Business Central 2027 Wave 1</title>
@@ -807,6 +623,190 @@
       <pubDate>Thu, 12 Nov 2026 17:06:49 GMT</pubDate>
       <description>Directions EMEA 2026 in Paris was a blast. Chapeau to the organizers. Such beastie is hard to make it happens and satisfy 3.5K attendees. I have learned a new term: “Loopify”. Fun and so real at the same time. But heart throbbed most when I made all the same step as John Wick in Montmartre...…</description>
       <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
+    </item>
+    <item>
+      <title>The Copilot Bundle Fixes the Per-User Price. It Doesn't Price the Agents.</title>
+      <link>https://www.linkedin.com/pulse/copilot-bundle-fixes-per-user-price-doesnt-agents-ammolh-saallvi-sw1xf</link>
+      <guid isPermaLink="false">83bb68e8073e9f3377716346021948b04eee9a27</guid>
+      <pubDate>Thu, 12 Nov 2026 06:59:17 GMT</pubDate>
+      <description>When Microsoft announced bundles of Business Central with Microsoft 365 Copilot Business at Directions EMEA, the headline numbers were easy to remember: $95 per user per month with Essentials, $125 with Premium, available from January 1, 2027. Those figures answer one question, which is what a seat</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)</title>
+      <link>https://yzhums.com/77184/</link>
+      <guid isPermaLink="false">119843a2b6111a192aeb5d9a689e1b4eed662fb8</guid>
+      <pubDate>Thu, 12 Nov 2026 04:08:56 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>Your CFO Loves It, Your Warehouse Doesn't: 8 Sage Intacct Alternatives Compared</title>
+      <link>https://www.abccgroup.com/post/sage-intacct-alternatives-compared</link>
+      <guid isPermaLink="false">82b169953d1e6c29c187e8bfecc67062007a6dea</guid>
+      <pubDate>Wed, 11 Nov 2026 20:28:46 GMT</pubDate>
+      <description>Sage Intacct Alternatives Snapshot Why teams leave: Sage Intacct alternatives usually come up when operations outgrow a finance-first system, especially once inventory and production enter the picture. The shortlist: Business Central leads for Microsoft 365 companies, while NetSuite suits…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Jet Reports Business Central: Close the Month Without the Copy-Paste Marathon</title>
+      <link>https://www.abccgroup.com/post/jet-reports-business-central</link>
+      <guid isPermaLink="false">cd43acf8df9ef673bd3d344c2c9ca5cfae8aadce</guid>
+      <pubDate>Wed, 11 Nov 2026 19:43:09 GMT</pubDate>
+      <description>Jet Reports Business Central Snapshot What it is: Jet Reports Business Central is an Excel add-in that reads your ERP tables directly. Reports refresh with one click and follow the security you already set in Business Central. Click any number to drill down to the entries behind it. How it…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>DUG Digest November 2027</title>
+      <link>https://www.linkedin.com/pulse/dug-digest-november-2027-dynamics-user-group-70p4e</link>
+      <guid isPermaLink="false">a8e05ca86dbcbbcb7c94b3aa1212af9ef6b9b564</guid>
+      <pubDate>Wed, 11 Nov 2026 18:01:43 GMT</pubDate>
+      <description>Welcome to the November 2026 edition of DUG Digest! November is here, and Convergence is less than a month away. DynamicsCon 2027 is already taking shape.</description>
+      <source url="https://rss.app/feeds/GO9L7VwBjK4ITP1C.xml">DUG Digest | LinkedIn</source>
+    </item>
+    <item>
+      <title>Visual Studio Code – versions</title>
+      <link>https://gerardorenteria.blog/2026/11/11/visual-studio-code-version-updated/</link>
+      <guid isPermaLink="false">4aaad2468977ed1d417cabfa7b3b51bcc6c0e9fa</guid>
+      <pubDate>Wed, 11 Nov 2026 16:52:00 GMT</pubDate>
+      <description>[ESP] En el siguiente enlace puedes ver leer los cambios relacionados a la versión vigente: [ENG] In the following link you can read the changes related to the current version: Versions – Official Page 🔴 VS Code Release Highlights November 2026 (version 1.146) Inbox mode (Experimental) – Focus on…</description>
+      <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
+    </item>
+    <item>
+      <title>Agent Maron &amp; waldo: Mission AL Runner</title>
+      <link>https://waldo.be/2026/11/11/agent-maron-waldo-mission-al-runner/</link>
+      <guid isPermaLink="false">a8d4d8527d07dbfb9cea840d530d27c187bc0e5c</guid>
+      <pubDate>Wed, 11 Nov 2026 13:56:14 GMT</pubDate>
+      <description>A short story. The timestamps, the quotes and the numbers are real. So are the agents. I. The briefing Every mission starts with a problem. Mine was a number: 4 hours and 20 minutes. That’s h…</description>
+      <source url="https://rss.app/feeds/OLxPi6Fw5TwXs8YW.xml">waldo.be (via rss.app)</source>
+    </item>
+    <item>
+      <title>Business Central is transitioning to .NET 10</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/business-central-is-transitioning-to.html</link>
+      <guid isPermaLink="false">20d5ea8e0487a97c80096884bdb39e0d94577590</guid>
+      <pubDate>Wed, 11 Nov 2026 13:13:41 GMT</pubDate>
+      <description>The short version Microsoft is moving supported Business Central releases from .NET 8 to .NET 10, online and on-premises. If you are online, Microsoft does this for you For Business Central online, the transition is handled under the hood. Microsoft migrates the environment during its configured…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Expense Agent just got half as expensive, and you can now try it for free</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/expense-agent-just-got-half-as.html</link>
+      <guid isPermaLink="false">42ffbdc582ec175535761e74fa7181fb1329f45d</guid>
+      <pubDate>Wed, 11 Nov 2026 12:49:09 GMT</pubDate>
+      <description>If you skipped Directions EMEA, you missed the most practical Expense Agent news since it went into preview: the per-expense cost is being cut in half, and a free trial is coming so you can evaluate the agent without opening a billing conversation first. What changed Two things, both landing with…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?</title>
+      <link>https://thinkaboutit.be/2026/11/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-1/</link>
+      <guid isPermaLink="false">07e0bc38909e08b91caabfdea5e839316dd3bf0b</guid>
+      <pubDate>Wed, 11 Nov 2026 09:21:16 GMT</pubDate>
+      <description>Business Central update 29.1 is now available, bringing the first minor update for 2026 release wave 2. Alongside the usual hotfixes, Microsoft has included several new features across finance, agents, administration, and country-specific functionality. Here’s what’s included in this update.…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
+    <item>
+      <title>Who Actually Needs the Business Central + Copilot Bundle?</title>
+      <link>https://www.linkedin.com/pulse/who-actually-needs-business-central-copilot-bundle-ammolh-saallvi-8nglf</link>
+      <guid isPermaLink="false">350909cf141466a59e37c0478b705c2aea8a740c</guid>
+      <pubDate>Wed, 11 Nov 2026 04:49:22 GMT</pubDate>
+      <description>A customer has 40 Business Central users. At renewal, someone asks whether all 40 should move to the new Business Central + Copilot bundle.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29.1): Cross-environment Master Data Management</title>
+      <link>https://yzhums.com/77263/</link>
+      <guid isPermaLink="false">f19d584ba31853d79971eaab9592323b6751bf78</guid>
+      <pubDate>Wed, 11 Nov 2026 01:41:46 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
+    <item>
+      <title>The Food ERP Wake-Up Call Hiding in Your Supplier Contracts</title>
+      <link>https://www.abccgroup.com/post/the-food-erp</link>
+      <guid isPermaLink="false">f6dc104727840e9acbd3fc81c533dd6afdef5f31</guid>
+      <pubDate>Tue, 10 Nov 2026 21:49:19 GMT</pubDate>
+      <description>Food ERP Snapshot Your customers set the deadline that counts. Major retailers already expect FSMA 204 traceability data, years ahead of FDA enforcement. The 24-hour rule is your test. If your team can't hand the FDA lot records within a day, your system has a gap. Business Central is a proven…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Secrets in Business Central Extensions: SecretText, IsolatedStorage, and Credential Leaks</title>
+      <link>https://oussamasabbouh.com/2026/11/10/secrets-in-business-central-extensions-secrettext-isolatedstorage-and-credential-leaks/</link>
+      <guid isPermaLink="false">2aea844c905b3469c9ea339822085dd08fae6be9</guid>
+      <pubDate>Tue, 10 Nov 2026 14:40:06 GMT</pubDate>
+      <description>Your Business Central extension successfully connects to an external API. Authentication works, requests are processed, and everything looks fine. But that doesn't necessarily mean the API key is secure. Where is the credential stored? Can someone see it while debugging? Could another extension…</description>
+      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
+    </item>
+    <item>
+      <title>Copilot Studio | Scoped for the Agent, Open to the URL</title>
+      <link>http://www.theworkbench.blog/2026/11/copilot-studio-scoped-for-agent-open-to.html</link>
+      <guid isPermaLink="false">652f9241931ab58b5765cf46d0a3e3936430e158</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <description>An order-qualification demo I built for a conference runs on three Copilot Studio specialist agents, and they have genuinely different permissions. The Sales agent cannot pull a credit profile. The Finance agent cannot see inventory. That finding, and why the maker portal hides it behind a single…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
+    <item>
+      <title>Vibe Coding: Just because you can, doesn’t mean you should</title>
+      <link>https://lubenheimer.com/vibe-coding-just-because-you-can-doesnt-mean-you-should/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=vibe-coding-just-because-you-can-doesnt-mean-you-should</link>
+      <guid isPermaLink="false">59051e2589b572ec3e4431e4a2bcbfd3af34b7e3</guid>
+      <pubDate>Tue, 10 Nov 2026 07:32:06 GMT</pubDate>
+      <description>4. Nov. 2026 · @Marco Lubig How much of your AL do you still type yourself? That is the question I opened my second session at Directions EMEA 2026 in Paris with, together with the answer from my own team: 17 BC developers, last month, self-reported. Median 50 percent typed...</description>
+      <source url="https://lubenheimer.com/feed/">Lubenheimer</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 08: Stock adjustment with Directed.</title>
+      <link>https://www.youtube.com/watch?v=jAq1WOQ_Ly8</link>
+      <guid isPermaLink="false">fbfdd785939c08cf5ef8f972f3eb2f73923e0b4f</guid>
+      <pubDate>Tue, 10 Nov 2026 06:10:33 GMT</pubDate>
+      <description>How to adjust stock at a location with directed put-away and pick in Dynamics 365 Business Central using warehouse item journal followed by calculate warehouse adjustment in item journal. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website:…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory &amp; Warehousing Guide 07: Moving Stock from Directed location.</title>
+      <link>https://www.youtube.com/watch?v=paZfafHo5ko</link>
+      <guid isPermaLink="false">0a65845f5057fed6683ed628898509253d2111c8</guid>
+      <pubDate>Tue, 10 Nov 2026 06:07:02 GMT</pubDate>
+      <description>How to move stock out of a location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics después de Directions EMEA 2026</title>
+      <link>https://msdyn365bc.blogspot.com/2026/11/dynamics-despues-de-directions-emea-2026.html</link>
+      <guid isPermaLink="false">f86c5f1edf29e23b8973ccea45d6cdfd72947e47</guid>
+      <pubDate>Tue, 10 Nov 2026 06:06:00 GMT</pubDate>
+      <description>10 november 2026 Evento: https://companial.com/es/connect-espana-2026/ Companial Connect Tipo: in person Dynamics después de Directions EMEA 2026</description>
+      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 06: Walkthrough with Directed</title>
+      <link>https://www.youtube.com/watch?v=XlOwbxv8msQ</link>
+      <guid isPermaLink="false">578a2073aee90430686af2239eaece238161c9d8</guid>
+      <pubDate>Tue, 10 Nov 2026 06:04:41 GMT</pubDate>
+      <description>Walk through a purchase and a sale through a directed put away and pick warehouse location in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 05: Walkthrough without Directed</title>
+      <link>https://www.youtube.com/watch?v=JtwC_tDOS8Y</link>
+      <guid isPermaLink="false">c6a7b691a9a867eadedb59db8715e5ba5ccd1db9</guid>
+      <pubDate>Tue, 10 Nov 2026 06:01:52 GMT</pubDate>
+      <description>Walkthrough a purchase and sales through warehouse without Directed put away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
+    <item>
+      <title>November 2026 Cumulative Updates for Dynamics 365 Business Central</title>
+      <link>https://www.dvlprlife.com/2026/11/november-2026-cumulative-updates-for-dynamics-365-business-central/</link>
+      <guid isPermaLink="false">4e21d0ea8720664ec897a8c0f9e53866635e7fcb</guid>
+      <pubDate>Mon, 09 Nov 2026 14:50:21 GMT</pubDate>
+      <description>November 2026 cumulative updates, covering Business Central on-premises 29.1, 28.7 and 27.13. Online tenants move to 29.1 over the coming weeks.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
+    <item>
+      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 04: Directed Put away and Pick Setup</title>
+      <link>https://www.youtube.com/watch?v=mQ8TDokcX7o</link>
+      <guid isPermaLink="false">18c929a246d9c3ddfca2d56188cf3e73499176ae</guid>
+      <pubDate>Mon, 09 Nov 2026 14:46:45 GMT</pubDate>
+      <description>How to set up a warehouse location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
   </channel>
 </rss>

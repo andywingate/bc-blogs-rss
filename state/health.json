@@ -188,13 +188,6 @@
   "last_success": "2026-11-29",
   "name": "Deep Dive into Business Central Development"
  },
- "https://feeds.bbci.co.uk/news/rss.xml": {
-  "consecutive_failures": 0,
-  "item_count": 25,
-  "last_status": "ok",
-  "last_success": "2026-11-29",
-  "name": "BBC News (TEST - remove after)"
- },
  "https://feeds.buzzsprout.com/1995627.rss": {
   "consecutive_failures": 0,
   "item_count": 197,
@@ -273,12 +266,11 @@
   "name": "Business Central - Ivan Singleton"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-11-29T14:42:31Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-11-29T14:42:31Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO"
  },
@@ -297,12 +289,11 @@
   "name": "James Pearson"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-11-29T14:42:31Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-11-29T14:42:31Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-11-29",
   "name": "kimdandnavbc.com"
  },
@@ -685,10 +676,10 @@
   "name": "Discover Microsoft Business Central"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 12,
-  "last_attempt": "2026-11-29T14:42:31Z",
+  "consecutive_failures": 13,
+  "last_attempt": "2026-11-29T14:43:05Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T14:42:31Z",
+  "last_error_at": "2026-11-29T14:43:05Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
