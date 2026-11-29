@@ -32,6 +32,25 @@ to WhatsApp.
 - **Polite fetching.** Identifying User-Agent, 15 s timeout, 8 parallel fetches,
   ETag/Last-Modified conditional requests (the cache is kept in Actions cache, not git).
 
+## Suggesting a new blog
+
+Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.yml)** form.
+
+1. A bot checks it straight away and comments. It finds the RSS feed from a home page
+   URL, rejects duplicates (including the same posts already coming in under another URL,
+   e.g. via rss.app), and shows the item count, newest post, sample titles and how many
+   titles look like BC content. Editing the issue re-runs the check.
+2. A maintainer adds the **`approved`** label. The bot adds the source to `feeds.yaml`
+   (group `Requested`, with a note pointing at the issue), runs the aggregator and closes
+   the issue.
+
+The same check works locally, or from an AI assistant:
+
+```
+python aggregator/feed_request.py --url https://example.com --name "Example" --output blogs          # check only
+python aggregator/feed_request.py --url https://example.com --name "Example" --output blogs --apply  # check and add
+```
+
 ## Editing the source list
 
 Edit `feeds.yaml` and push. Per source: `name`, `url`, `group` (label only), and

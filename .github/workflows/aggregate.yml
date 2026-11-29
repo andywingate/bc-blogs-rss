@@ -55,5 +55,11 @@ jobs:
             echo "No changes."
           else
             git commit -m "Update feeds"
-            git push
+            # feeds.yaml may have been changed meanwhile (feed requests); the
+            # bot only touches docs/ and state/, so a rebase is always clean.
+            for i in 1 2 3; do
+              git pull --rebase && git push && exit 0
+              sleep 5
+            done
+            exit 1
           fi

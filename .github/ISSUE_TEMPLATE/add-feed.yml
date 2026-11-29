@@ -1,0 +1,42 @@
+name: Add a blog feed
+description: Suggest a Business Central blog, YouTube channel, podcast or newsletter to include.
+title: "Add feed: "
+labels: ["new-feed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! A bot will check the feed as soon as you submit this, then a maintainer reviews it.
+        A blog's home page URL is fine: the bot will look for its RSS feed.
+  - type: input
+    id: name
+    attributes:
+      label: Feed name
+      description: The blog or channel name, as it should appear in the feed.
+      placeholder: e.g. Stefano Demiliani
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed or site URL
+      description: The RSS/Atom feed URL, or the blog's home page. For YouTube, the channel's feed URL (https://www.youtube.com/feeds/videos.xml?channel_id=...).
+      placeholder: https://example.com/feed/
+    validations:
+      required: true
+  - type: dropdown
+    id: output
+    attributes:
+      label: Which feed?
+      options:
+        - D365 BC Blogs (blogs)
+        - D365 BC Learn Updates (learn)
+        - D365 BC Repo Commits (github)
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else (optional).
