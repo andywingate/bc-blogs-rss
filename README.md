@@ -131,7 +131,8 @@ Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.ym
 
 1. A bot checks it straight away and comments. It finds the RSS feed from a home page
    URL, rejects duplicates (including the same posts already coming in under another URL,
-   e.g. via rss.app), and shows the item count, newest post, sample titles and how many
+   e.g. via rss.app, or the same articles cross-posted on another site, matched by title
+   in the history log: half or more already known is rejected, fewer is flagged), and shows the item count, newest post, sample titles and how many
    titles look like BC content. Editing the issue re-runs the check.
 2. A maintainer adds the **`approved`** label. The bot adds the source to `feeds.yaml`
    (group `Requested`, with a note pointing at the issue), runs the aggregator and closes

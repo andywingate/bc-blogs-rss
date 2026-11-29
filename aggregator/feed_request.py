@@ -141,6 +141,26 @@ def published_overlap(links: list[str], config: dict) -> dict[str, int]:
     return hits
 
 
+def history_overlap(items: list, config: dict) -> dict[str, int]:
+    """Which sources already gave us these posts, by link OR title, in the full
+    history log? Catches a blog cross-posting the same articles on another site
+    (e.g. a LinkedIn newsletter and a blog), where the links differ."""
+    norm_title = lambda t: re.sub(r"\W+", " ", (t or "").lower()).strip()
+    names = {s["url"]: s["name"] for o in config["outputs"].values() for s in o["sources"]}
+    by_link, by_title = {}, {}
+    for h in agg.load_history():
+        src = names.get(h["source"], h["source"])
+        by_link.setdefault(agg.normalise_link(h.get("link") or ""), src)
+        if len(norm_title(h["title"]).split()) >= 4:  # short titles ("Release notes") match by chance
+            by_title.setdefault(norm_title(h["title"]), src)
+    hits: dict[str, int] = {}
+    for i in items:
+        src = by_link.get(agg.normalise_link(i.link)) or by_title.get(norm_title(i.title))
+        if src:
+            hits[src] = hits.get(src, 0) + 1
+    return hits
+
+
 def check(url: str, config: dict) -> dict:
     settings = config["settings"]
     tried = []
@@ -171,6 +191,7 @@ def check(url: str, config: dict) -> dict:
         sample=titles[:5],
         existing=find_existing(config, feed_url) + (find_existing(config, url) if url != feed_url else []),
         overlap=published_overlap([i.link for i in r.items], config),
+        known=history_overlap(r.items, config),
     )
     return result
 
@@ -225,6 +246,10 @@ def comment(req: dict, res: dict | None, problems: list[str], applied: bool) -> 
               f"| Items | {res['item_count']} |",
               f"| Newest post | {res['newest'] or 'no dates in feed'}{' ⚠️ over 6 months old' if res['stale'] else ''} |",
               f"| BC-looking titles | {res['bc_matches']} of {res['item_count']} |"]
+        if res.get("known"):
+            where = ", ".join(f"{s} ({n})" for s, n in res["known"].items())
+            L.append(f"| Already in history | ⚠️ {sum(res['known'].values())} of {res['item_count']} posts, "
+                     f"by link or title: {where} |")
         if res["sample"]:
             L += ["", "<details><summary>Latest titles</summary>", ""]
             L += [f"- {t}" for t in res["sample"]]
@@ -277,6 +302,11 @@ def main() -> int:
             where = ", ".join(f"{s} ({n} posts)" for s, n in res["overlap"].items())
             problems.append(f"Its posts already appear in the feed via another source: {where}. "
                             "It's probably already included under a different URL.")
+        elif sum(res["known"].values()) * 2 >= res["item_count"]:
+            where = ", ".join(f"{s} ({n})" for s, n in res["known"].items())
+            problems.append(f"{sum(res['known'].values())} of its {res['item_count']} posts are already in the "
+                            f"history, by link or title: {where}. It's probably already included, "
+                            "or cross-posts what another source publishes.")
 
     applied = False
     if args.apply and not problems:
