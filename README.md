@@ -80,7 +80,10 @@ groups through the [360messenger API](https://developer.360messenger.com/)
   so a mixed-up id can't post to the wrong group.
 - **Supply chain**: actions are pinned to commit SHAs and packages are installed with
   `--require-hashes` from `aggregator/requirements.txt` (compiled from `requirements.in`);
-  Dependabot proposes updates monthly.
+  Dependabot proposes updates monthly (one PR for actions, one for Python). The
+  **Dependabot auto-merge** workflow tests each PR by running the full aggregator with no
+  secrets, then merges it if it passes: always for actions, and for Python patch or minor
+  releases. Major Python updates are tested but left open, with a comment, for you to merge.
 - **No duplicates**: sent items are recorded by GUID in `state/sent.json` (`sent-test.json` in
   test mode), saved after each message. The first run for a feed marks everything already in it
   as sent, so switching on never floods a group. Items older than 3 days are never posted
