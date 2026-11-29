@@ -169,7 +169,7 @@ def page(title: str, body: str, description: str = "") -> str:
 <body>
 <header class="site-header"><div class="wrap">
   <a class="brand" href="./">D365 BC <span class="brand-accent">Feeds</span></a>
-  <nav><a href="blogs.html">Blogs</a><a href="learn.html">Learn</a><a href="github.html">GitHub</a>
+  <nav><a href="blogs.html">Blogs</a><a href="learn.html">Learn</a><a href="github.html">Commits</a>
   <a href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a>
   <a href="join.html">Join on WhatsApp</a></nav>
 </div></header>
