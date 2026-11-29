@@ -193,8 +193,13 @@ details.disabled li { margin: .15rem 0; }
 .join-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .join .button { border: 0; cursor: pointer; }
 .join-thanks { margin-top: 0; font-weight: 600; color: var(--heading); }
-.join-grid { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
-.qr { background: #ffffff; border-radius: 8px; padding: .5rem; line-height: 0; border: 1px solid var(--border); }
+.join-grid { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
+.join h2 { font-size: 1.1rem; margin: 0 0 .75rem; }
+.join-scan { flex: 0 0 auto; }
+.join-scan .note { margin: .5rem 0 0; }
+.join-tap { flex: 1; min-width: 16rem; }
+.join-tap > .note { margin-bottom: 0; }
+.qr { display: inline-block; background: #ffffff; border-radius: 8px; padding: .5rem; line-height: 0; border: 1px solid var(--border); }
 .qr svg { width: 220px; height: 220px; }
 
 @media (max-width: 640px) {

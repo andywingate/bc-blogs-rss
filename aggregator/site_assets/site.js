@@ -70,7 +70,7 @@
   });
   window.addEventListener("scroll", hide, { passive: true });
 
-  // Join page: the invite is only decoded after the question is answered.
+  // Join page: the invite link is only decoded after the question is answered.
   var join = document.querySelector(".join[data-invite]");
   if (join) {
     var key = "d365bc-feeds";
@@ -81,7 +81,6 @@
       var raw = atob(join.dataset.invite), bytes = new Uint8Array(raw.length);
       for (var i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i) ^ key.charCodeAt(i % key.length);
       var data = JSON.parse(new TextDecoder().decode(bytes));
-      document.getElementById("join-qr").innerHTML = data.qr;
       document.getElementById("join-link").href = data.link;
       form.hidden = true;
       var result = document.getElementById("join-result");

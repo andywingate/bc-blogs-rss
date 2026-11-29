@@ -63,7 +63,8 @@ def qr_svg(link: str) -> str:
 
 def join_page(invite_blob: str) -> str:
     link = deobfuscate(invite_blob)
-    payload = obfuscate(json.dumps({"link": link, "qr": qr_svg(link)}))
+    # The QR is shown openly; only the tappable link waits behind the question.
+    payload = obfuscate(json.dumps({"link": link}))
     body = f"""
 <p class="crumb"><a href="./">← All feeds</a></p>
 <h1>Join the WhatsApp community</h1>
@@ -74,25 +75,28 @@ def join_page(invite_blob: str) -> str:
   <li><strong>Recent Commits</strong><span>Commits to Microsoft's BC repos on GitHub (<a href="github.html">D365 BC Repo Commits</a>)</span></li>
 </ul>
 
-<div class="join" data-invite="{e(payload)}">
-  <form class="join-step" id="join-form">
-    <label for="join-answer">Quick question first: what does BC stand for in D365 BC?</label>
-    <div class="join-row">
-      <input id="join-answer" name="answer" type="text" autocomplete="off" required>
-      <button class="button" type="submit">Continue</button>
-    </div>
-  </form>
-  <div class="join-step" id="join-result" hidden>
-    <p class="join-thanks">Thanks! Scan the code with your phone's camera, or tap the button on your phone.</p>
-    <div class="join-grid">
-      <div class="qr" id="join-qr" role="img" aria-label="QR code for the WhatsApp community invite"></div>
-      <div>
-        <p><a class="button" id="join-link" href="#" rel="noopener">Open the WhatsApp invite</a></p>
-        <p class="note">Once you're in the community, join whichever groups you want.</p>
-      </div>
-    </div>
+<div class="join join-grid" data-invite="{e(payload)}">
+  <div class="join-scan">
+    <h2>Scan to join</h2>
+    <div class="qr" role="img" aria-label="QR code for the WhatsApp community invite">{qr_svg(link)}</div>
+    <p class="note">Point your phone's camera at the code.</p>
   </div>
-  <noscript><p class="note">This page needs JavaScript to show the invite.</p></noscript>
+  <div class="join-tap">
+    <h2>On your phone?</h2>
+    <form class="join-step" id="join-form">
+      <label for="join-answer">Answer this to get the join link: what does BC stand for in D365 BC?</label>
+      <div class="join-row">
+        <input id="join-answer" name="answer" type="text" autocomplete="off" required>
+        <button class="button" type="submit">Get the link</button>
+      </div>
+    </form>
+    <div class="join-step" id="join-result" hidden>
+      <p class="join-thanks">Thanks! Tap to open the invite in WhatsApp.</p>
+      <p><a class="button" id="join-link" href="#" rel="noopener">Join on WhatsApp</a></p>
+    </div>
+    <noscript><p class="note">The join link needs JavaScript. Scan the QR code instead.</p></noscript>
+    <p class="note">Once you're in the community, join whichever groups you want.</p>
+  </div>
 </div>
 """
     return body
