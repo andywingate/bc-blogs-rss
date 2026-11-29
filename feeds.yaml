@@ -18,7 +18,7 @@ settings:
   whatsapp:
     max_per_run: 10          # per feed; the rest go 10 minutes later
     delay_seconds: 3         # between messages
-    max_post_age_days: 21    # TEMPORARY for the 2026-11-29 cutover catch-up; set back to 3 after. Never post items older than this (e.g. a new source's backlog)
+    max_post_age_days: 3     # never post items older than this (e.g. a new source's backlog)
     test_group_name: "BC Bot Test"   # WA_GROUP_TEST must be a group with this name
   # WhatsApp community invite, encoded so it isn't in plain text in the repo or
   # page source. To change it:
