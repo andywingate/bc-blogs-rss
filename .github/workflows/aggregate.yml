@@ -103,9 +103,14 @@ jobs:
           else
             git commit -m "Update feeds"
             # feeds.yaml may have been changed meanwhile (feed requests); the
-            # bot only touches docs/, history/ and state/, so a rebase is clean.
+            # bot only touches docs/, history/, logs/ and state/, so a rebase is
+            # usually clean. If someone pushed to those meanwhile, merge instead
+            # of failing: losing this commit would lose the record of what was
+            # sent, and the next run would send it again.
             for i in 1 2 3 4 5; do
               git pull --rebase && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              git fetch -q origin main && python aggregator/merge_state.py && git push && exit 0
               sleep 5
             done
             exit 1
