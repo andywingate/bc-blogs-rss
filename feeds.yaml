@@ -488,7 +488,8 @@ outputs:
       - name: "DFK's Tech Blog"
         url: "https://moxie4nav.wordpress.com/feed/"
         group: "Blogs 3"
-        note: "Re-enabled 2026-11-29: was DISABLED in Feed Informer, now fetches OK"
+        enabled: false
+        note: "Disabled 2026-11-29: mostly Linux kernel/hardware posts lately, not BC (was also DISABLED in Feed Informer)"
       - name: "BC AI HUB | LinkedIn"
         url: "https://rss.app/feeds/Er0fCokWibhzjMMt.xml"
         group: "LinkedIn Newsletters"
