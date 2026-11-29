@@ -380,6 +380,10 @@ outputs:
         url: "https://msdynamicsblogs.com/feed/"
         group: "Requested"
         note: "Added 2026-11-29 via issue #7"
+      - name: "Wanamics"
+        url: "https://www.wanamics.fr/feed/"
+        group: "Requested"
+        note: "Added 2026-11-29 via issue #8"
 
   learn:
     title: "D365 BC Learn Updates"
