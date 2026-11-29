@@ -386,7 +386,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
       <th data-type="num"><button type="button">Status</button></th>
       <th data-type="text" aria-sort="descending"><button type="button">Newest post</button></th>
       <th data-type="num" class="num"><button type="button" title="Posts dated in the last 30 days">Last 30 days</button></th>
-      <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log">Total logged</button></th>
+      <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log. Logging started on {e(fmt_date(since))}, with the posts still in each feed that day, so older posts may be missing.">Total logged</button></th>
       <th>Feed</th>
     </tr></thead>
     <tbody>{''.join(rows)}</tbody>
