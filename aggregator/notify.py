@@ -116,7 +116,7 @@ def list_groups() -> list[dict]:
 
 def message_text(item: dict) -> str:
     if item.get("title_en"):
-        return f"{item['title']}\nEnglish: {item['title_en']}\n{item['link']}"
+        return f"{item['title']}\n(Translation: {item['title_en']})\n{item['link']}"
     return f"{item['title']} {item['link']}"  # same format as the Make scenarios
 
 

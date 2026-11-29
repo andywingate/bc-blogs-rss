@@ -77,7 +77,7 @@ All three feeds are live.
 - **Per feed**: `whatsapp.post: true` in `feeds.yaml` switches a feed on for live mode, so the
   groups can move over one at a time. `link_preview` is set per feed.
 - **Translated titles**: for feeds with `whatsapp.translate_titles: true` (Blogs), a title that
-  isn't in English goes out on three lines: the original title, `English: <translation>`, then
+  isn't in English goes out on three lines: the original title, `(Translation: <English translation>)`, then
   the link. One Claude API
   call per run (`claude-opus-5-5`, low effort) detects the language and translates the batch.
   It needs the optional `ANTHROPIC_API_KEY` secret in the `whatsapp` environment; without it, or
