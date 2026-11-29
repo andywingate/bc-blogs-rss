@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 128 sources in 7.8s.
+Fetched 128 sources in 6.0s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 100 | 119/121 |
+| blogs | 100 | 118/121 |
 | learn | 183 | 2/2 |
 | github | 7 | 5/5 |
 
@@ -12,8 +12,9 @@ Fetched 128 sources in 7.8s.
 
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
-| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 29 | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 5 | HTTP 403 | 2026-11-29 |
+| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 30 | HTTP 403 | never |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 6 | HTTP 403 | 2026-11-29 |
+| [fajdiga.info](https://www.fajdiga.info/feed/) | 1 | HTTP 415 | 2026-11-29 |
 
 ## Sources returning no items
 
