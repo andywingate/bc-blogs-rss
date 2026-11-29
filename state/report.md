@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 130 sources in 6.6s.
+Fetched 130 sources in 5.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -13,9 +13,9 @@ Fetched 130 sources in 6.6s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 48 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 6 | HTTP 403 | 2026-11-29 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | HTTP 415 | 2026-11-29 |
-| [fajdiga.info](https://www.fajdiga.info/feed/) | 1 | HTTP 415 | 2026-11-29 |
+| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 2 | HTTP 415 | 2026-11-29 |
+| [fajdiga.info](https://www.fajdiga.info/feed/) | 2 | HTTP 415 | 2026-11-29 |
+| [Fredborg](https://fredborg.org/?feed=rss2) | 1 | HTTP 454 | 2026-11-29 |
 
 ## Sources returning no items
 
