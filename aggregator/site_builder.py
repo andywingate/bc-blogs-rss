@@ -176,6 +176,7 @@ def page(title: str, body: str, description: str = "") -> str:
   Built by a GitHub Action from <a href="https://github.com/{e(REPO)}/blob/main/feeds.yaml">feeds.yaml</a>.
   Every post is logged in <a href="https://github.com/{e(REPO)}/tree/main/history">history/</a>.
   Source on <a href="https://github.com/{e(REPO)}">GitHub</a>.
+  See the <a href="https://github.com/{e(REPO)}/blob/main/ROADMAP.md">roadmap</a>.
 </div></footer>
 <div class="tooltip" role="status" hidden></div>
 <script src="assets/site.js?v={asset_version('site.js')}" defer></script>

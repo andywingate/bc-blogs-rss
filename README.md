@@ -107,3 +107,5 @@ python -m venv .venv
 
 See [feed-informer-replacement-handover.md](feed-informer-replacement-handover.md) for
 background and the Make cutover plan.
+
+What's next: see the [roadmap](ROADMAP.md).
