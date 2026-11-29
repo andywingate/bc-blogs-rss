@@ -143,7 +143,7 @@ python aggregator/feed_request.py --url https://example.com --name "Example" --o
 
 ## Editing the source list
 
-Edit `feeds.yaml` and push. Per source: `name`, `url`, `group` (label only), and
+Edit `feeds.yaml` and push. Per source: `name`, `url`, `group` (optional label, e.g. `LinkedIn Newsletters`), and
 optionally `enabled: false` and a `note`. Outputs with `publish: false` (`parked`) are
 not fetched on normal runs.
 

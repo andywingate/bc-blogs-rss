@@ -340,7 +340,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
             newest_item = (h or {}).get("newest_item") or ""
             rows.append(
                 f'<tr data-search="{e((src["name"] + " " + src["url"]).lower())}">'
-                f'<td data-sort="{e(src["name"].lower())}">{name}<br><span class="pill">{e(src.get("group", ""))}</span></td>'
+                f'<td data-sort="{e(src["name"].lower())}">{name}{"<br><span class=pill>" + e(src["group"]) + "</span>" if src.get("group") else ""}</td>'
                 f'<td data-sort="{ {"ok": 0, "quiet": 1, "warn": 2, "bad": 3, "off": 4}[cls] }">'
                 f'<span class="badge {cls}" title="{e(detail)}"><span class="dot" aria-hidden="true"></span>{e(label)}</span></td>'
                 f'<td data-sort="{e(newest_item)}">{e(fmt_date(newest_item) if newest_item else "—")}</td>'
