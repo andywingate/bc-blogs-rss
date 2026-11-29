@@ -22,7 +22,7 @@ The feeds used to come from Feed Informer digests. That caused three problems:
 What replaced it:
 
 - **One source list** in [`feeds.yaml`](feeds.yaml), public and versioned in git.
-- **A GitHub Action every 30 minutes** that fetches every source, merges the items
+- **A GitHub Action every 10 minutes** that fetches every source, merges the items
   and removes duplicates, so the same post from two places shows once.
 - **Stable IDs** built from each post's link and title, so a post can't come back as
   "new".
@@ -71,7 +71,7 @@ The plan is to have the Action post to WhatsApp itself:
 
 What it gets us:
 
-- **Faster** - new posts reach WhatsApp within about 30 minutes, not up to three hours.
+- **Faster** - new posts reach WhatsApp within about 10 minutes, not up to three hours.
 - **One system** - one schedule, one duplicate check, one place to look when something
   goes wrong.
 - **Lower cost** - no Make operations used for polling.

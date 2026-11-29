@@ -2,7 +2,7 @@
 
 A small, self-owned feed aggregator for Dynamics 365 Business Central community content.
 It replaces the Feed Informer digests. A GitHub Action fetches every source in
-[`feeds.yaml`](feeds.yaml) every 30 minutes, merges and de-duplicates the items per
+[`feeds.yaml`](feeds.yaml) every 10 minutes, merges and de-duplicates the items per
 output, and publishes RSS 2.0 files on GitHub Pages. Make reads these feeds and posts
 to WhatsApp.
 

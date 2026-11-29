@@ -420,7 +420,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
     home = f"""
 <section class="hero">
   <h1>Business Central community, in one feed</h1>
-  <p class="lede">Merged, de-duplicated RSS feeds of Dynamics 365 Business Central blogs, YouTube channels and newsletters, Microsoft Learn updates and Microsoft GitHub repos. Updated every 30 minutes.</p>
+  <p class="lede">Merged, de-duplicated RSS feeds of Dynamics 365 Business Central blogs, YouTube channels and newsletters, Microsoft Learn updates and Microsoft GitHub repos. Updated every 10 minutes.</p>
 </section>
 <div class="cards">{''.join(cards)}</div>
 <section class="suggest has-icon">
