@@ -2,3 +2,4 @@ feedparser>=6.0.11
 requests>=2.32
 PyYAML>=6.0
 segno>=1.6
+anthropic>=1.0

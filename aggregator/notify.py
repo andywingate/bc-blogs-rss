@@ -115,7 +115,67 @@ def list_groups() -> list[dict]:
 # --------------------------------------------------------------------------
 
 def message_text(item: dict) -> str:
+    if item.get("title_en"):
+        return f"{item['title']} (English: {item['title_en']}) {item['link']}"
     return f"{item['title']} {item['link']}"  # same format as the Make scenarios
+
+
+# --------------------------------------------------------------------------
+# Title translation: for feeds with whatsapp.translate_titles: true, titles
+# that aren't in English get an English translation appended. One Claude call
+# per batch. Without ANTHROPIC_API_KEY, or if the call fails, posts go out
+# untranslated: translation never blocks posting.
+# --------------------------------------------------------------------------
+
+TRANSLATE_MODEL = "claude-opus-5-5"
+TRANSLATE_PROMPT = (
+    "These are titles of blog posts and videos about Microsoft Dynamics 365 Business Central. "
+    "For each title that is not in English, give a natural English translation. Keep product "
+    "names and technical terms as they are (Business Central, AL, Copilot, Power BI...). For a "
+    "title that is already in English, return an empty string. Return one entry per title, by "
+    "its number.\n\n"
+)
+TRANSLATE_SCHEMA = {
+    "type": "object",
+    "properties": {"titles": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"number": {"type": "integer"}, "english": {"type": "string"}},
+        "required": ["number", "english"],
+        "additionalProperties": False,
+    }}},
+    "required": ["titles"],
+    "additionalProperties": False,
+}
+
+
+def add_translations(items: list[dict]) -> str | None:
+    """Set item["title_en"] on the non-English items. Returns an error to report, or None."""
+    if not items or not os.environ.get("ANTHROPIC_API_KEY"):
+        return None
+    import anthropic
+    numbered = "\n".join(f"{n}. {it['title']}" for n, it in enumerate(items))
+    try:
+        resp = anthropic.Anthropic(timeout=60.0).beta.messages.create(
+            model=TRANSLATE_MODEL,
+            max_tokens=4000,
+            betas=["server-side-fallback-2026-07-01"],
+            fallbacks="default",
+            output_config={"effort": "low", "format": {"type": "json_schema", "schema": TRANSLATE_SCHEMA}},
+            messages=[{"role": "user", "content": TRANSLATE_PROMPT + numbered}],
+        )
+    except anthropic.APIError as exc:
+        return f"title translation skipped: {exc}"
+    if resp.stop_reason != "end_turn":
+        return f"title translation skipped: stop_reason {resp.stop_reason}"
+    try:
+        text = next(b.text for b in resp.content if b.type == "text")
+        for row in json.loads(text)["titles"]:
+            english = (row["english"] or "").strip()
+            if 0 <= row["number"] < len(items) and english and english.lower() != items[row["number"]]["title"].lower():
+                items[row["number"]]["title_en"] = english
+    except (StopIteration, ValueError, KeyError, TypeError) as exc:
+        return f"title translation skipped: unreadable reply ({exc})"
+    return None
 
 
 def run(config: dict, published: dict[str, list[dict]], now: datetime | None = None) -> str:
@@ -181,6 +241,10 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
         for it in too_old:  # e.g. the backlog of a newly added source
             out_log[it["guid"]] = {"at": iso(now), "id": None, "how": "too-old"}
         batch = pending[:max_per_run]
+        if mode != "dry-run" and wa.get("translate_titles"):
+            problem = add_translations(batch)
+            if problem:
+                lines.append(f"- **{key}**: {problem}")
 
         if mode == "dry-run":
             for it in batch:
@@ -249,7 +313,8 @@ def log_attempt(mode: str, feed: str, group: str | None, item: dict, result: str
                 msg_id: str | None = None, error: str | None = None) -> None:
     at = now_utc()
     rec = {"at": iso(at), "mode": mode, "feed": feed, "group": group or "", "result": result,
-           "title": item.get("title", ""), "link": item.get("link", ""), "guid": item.get("guid", ""),
+           "title": item.get("title", ""), "title_en": item.get("title_en"),
+           "link": item.get("link", ""), "guid": item.get("guid", ""),
            "source": item.get("source_name", ""), "source_url": item.get("source_url", ""),
            "published": item.get("date", ""),
            "message_id": msg_id, "error": (error or "")[:300] or None}
@@ -277,6 +342,8 @@ def render_send_log() -> None:
            "|---|---|---|---|---|---|---|---|"]
     for r in recs[:LOG_MD_ROWS]:
         post = f"[{cell(r['title'])}]({r['link']})" if r.get("link") else cell(r["title"])
+        if r.get("title_en"):
+            post += f" (English: {cell(r['title_en'])})"
         src = (f"[{cell(r.get('source'))}]({r['source_url']})" if r.get("source_url")
                else cell(r.get("source")))
         detail = cell(r.get("error")) if r["result"] != "sent" else f"`{r.get('message_id') or ''}`"
@@ -462,6 +529,9 @@ def main() -> int:
             print(f"WA_GROUP_TEST is '{actual}', expected '{expected}'; refusing to send.")
             return 1
         items = _published_from_xml(args.output)[: args.send_latest]
+        if (yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["outputs"][args.output]
+                .get("whatsapp") or {}).get("translate_titles"):
+            print(add_translations(items) or "", end="")
         for i, it in enumerate(reversed(items)):
             if i:
                 time.sleep(3)
@@ -492,6 +562,8 @@ def main() -> int:
         if it is None:
             print(f"No item {args.send_one} in docs/{args.output}.xml.")
             return 1
+        if wa.get("translate_titles"):
+            print(add_translations([it]) or "", end="")
         log = load(STATE / "sent.json")
         if it["guid"] in log.get(args.output, {}):
             print("Already in state/sent.json; not sending again.")

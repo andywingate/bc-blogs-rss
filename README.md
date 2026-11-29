@@ -76,8 +76,14 @@ All three feeds are live.
   only) or `live`. Set it to `off` to pause posting.
 - **Per feed**: `whatsapp.post: true` in `feeds.yaml` switches a feed on for live mode, so the
   groups can move over one at a time. `link_preview` is set per feed.
+- **Translated titles**: for feeds with `whatsapp.translate_titles: true` (Blogs), a title that
+  isn't in English goes out as `Original title (English: translated title) link`. One Claude API
+  call per run (`claude-opus-5-5`, low effort) detects the language and translates the batch.
+  It needs the optional `ANTHROPIC_API_KEY` secret in the `whatsapp` environment; without it, or
+  if the call fails, posts go out untranslated, so it can never block posting. The send log
+  records the translation.
 - **Secrets**: `MESSENGER360_API_KEY`, `WA_GROUP_TEST`, `WA_GROUP_BLOGS`, `WA_GROUP_LEARN`,
-  `WA_GROUP_GITHUB`, stored in the **`whatsapp` environment** (Settings → Environments),
+  `WA_GROUP_GITHUB` and optionally `ANTHROPIC_API_KEY`, stored in the **`whatsapp` environment** (Settings → Environments),
   which only `main` can use. They're passed only to the posting steps, never to `pip` or
   the feed fetcher. Never in the repo.
 - **Group-name check**: before sending, the poster looks up each group id's name and refuses

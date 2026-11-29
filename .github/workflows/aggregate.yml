@@ -66,6 +66,7 @@ jobs:
           WA_GROUP_BLOGS: ${{ secrets.WA_GROUP_BLOGS }}
           WA_GROUP_LEARN: ${{ secrets.WA_GROUP_LEARN }}
           WA_GROUP_GITHUB: ${{ secrets.WA_GROUP_GITHUB }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: title translation
           GITHUB_TOKEN: ${{ github.token }}
         # Only post from the tip of main: if anything was pushed since checkout,
         # state/sent.json here may be stale, so skip and let the next run post.
@@ -83,6 +84,7 @@ jobs:
           N: ${{ inputs.send_latest_to_test }}
           MESSENGER360_API_KEY: ${{ secrets.MESSENGER360_API_KEY }}
           WA_GROUP_TEST: ${{ secrets.WA_GROUP_TEST }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python aggregator/notify.py --send-latest "$N" --output blogs
 
       - name: Save fetch cache
