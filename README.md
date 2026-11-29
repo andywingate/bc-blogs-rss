@@ -3,20 +3,20 @@
 A small, self-owned feed aggregator for Dynamics 365 Business Central community content.
 It replaces the Feed Informer digests. A GitHub Action fetches every source in
 [`feeds.yaml`](feeds.yaml) every 10 minutes, merges and de-duplicates the items per
-output, and publishes RSS 2.0 files on GitHub Pages. Make reads these feeds and posts
-to WhatsApp.
+output, publishes RSS 2.0 files on GitHub Pages, and posts new items to the WhatsApp
+community's groups.
 
-| Output | URL | Make scenario |
+| Output | URL | WhatsApp group |
 |---|---|---|
-| blogs | https://andywingate.github.io/bc-blogs-rss/blogs.xml | D365 BC Blogs ALL PROD |
-| learn | https://andywingate.github.io/bc-blogs-rss/learn.xml | D365 BC Learn Updates |
-| github | https://andywingate.github.io/bc-blogs-rss/github.xml | D365 BC GitHub |
+| blogs | https://andywingate.github.io/bc-blogs-rss/blogs.xml | D365 Business Central (Announcements) |
+| learn | https://andywingate.github.io/bc-blogs-rss/learn.xml | MS Learn Updates |
+| github | https://andywingate.github.io/bc-blogs-rss/github.xml | Recent Commits |
 
 ## How it works
 
 - **Stable GUIDs.** Each item's `<guid>` is a SHA-1 of its normalised link and title
   (for `learn`: link and updated time). It never changes between runs.
-- **Normalisation matches the Make data stores**: link lowercased, `http(s)://` and
+- **Normalisation matches the old Make data stores**: link lowercased, `http(s)://` and
   `www.` stripped, trailing `/` removed, query string kept. Title lowercased and trimmed,
   with repeated whitespace collapsed.
 - **De-duplication** within an output uses the fingerprint above, so the same post from
@@ -46,10 +46,11 @@ source feed URL, post date, first-seen time, title and link. It's never pruned. 
 started on 29 Nov 2026 by recording every post still in each source's feed that day, so
 the months before that are incomplete.
 
-**Join page.** `join.html` replaces the old MS Form: it asks "What does BC stand for in
-D365 BC?" (any answer is accepted; it's only a step bots won't take) and then shows the
-WhatsApp community QR code and invite link. The invite is kept encoded, never in plain text
-in the repo or the page source. To change it:
+**Join page.** `join.html` replaces the old MS Form. It shows the WhatsApp community QR
+code to scan, and gives the tap-to-join link to anyone who answers "What does BC stand for
+in D365 BC?" (any answer is accepted; it's only a step bots won't take). The invite link is
+kept encoded, never in plain text in the repo or the page source (the QR code does contain
+it). To change it:
 
 ```
 python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
@@ -59,16 +60,17 @@ and paste the output into `settings.whatsapp_invite` in `feeds.yaml`.
 
 Preview the site locally with `python -m http.server 8765 --directory docs`.
 
-## WhatsApp posting (replaces Make)
+## WhatsApp posting (replaced Make on 29 Nov 2026)
 
 Every run (every 10 minutes, around the clock) ends by posting new items to the WhatsApp
 groups through the [360messenger API](https://developer.360messenger.com/)
 ([`aggregator/notify.py`](aggregator/notify.py)). Each message is `title link`, as before.
+All three feeds are live.
 
-- **Mode**: repo variable `WHATSAPP_MODE` (Settings → Secrets and variables → Actions →
-  Variables): `off`, `dry-run` (default: records what it *would* send in
+- **Mode**: variable `WHATSAPP_MODE` on the `whatsapp` environment (Settings →
+  Environments): `off`, `dry-run` (default: records what it *would* send in
   `state/sent-dryrun.json`, calls nothing), `test` (everything goes to the BC Bot Test group
-  only) or `live`.
+  only) or `live`. Set it to `off` to pause posting.
 - **Per feed**: `whatsapp.post: true` in `feeds.yaml` switches a feed on for live mode, so the
   groups can move over one at a time. `link_preview` is set per feed.
 - **Secrets**: `MESSENGER360_API_KEY`, `WA_GROUP_TEST`, `WA_GROUP_BLOGS`, `WA_GROUP_LEARN`,
@@ -88,6 +90,12 @@ groups through the [360messenger API](https://developer.360messenger.com/)
   test mode), saved after each message. The first run for a feed marks everything already in it
   as sent, so switching on never floods a group. Items older than 3 days are never posted
   (e.g. a new source's backlog). At most 10 per feed per run; the rest go 10 minutes later.
+- **Never from a stale sent log**: each run checks out the latest `main` (not the commit
+  that triggered it) and skips posting if `main` moved since, so a run queued behind another
+  can't re-send that run's posts. If saving the run's commit hits a conflict (someone pushed
+  to `state/` or `logs/` meanwhile), [`aggregator/merge_state.py`](aggregator/merge_state.py)
+  merges the sent logs instead of failing, so the record of what was sent is never lost.
+  Don't start manual runs while live; the schedule is enough.
 - **Send log**: every attempt to call the send API is logged, whether sent, failed or refused
   (e.g. the group-name check). The readable view is [`logs/whatsapp.md`](logs/whatsapp.md),
   newest first. The full history, never pruned, is `logs/whatsapp-YYYY-MM.jsonl`: time, mode,
@@ -103,8 +111,13 @@ aggregator run:
 ```
 python aggregator/notify.py --list-groups                    # find the group ids
 python aggregator/notify.py --send-latest 3 --output blogs   # test group only
-python aggregator/notify.py --seed-from-make keys.txt --output blogs   # cutover
+python aggregator/notify.py --seed-from-chat chat.txt --output blogs  # mark items already in a WhatsApp chat export as sent
+python aggregator/notify.py --send-one <guid> --to WA_GROUP_BLOGS --output blogs  # one item to a LIVE group, recorded in sent.json
+python aggregator/notify.py --seed-from-make keys.txt --output blogs  # mark items in a Make data store export as sent
 ```
+
+Re-seed (`--seed-from-chat`) before anything that can bring older posts back into a feed
+while the age limit is raised, e.g. disabling a source frees places in a capped feed.
 
 The Action can also send the newest N blog posts to the test group: Actions → Aggregate
 feeds → Run workflow → "send_latest_to_test".
@@ -156,7 +169,8 @@ python -m venv .venv
    and `state/` when they change, which also stops GitHub disabling the schedule after 60
    idle days.
 
-Background: this replaced Feed Informer digests and Make.com scenarios. The original
+Background: this replaced Feed Informer digests and, from 29 Nov 2026, the Make.com
+scenarios that posted to WhatsApp. The original
 handover notes (with Make account details) are kept locally, not in this public repo.
 
 What's next: see the [roadmap](ROADMAP.md).

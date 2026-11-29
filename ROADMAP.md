@@ -6,7 +6,7 @@ open, easy to maintain and never posts the same thing twice.
 | # | Step | Status |
 |---|---|---|
 | 1 | Replace the Feed Informer back end with GitHub | ✅ Done |
-| 2 | Replace Make with posting straight from GitHub | 🗓️ Planned |
+| 2 | Replace Make with posting straight from GitHub | ✅ Done |
 
 ## 1. Replace the Feed Informer back end with GitHub ✅ Done
 
@@ -41,42 +41,53 @@ What replaced it:
   an `approved` label adds it.
 - **Make reads the new feeds** and posts to WhatsApp as before.
 
-## 2. Replace Make with posting straight from GitHub 🗓️ Planned
+## 2. Replace Make with posting straight from GitHub ✅ Done
 
-Today a Make scenario per WhatsApp group polls its feed every one to three hours,
-checks a Make data store to see if the post was sent before, then posts it through
-360Messenger. That's a second system with its own duplicate store, its own schedule
-and its own costs, all doing something the GitHub Action already knows: which posts are
-new.
+Make used a scenario per WhatsApp group that polled its feed every one to three hours,
+checked a Make data store, then posted through 360Messenger. Its RSS trigger only
+passed on posts dated later than the newest one it had already seen, so a post that
+reached the feed late, with an earlier date, was silently skipped. Together with an
+outage in late November 2026, that meant about 60 BC posts since October never reached
+the group.
 
-The plan is to have the Action post to WhatsApp itself:
+Since 29 November 2026 the Action posts to WhatsApp itself:
 
-- **Post from the Action.** After each run, send any new items to their WhatsApp group
-  through the 360Messenger API: Blogs to Announcements, Learn to MS Learn Updates,
-  Repo Commits to Recent Commits. Same `title` and `link` message as now.
-- **A sent log in the repo.** A `state/sent.json` file records every post sent, keyed
-  by the same fingerprint as the feeds. It replaces the three Make data stores, and
-  like the rest of the state it's in git, so it's easy to inspect and fix.
-- **Secrets in GitHub.** The 360Messenger API key and group IDs live in GitHub Actions
-  secrets, never in the repo.
-- **Posting hours and limits.** Keep today's 09:00 to 18:30 posting window, queue
-  anything outside it for the next morning, and cap posts per run so a big Learn
-  update doesn't flood a group.
-- **Safe cutover.** Seed `sent.json` with everything currently in the feeds, so the
-  first live run posts nothing old. Test against the "BC Bot Test" group first, with a
-  dry-run mode that logs what it would send. Then move one group at a time, starting
-  with Recent Commits, switching off its Make scenario as each one moves.
-- **Fail safe.** If WhatsApp posting fails, the run still publishes the feeds and the
-  post stays unsent, to be retried next run. Failures show in the run summary.
+- **Post from the Action.** Every run sends new items to their group through the
+  360Messenger API: Blogs to D365 Business Central (Announcements), Learn to MS Learn
+  Updates, Repo Commits to Recent Commits. Same `title` and `link` message as before.
+- **New means "not sent before", not "newer date".** A `state/sent.json` file in git
+  records every post sent, keyed by the same fingerprint as the feeds, so a late post
+  is still posted.
+- **Every send logged.** [`logs/whatsapp.md`](logs/whatsapp.md) lists each attempt
+  (sent, failed or refused), with the full history in `logs/whatsapp-YYYY-MM.jsonl`.
+- **Secrets in GitHub.** The 360Messenger API key and group IDs are secrets in a
+  GitHub environment that only the main branch can use, passed only to the posting step.
+- **Right group or nothing.** Each feed names the group it posts to, and nothing is
+  sent if the group ID's name doesn't match.
+- **Limits.** Posting runs around the clock, at most 10 posts per group per run, and
+  never anything more than three days old (e.g. the back catalogue of a newly added
+  source).
+- **Fail safe.** If posting fails, the feeds still publish and the post stays unsent
+  for the next run. Repeated failures open a GitHub issue.
+
+The cutover:
+
+- Tested for an evening against the "BC Bot Test" group, then all three groups went live
+  at once.
+- The Blogs sent log was seeded from an export of the group's chat, so nothing Make had
+  posted went out again. Missed posts were caught up: October to early November as one
+  summary message, November as individual posts. Learn and Commits started fresh.
+- The cutover itself sent 14 duplicate posts. Both causes were fixed the same evening:
+  a run that queued behind another now always starts from the latest sent log, and a
+  run that can't save its log merges it instead of losing it.
 
 What it gets us:
 
 - **Faster** - new posts reach WhatsApp within about 10 minutes, not up to three hours.
+- **No silent drops** - nothing is skipped because of its date.
 - **One system** - one schedule, one duplicate check, one place to look when something
   goes wrong.
 - **Lower cost** - no Make operations used for polling.
-
-Make stays in place until every group has moved and run cleanly for a week.
 
 ## Have an idea?
 
