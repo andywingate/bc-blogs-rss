@@ -80,7 +80,9 @@ groups through the [360messenger API](https://developer.360messenger.com/)
 - **Alerts**: after 3 failed runs in a row the Action opens a "WhatsApp posting is failing"
   issue, and closes it when posting recovers. Unsent items wait and go out once it works.
 
-Tools (run locally with the API key in the environment):
+Tools (run locally). Copy `.env.example` to `.env` and fill in the key (and, once known,
+`WA_GROUP_TEST`). `.env` is gitignored and only read by these tools, never by the
+aggregator run:
 
 ```
 python aggregator/notify.py --list-groups                    # find the group ids

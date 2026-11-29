@@ -288,7 +288,24 @@ def _published_from_xml(output: str) -> list[dict]:
             for i in root.findall("channel/item")]
 
 
+def load_dotenv(path: Path = ROOT / ".env") -> None:
+    """Read KEY=VALUE lines from the gitignored .env into the environment, for the
+    local CLI tools only. Real environment variables win. Never used by the
+    aggregator run, so a local .env can't make a scheduled-style run post."""
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        key, value = key.strip(), value.strip().strip('"').strip("'")
+        if key and value and key not in os.environ:
+            os.environ[key] = value
+
+
 def main() -> int:
+    load_dotenv()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--list-groups", action="store_true", help="print the groups this 360messenger account is in")
     ap.add_argument("--send-latest", type=int, metavar="N", help="send the N newest items to the TEST group")

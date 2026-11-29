@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 state/cache.json
 check.md
+
+# Local secrets (360messenger API key etc.). Never commit.
+.env
+.env.*
+!.env.example
