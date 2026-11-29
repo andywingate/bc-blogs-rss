@@ -418,15 +418,21 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
   <p class="lede">Merged, de-duplicated RSS feeds of Dynamics 365 Business Central blogs, YouTube channels and newsletters, Microsoft Learn updates and Microsoft GitHub repos. Updated every 30 minutes.</p>
 </section>
 <div class="cards">{''.join(cards)}</div>
-<section class="suggest">
+<section class="suggest has-icon">
+  <img class="suggest-icon" src="assets/whatsapp.svg?v={asset_version('whatsapp.svg')}" alt="" width="48" height="48">
+  <div>
   <h2>Get new posts on WhatsApp</h2>
   <p>Every new post in these feeds goes out to the D365 Business Central WhatsApp community, with separate groups for blogs, Microsoft Learn updates and GitHub commits.</p>
   <p><a class="button" href="join.html">Join the community</a></p>
+  </div>
 </section>
-<section class="suggest">
+<section class="suggest has-icon">
+  <img class="suggest-icon" src="assets/favicon.svg?v={asset_version('favicon.svg')}" alt="" width="48" height="48">
+  <div>
   <h2>Know a blog we're missing?</h2>
   <p>Suggest it with a GitHub issue. A bot checks the feed straight away, then a maintainer approves it.</p>
   <p><a class="button" href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a></p>
+  </div>
 </section>
 <section>
   <div class="section-head"><h2>Latest blog posts</h2><a href="blogs.html">All sources →</a></div>
