@@ -2,6 +2,8 @@
 # Generated from feedinformer-sources.csv on 2026-11-29, then maintained by hand.
 #
 # Per source: name, url, group (label only), enabled (default true), note (optional).
+# ignore_pub_date: true (optional) dates each new post by when it first shows up in the
+# feed instead of its pubDate, for sources that publish posts back-dated.
 # The 34 sources Feed Informer had marked DISABLED were tested on 2026-11-29. Each has a note
 # saying whether it was re-enabled or dropped; dropped ones stay listed with enabled: false.
 
@@ -342,6 +344,8 @@ outputs:
       - name: "Smarter D365 Blog"
         url: "https://www.smarterd365.com/rss.xml"
         group: "Blogs 3"
+        ignore_pub_date: true
+        note: "Posts often go live with a pubDate in the past, so new posts are dated by when they first appear in the feed"
       - name: "Smarter D365 (YouTube)"
         url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g"
         group: "Blogs 3"

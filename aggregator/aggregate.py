@@ -426,6 +426,10 @@ def main() -> int:
 
     history = load_history()
     logged = {(h["output"], h["guid"]) for h in history}
+    # Sources we already have a baseline for. Needed by ignore_pub_date: on a
+    # source's very first run its whole back catalogue is "new", and that
+    # shouldn't flood the feed.
+    known_sources = {(h["output"], h["source"]) for h in history}
     new_history: list[dict] = []
     published: dict[str, list[dict]] = {}
 
@@ -447,11 +451,19 @@ def main() -> int:
                 continue
             if src["url"] not in stale:
                 ok += 1
+            # ignore_pub_date: the source back-dates its posts, so a post we
+            # have never seen before is dated by when it first appeared here,
+            # whatever its pubDate says. Posts already in history keep their
+            # feed date, and a source's first run only sets the baseline.
+            ignore_pub_date = src.get("ignore_pub_date", False) and (key, src["url"]) in known_sources
             for item in src_items:
                 fp = fingerprint(item, mode)
-                if (key, fp) not in logged:  # first time we've ever seen this post
+                feed_date = item.published or item.updated
+                brand_new = (key, fp) not in logged  # first time we've ever seen this post
+                if brand_new and ignore_pub_date:
+                    feed_date = NOW
+                if brand_new:
                     logged.add((key, fp))
-                    feed_date = item.published or item.updated
                     new_history.append({
                         "output": key, "guid": fp, "source": src["url"],
                         "date": iso(min(feed_date, NOW)) if feed_date else None,
@@ -459,7 +471,6 @@ def main() -> int:
                     })
                 rec = out_seen.get(fp)
                 if rec is None:
-                    feed_date = item.published or item.updated
                     if feed_date and NOW - feed_date > max_age:
                         continue  # already too old to publish; don't bloat seen.json
                     rec = {"first_seen": iso(NOW), "date": iso(min(feed_date or NOW, NOW))}
