@@ -43,8 +43,11 @@ logged).
 **History.** The RSS files are capped, but every post is logged once, the first time any
 source shows it, in `history/YYYY-MM.jsonl` (by the month it was logged): output, GUID,
 source feed URL, post date, first-seen time, title and link. It's never pruned. Logging
-started on 29 Nov 2026 by recording every post still in each source's feed that day, so
-the months before that are incomplete.
+started on 29 Nov 2026 by recording every post still in each source's feed that day.
+Earlier months were backfilled from the WhatsApp groups' chat exports (back to 27 Nov
+2025) with [`aggregator/backfill_history.py`](aggregator/backfill_history.py); those
+records have `"via": "whatsapp"`, and a source is only set when the link shows which one.
+History before 29 Nov 2026 may still be incomplete.
 
 **Join page.** `join.html` replaces the old MS Form. It shows the WhatsApp community QR
 code to scan, and gives the tap-to-join link to anyone who answers "What does BC stand for

@@ -307,6 +307,9 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
     d30 = (now - timedelta(days=30)).strftime("%Y-%m-%d")
     months = months_back(now, 12)
     since = min((h["first_seen"][:10] for h in history), default=today)
+    # Logging proper started later; earlier records were backfilled from the
+    # WhatsApp groups (aggregator/backfill_history.py, marked "via").
+    logging_from = min((h["first_seen"][:10] for h in history if not h.get("via")), default=today)
 
     by_output: dict[str, list[dict]] = defaultdict(list)
     for h in history:
@@ -370,7 +373,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
 <section>
   <h2>Posts per month</h2>
   {month_chart(months, [per_month[m] for m in months], f"Posts per month in {out['title']}, last 12 months")}
-  <p class="note">Logging started on {e(fmt_date(since))}. Earlier months only count the posts that were still in each source's feed on that day.</p>
+  <p class="note">Logging started on {e(fmt_date(logging_from))}. Earlier months come from what was posted to the WhatsApp group (from {e(fmt_date(since))}) and the posts still in each source's feed that day, so they may be incomplete.</p>
 </section>
 
 <section>
@@ -386,7 +389,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
       <th data-type="num"><button type="button">Status</button></th>
       <th data-type="text" aria-sort="descending"><button type="button">Newest post</button></th>
       <th data-type="num" class="num"><button type="button" title="Posts dated in the last 30 days">Last 30 days</button></th>
-      <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log. Logging started on {e(fmt_date(since))}, with the posts still in each feed that day, so older posts may be missing.">Total logged</button></th>
+      <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log. History before {e(fmt_date(logging_from))} comes from the WhatsApp group and the posts still in each feed that day, so older posts may be missing, and posts recovered from WhatsApp are only credited to a source when the link shows which one.">Total logged</button></th>
       <th>Feed</th>
     </tr></thead>
     <tbody>{''.join(rows)}</tbody>
