@@ -38,6 +38,7 @@ SEEN_FILE = STATE / "seen.json"
 HEALTH_FILE = STATE / "health.json"
 CACHE_FILE = STATE / "cache.json"  # not committed; restored via actions/cache
 REPORT_FILE = STATE / "report.md"
+HISTORY_DIR = ROOT / "history"  # append-only log of every post ever seen
 
 SEEN_RETENTION_DAYS = 45  # forget fingerprints not seen in any feed for this long
 RETRY_SKIPPED_HOURS = 24  # auto-skipped sources get one retry per day
@@ -120,6 +121,7 @@ class FetchResult:
     status: str = ""
     error: str = ""
     feed_title: str = ""
+    site_link: str = ""
     final_url: str = ""
     etag: str | None = None
     last_modified: str | None = None
@@ -196,6 +198,7 @@ def fetch(url: str, cache: dict, settings: dict) -> FetchResult:
             res.ok, res.not_modified = True, True
             res.items = [Item.from_cache(d) for d in cached["items"]]
             res.feed_title = cached.get("feed_title", "")
+            res.site_link = cached.get("site_link", "")
             res.etag, res.last_modified = cached.get("etag"), cached.get("last_modified")
             return res
         if resp.status_code >= 400:
@@ -220,6 +223,7 @@ def fetch(url: str, cache: dict, settings: dict) -> FetchResult:
                 updated=struct_to_dt(e.get("updated_parsed")),
             ))
         res.feed_title = clean_text(parsed.feed.get("title", ""), 200)
+        res.site_link = (parsed.feed.get("link") or "").strip()
         res.etag = resp.headers.get("ETag")
         res.last_modified = resp.headers.get("Last-Modified")
         res.ok = True
@@ -298,32 +302,30 @@ def build_rss(key: str, out_cfg: dict, items: list[dict], site_url: str) -> byte
     return b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="utf-8") + b"\n"
 
 
-def build_index(config: dict, summary: dict) -> str:
-    site = config["settings"]["site_url"].rstrip("/")
-    rows = []
-    for key, s in summary.items():
-        rows.append(
-            f"<tr><td><a href=\"{key}.xml\">{html.escape(key)}.xml</a></td>"
-            f"<td>{html.escape(s['title'])}</td><td>{s['items']}</td>"
-            f"<td>{s['sources_ok']}/{s['sources_total']}</td>"
-            f"<td><code>{html.escape(site)}/{key}.xml</code></td></tr>"
-        )
-    return f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BC feeds</title>
-<style>
- body{{font:15px/1.5 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222}}
- table{{border-collapse:collapse;width:100%}} td,th{{text-align:left;padding:.4rem .6rem;border-bottom:1px solid #ddd}}
- code{{font-size:.85em}} @media(prefers-color-scheme:dark){{body{{background:#111;color:#ddd}} a{{color:#8ab4f8}} td,th{{border-color:#333}}}}
-</style></head><body>
-<h1>Business Central feeds</h1>
-<p>Merged, de-duplicated RSS feeds of Dynamics 365 Business Central community blogs, Microsoft Learn updates and GitHub repo commits.</p>
-<table><thead><tr><th>Feed</th><th>Title</th><th>Items</th><th>Sources OK</th><th>URL</th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table>
-<p>Source list: <a href="https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'andywingate/bc-blogs-rss')}/blob/main/feeds.yaml">feeds.yaml</a>.</p>
-</body></html>
-"""
+# --------------------------------------------------------------------------
+# History: history/YYYY-MM.jsonl, one line per post the first time any source
+# shows it (by the month it was logged). Never pruned; the RSS files are capped
+# but this keeps everything for stats.
+# --------------------------------------------------------------------------
+
+def load_history() -> list[dict]:
+    out = []
+    for f in sorted(HISTORY_DIR.glob("*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                out.append(json.loads(line))
+    return out
+
+
+def append_history(records: list[dict]) -> None:
+    if not records:
+        return
+    HISTORY_DIR.mkdir(exist_ok=True)
+    records = sorted(records, key=lambda r: (r["output"], r["date"] or "", r["guid"]))
+    path = HISTORY_DIR / f"{iso(NOW)[:7]}.jsonl"
+    with open(path, "a", encoding="utf-8", newline="\n") as f:
+        for r in records:
+            f.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
 
 
 # --------------------------------------------------------------------------
@@ -385,8 +387,13 @@ def main() -> int:
             h["item_count"] = len(r.items)
             h["last_status"] = "ok"
             h.pop("last_attempt", None)
+            dates = [i.published or i.updated for i in r.items if (i.published or i.updated)]
+            h["newest_item"] = iso(min(max(dates), NOW))[:10] if dates else None
+            if r.site_link:
+                h["site"] = r.site_link
             new_cache[url] = {
                 "etag": r.etag, "last_modified": r.last_modified, "feed_title": r.feed_title,
+                "site_link": r.site_link,
                 "items": [i.to_cache() for i in r.items],
             }
         else:
@@ -417,6 +424,11 @@ def main() -> int:
             items_by_url[url] = [Item.from_cache(d) for d in cache[url]["items"]]
             stale.add(url)
 
+    history = load_history()
+    logged = {(h["output"], h["guid"]) for h in history}
+    new_history: list[dict] = []
+    published: dict[str, list[dict]] = {}
+
     summary = {}
     for key, out in outputs.items():
         if out.get("publish", True) is False:
@@ -437,6 +449,14 @@ def main() -> int:
                 ok += 1
             for item in src_items:
                 fp = fingerprint(item, mode)
+                if (key, fp) not in logged:  # first time we've ever seen this post
+                    logged.add((key, fp))
+                    feed_date = item.published or item.updated
+                    new_history.append({
+                        "output": key, "guid": fp, "source": src["url"],
+                        "date": iso(min(feed_date, NOW)) if feed_date else None,
+                        "first_seen": iso(NOW), "title": item.title, "link": item.link,
+                    })
                 rec = out_seen.get(fp)
                 if rec is None:
                     feed_date = item.published or item.updated
@@ -457,6 +477,7 @@ def main() -> int:
         fresh = fresh[: out.get("max_items", 100)]
         write_if_changed(DOCS / f"{key}.xml", build_rss(key, out, fresh, settings["site_url"]))
         summary[key] = {"title": out["title"], "items": len(fresh), "sources_ok": ok, "sources_total": total}
+        published[key] = fresh
 
         # Forget fingerprints that have dropped out of every feed for a while.
         cutoff = NOW - timedelta(days=SEEN_RETENTION_DAYS)
@@ -465,7 +486,10 @@ def main() -> int:
     write_if_changed(SEEN_FILE, dump_json(seen))
     write_if_changed(HEALTH_FILE, dump_json(health))
     write_if_changed(CACHE_FILE, json.dumps(new_cache, ensure_ascii=False))
-    write_if_changed(DOCS / "index.html", build_index(config, summary))
+    append_history(new_history)
+    history += new_history
+    import site_builder  # local module
+    site_builder.build(config, summary, published, health, history, NOW)
     write_if_changed(DOCS / ".nojekyll", "")
 
     report = build_report(summary, results, health, skipped, elapsed, settings)

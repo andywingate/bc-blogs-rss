@@ -19,6 +19,7 @@ settings:
 outputs:
   blogs:
     title: "D365 BC Blogs"
+    description: "Community blogs, YouTube channels, podcasts and LinkedIn newsletters about Dynamics 365 Business Central."
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title
@@ -489,6 +490,7 @@ outputs:
 
   learn:
     title: "D365 BC Learn Updates"
+    description: "New and updated Business Central pages on Microsoft Learn. Each real update to a page is a new item."
     max_items: 300
     max_age_days: 21
     dedupe: link_and_updated
@@ -507,6 +509,7 @@ outputs:
 
   github:
     title: "D365 BC Repo Commits"
+    description: "Recent commits to Microsoft's Business Central repos on GitHub: AL-Go, BCTech, ALAppExtensions, AL and AL Guidelines."
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title

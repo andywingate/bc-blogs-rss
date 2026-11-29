@@ -32,6 +32,22 @@ to WhatsApp.
 - **Polite fetching.** Identifying User-Agent, 15 s timeout, 8 parallel fetches,
   ETag/Last-Modified conditional requests (the cache is kept in Actions cache, not git).
 
+## Site and history
+
+The site at https://andywingate.github.io/bc-blogs-rss/ is generated on every run by
+[`aggregator/site_builder.py`](aggregator/site_builder.py) (styles in
+`aggregator/site_assets/`): a home page, and a stats page per feed with posts per month
+and a sortable list of sources (status, newest post, posts in the last 30 days, posts
+logged).
+
+**History.** The RSS files are capped, but every post is logged once, the first time any
+source shows it, in `history/YYYY-MM.jsonl` (by the month it was logged): output, GUID,
+source feed URL, post date, first-seen time, title and link. It's never pruned. Logging
+started on 29 Nov 2026 by recording every post still in each source's feed that day, so
+the months before that are incomplete.
+
+Preview the site locally with `python -m http.server 8765 --directory docs`.
+
 ## Suggesting a new blog
 
 Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.yml)** form.
