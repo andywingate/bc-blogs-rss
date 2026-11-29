@@ -19,6 +19,7 @@ settings:
     max_per_run: 10          # per feed; the rest go 10 minutes later
     delay_seconds: 3         # between messages
     max_post_age_days: 3     # never post items older than this (e.g. a new source's backlog)
+    test_group_name: "BC Bot Test"   # WA_GROUP_TEST must be a group with this name
   # WhatsApp community invite, encoded so it isn't in plain text in the repo or
   # page source. To change it:
   #   python aggregator/site_builder.py --encode-invite https://chat.whatsapp.com/...
@@ -38,6 +39,7 @@ outputs:
     whatsapp:
       post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
       group_secret: WA_GROUP_BLOGS  # GitHub secret holding the group id
+      group_name: "D365 Business Central"   # must match the group id's name, or nothing is sent
       link_preview: true
     sources:
       - name: "Wingate365"
@@ -515,6 +517,7 @@ outputs:
     whatsapp:
       post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
       group_secret: WA_GROUP_LEARN  # GitHub secret holding the group id
+      group_name: "MS Learn Updates"   # must match the group id's name, or nothing is sent
       link_preview: false
     sources:
       - name: "Microsoft Learn - in dynamics365-bc-app"
@@ -538,6 +541,7 @@ outputs:
     whatsapp:
       post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
       group_secret: WA_GROUP_GITHUB  # GitHub secret holding the group id
+      group_name: "Recent Commits"   # must match the group id's name, or nothing is sent
       link_preview: false
     sources:
       - name: "Recent Commits to alguidelines:main"

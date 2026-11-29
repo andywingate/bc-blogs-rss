@@ -72,7 +72,15 @@ groups through the [360messenger API](https://developer.360messenger.com/)
 - **Per feed**: `whatsapp.post: true` in `feeds.yaml` switches a feed on for live mode, so the
   groups can move over one at a time. `link_preview` is set per feed.
 - **Secrets**: `MESSENGER360_API_KEY`, `WA_GROUP_TEST`, `WA_GROUP_BLOGS`, `WA_GROUP_LEARN`,
-  `WA_GROUP_GITHUB`. Never in the repo.
+  `WA_GROUP_GITHUB`, stored in the **`whatsapp` environment** (Settings → Environments),
+  which only `main` can use. They're passed only to the posting steps, never to `pip` or
+  the feed fetcher. Never in the repo.
+- **Group-name check**: before sending, the poster looks up each group id's name and refuses
+  to send if it doesn't match `group_name` in `feeds.yaml` (`test_group_name` in test mode),
+  so a mixed-up id can't post to the wrong group.
+- **Supply chain**: actions are pinned to commit SHAs and packages are installed with
+  `--require-hashes` from `aggregator/requirements.txt` (compiled from `requirements.in`);
+  Dependabot proposes updates monthly.
 - **No duplicates**: sent items are recorded by GUID in `state/sent.json` (`sent-test.json` in
   test mode), saved after each message. The first run for a feed marks everything already in it
   as sent, so switching on never floods a group. Items older than 3 days are never posted

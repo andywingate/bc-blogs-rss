@@ -506,16 +506,12 @@ def main() -> int:
     report = build_report(summary, results, health, skipped, elapsed, settings)
     write_if_changed(REPORT_FILE, report)
 
-    # WhatsApp posting (replaces Make). Never allowed to break the feed run.
-    try:
-        import notify  # local module
-        wa_report = notify.run(config, published, NOW)
-    except Exception as exc:  # noqa: BLE001
-        wa_report = f"\n## WhatsApp\n\nPosting step crashed: {type(exc).__name__}: {exc}\n"
+    # WhatsApp posting is a separate workflow step (aggregator/notify.py --post),
+    # so the API key is never in this process.
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-            f.write(report + wa_report)
-    print(report + wa_report)
+            f.write(report)
+    print(report)
     return 0
 
 

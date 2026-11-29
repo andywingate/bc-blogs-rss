@@ -135,6 +135,26 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
     meta = log.setdefault("_meta", {})
     lines = [f"\n## WhatsApp ({mode})\n"]
     errors: list[str] = []
+    group_names: dict[str, str] | None = None  # looked up once, only if something is to be sent
+
+    def name_ok(group_id: str, expected: str | None, label: str) -> bool:
+        """Refuse to send if the group id doesn't belong to the expected group."""
+        nonlocal group_names
+        if not expected:
+            errors.append(f"{label}: no expected group name configured; refusing to send")
+            return False
+        if group_names is None:
+            try:
+                group_names = {str(g.get("id", "")): g.get("name", "") for g in list_groups()}
+            except (SendError, requests.RequestException) as exc:
+                errors.append(f"{label}: couldn't check the group list ({exc})")
+                return False
+        actual = group_names.get(group_id.removesuffix("@g.us"), group_names.get(group_id))
+        if actual != expected:
+            errors.append(f"{label}: group id is '{actual or 'not a group this number is in'}', "
+                          f"expected '{expected}'; refusing to send")
+            return False
+        return True
 
     for key, out in config["outputs"].items():
         wa = out.get("whatsapp")
@@ -172,6 +192,10 @@ def run(config: dict, published: dict[str, list[dict]], now: datetime | None = N
         elif batch and not group_id:
             errors.append(f"{key}: secret {group_env} is not set")
             continue
+        elif batch:
+            expected = settings.get("test_group_name") if mode == "test" else wa.get("group_name")
+            if not name_ok(group_id, expected, key):
+                continue
         sent = 0
         for i, it in enumerate(batch if mode != "dry-run" else []):
             if i:
@@ -307,6 +331,8 @@ def load_dotenv(path: Path = ROOT / ".env") -> None:
 def main() -> int:
     load_dotenv()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--post", action="store_true",
+                    help="post new items from the built docs/*.xml feeds (the Action's posting step)")
     ap.add_argument("--list-groups", action="store_true", help="print the groups this 360messenger account is in")
     ap.add_argument("--send-latest", type=int, metavar="N", help="send the N newest items to the TEST group")
     ap.add_argument("--seed-from-make", metavar="KEYS_FILE", help="mark items Make already sent (one key per line)")
@@ -315,6 +341,17 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
+    if args.post:
+        import yaml
+        config = yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))
+        published = {k: _published_from_xml(k) for k, o in config["outputs"].items()
+                     if o.get("whatsapp") and o.get("publish", True) is not False}
+        report = run(config, published)
+        print(report)
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                f.write(report)
+        return 0
     if args.list_groups:
         for g in list_groups():
             print(f"{g.get('id', '')}\t{g.get('name', '')}")  # use the id exactly as shown
@@ -323,6 +360,13 @@ def main() -> int:
         group = os.environ.get("WA_GROUP_TEST", "").strip()
         if not group:
             print("WA_GROUP_TEST is not set; refusing to send (test sends only go to the test group).")
+            return 1
+        import yaml
+        expected = (yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))["settings"]
+                    .get("whatsapp", {}).get("test_group_name"))
+        actual = {str(g.get("id", "")): g.get("name", "") for g in list_groups()}.get(group.removesuffix("@g.us"))
+        if not expected or actual != expected:
+            print(f"WA_GROUP_TEST is '{actual}', expected '{expected}'; refusing to send.")
             return 1
         items = _published_from_xml(args.output)[: args.send_latest]
         for i, it in enumerate(reversed(items)):
