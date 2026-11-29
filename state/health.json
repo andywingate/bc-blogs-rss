@@ -346,11 +346,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-11-29T20:27:39Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T19:50:42Z",
-  "last_status": "ok",
+  "last_error_at": "2026-11-29T20:27:39Z",
+  "last_status": "403",
   "last_success": "2026-11-29",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -898,11 +899,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
+  "last_attempt": "2026-11-29T20:27:39Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-11-29T19:31:03Z",
-  "last_status": "ok",
+  "last_error_at": "2026-11-29T20:27:39Z",
+  "last_status": "415",
   "last_success": "2026-11-29",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
@@ -1149,7 +1151,7 @@
   "last_success": "2026-11-29",
   "name": "Smarter D365 (YouTube)",
   "newest_item": "2026-11-19",
-  "site": "yt:playlist:UULFXk7OWUySqky2XbZXaVf00g"
+  "site": "https://www.youtube.com/channel/UCXk7OWUySqky2XbZXaVf00g"
  },
  "https://yzhums.com/feed/": {
   "consecutive_failures": 0,

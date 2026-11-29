@@ -776,13 +776,5 @@
       <description>How to set up item templates in Dynamics 365 Business Central and use them to create new items. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203 4111…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
-    <item>
-      <title>Enable Multiple Users to Post (Concurrent Posting)</title>
-      <link>https://www.thedynamicsmindset.com/mindset-blog/feature-management-enable-multiple-users-to-post</link>
-      <guid isPermaLink="false">103f726a110e50ca02a7715e9bfd98121fa30ef0</guid>
-      <pubDate>Sun, 08 Nov 2026 20:15:03 GMT</pubDate>
-      <description>If you use inventory in Business Central, you want to get ahead of these posting changes that could affect your environment. Allowing Concurrent Posting in Feature Management for Inventory, Resources and Projects could introduce nice benefits, but also introduce unintended consequences. Understand…</description>
-      <source url="https://www.thedynamicsmindset.com/mindset-blog?format=rss">The Dynamics Mindset</source>
-    </item>
   </channel>
 </rss>
