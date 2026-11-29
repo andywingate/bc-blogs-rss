@@ -390,7 +390,8 @@ def main() -> int:
             dates = [i.published or i.updated for i in r.items if (i.published or i.updated)]
             h["newest_item"] = iso(min(max(dates), NOW))[:10] if dates else None
             if r.site_link:
-                h["site"] = r.site_link
+                # YouTube playlist feeds give "yt:playlist:<id>" as their link
+                h["site"] = re.sub(r"^yt:playlist:(\S+)$", r"https://www.youtube.com/playlist?list=\1", r.site_link)
             new_cache[url] = {
                 "etag": r.etag, "last_modified": r.last_modified, "feed_title": r.feed_title,
                 "site_link": r.site_link,
