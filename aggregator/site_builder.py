@@ -385,8 +385,8 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
       <th data-type="text"><button type="button">Source</button></th>
       <th data-type="num"><button type="button">Status</button></th>
       <th data-type="text" aria-sort="descending"><button type="button">Newest post</button></th>
-      <th data-type="num" class="num"><button type="button">30 days</button></th>
-      <th data-type="num" class="num"><button type="button">Logged</button></th>
+      <th data-type="num" class="num"><button type="button" title="Posts dated in the last 30 days">Last 30 days</button></th>
+      <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log">Total logged</button></th>
       <th>Feed</th>
     </tr></thead>
     <tbody>{''.join(rows)}</tbody>
