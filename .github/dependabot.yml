@@ -1,6 +1,6 @@
 # Keeps the pinned action SHAs and hash-locked Python packages up to date via
-# reviewed pull requests. To change dependencies by hand, edit
-# aggregator/requirements.in and run:
+# reviewed pull requests: at most one PR a month for actions and one for pip.
+# To change Python dependencies by hand, edit aggregator/requirements.in and run:
 #   pip-compile --generate-hashes --strip-extras -o aggregator/requirements.txt aggregator/requirements.in
 version: 2
 updates:
@@ -8,7 +8,13 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
   - package-ecosystem: pip
     directory: /aggregator
     schedule:
       interval: monthly
+    groups:
+      python:
+        patterns: ["*"]
