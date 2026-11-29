@@ -516,7 +516,7 @@ outputs:
     max_age_days: 21
     dedupe: link_and_updated
     whatsapp:
-      post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
+      post: true               # true = live posting for this feed (WHATSAPP_MODE=live)
       group_secret: WA_GROUP_LEARN  # GitHub secret holding the group id
       group_name: "MS Learn Updates"   # must match the group id's name, or nothing is sent
       link_preview: false
@@ -540,7 +540,7 @@ outputs:
     max_age_days: 21
     dedupe: link_and_title
     whatsapp:
-      post: false              # true = live posting for this feed (WHATSAPP_MODE=live)
+      post: true               # true = live posting for this feed (WHATSAPP_MODE=live)
       group_secret: WA_GROUP_GITHUB  # GitHub secret holding the group id
       group_name: "Recent Commits"   # must match the group id's name, or nothing is sent
       link_preview: false
