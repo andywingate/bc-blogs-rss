@@ -4,7 +4,7 @@ Fetched 128 sources in 7.3s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 100 | 118/121 |
+| blogs | 100 | 119/121 |
 | learn | 183 | 2/2 |
 | github | 7 | 5/5 |
 
@@ -12,9 +12,8 @@ Fetched 128 sources in 7.3s.
 
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
-| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 47 | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 10 | HTTP 403 | 2026-11-29 |
-| [kimdandnavbc.com](https://kimdandnavbc.com/feed/) | 1 | HTTP 502 | 2026-11-29 |
+| [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 48 (auto-skipped) | HTTP 403 | never |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 11 | HTTP 403 | 2026-11-29 |
 
 ## Sources returning no items
 
