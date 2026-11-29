@@ -30,7 +30,12 @@ jobs:
     timeout-minutes: 10
     environment: whatsapp
     steps:
+      # ref: main, not the commit the run was triggered on: a run queued behind
+      # another (concurrency group) must see the state/sent.json that run pushed,
+      # or it re-sends what that run already sent.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -62,7 +67,15 @@ jobs:
           WA_GROUP_LEARN: ${{ secrets.WA_GROUP_LEARN }}
           WA_GROUP_GITHUB: ${{ secrets.WA_GROUP_GITHUB }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python aggregator/notify.py --post
+        # Only post from the tip of main: if anything was pushed since checkout,
+        # state/sent.json here may be stale, so skip and let the next run post.
+        run: |
+          git fetch -q origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "main moved since checkout; not posting this run (the next run will)."
+            exit 0
+          fi
+          python aggregator/notify.py --post
 
       - name: Send latest to test group
         if: github.event_name == 'workflow_dispatch' && inputs.send_latest_to_test != '0'
