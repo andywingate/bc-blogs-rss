@@ -18,7 +18,7 @@ settings:
 
 outputs:
   blogs:
-    title: "BC Blogs"
+    title: "D365 BC Blogs"
     max_items: 100
     max_age_days: 21
     dedupe: link_and_title

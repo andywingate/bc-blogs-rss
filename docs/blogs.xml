@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>BC Blogs</title>
+    <title>D365 BC Blogs</title>
     <link>https://andywingate.github.io/bc-blogs-rss/</link>
-    <description>BC Blogs: merged and de-duplicated feed</description>
+    <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>

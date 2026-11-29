@@ -674,10 +674,10 @@
   "name": "Discover Microsoft Business Central"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 9,
-  "last_attempt": "2026-11-29T14:26:09Z",
+  "consecutive_failures": 10,
+  "last_attempt": "2026-11-29T14:30:43Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-29T14:26:09Z",
+  "last_error_at": "2026-11-29T14:30:43Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
