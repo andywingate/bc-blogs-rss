@@ -145,6 +145,13 @@ Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.ym
    (group `Requested`, with a note pointing at the issue), runs the aggregator and closes
    the issue.
 
+**Adding a feed directly** (a pull request, or an edit in GitHub Mobile) runs the same
+checks via the **Feeds check** workflow, plus structure checks on the whole file and
+warnings about settings that can bring older posts back. On a pull request it comments a
+report and the check goes red if there's a problem. On a direct push to main it opens a
+"Feed check failed" issue. Run it locally with
+`python aggregator/feeds_check.py --base origin/main`.
+
 The same check works locally, or from an AI assistant:
 
 ```
