@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 80 of 80 (80 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 81 of 81 (81 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 08:21 | live | blogs | D365 Business Central | ✅ sent | [The Role of the Solution Architect in an SMB ERP Implementation](https://www.linkedin.com/pulse/role-solution-architect-smb-erp-implementation-alfredo-iorio-hysje) | [The Architecture of Business \| LinkedIn](https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml) | `2253b54d-cd47-4470-b8c0-0581bdb19e1e` |
 | 2026-11-30 04:18 | live | blogs | D365 Business Central | ✅ sent | [Before Designing a Business Central Integration, Open API Overview](https://www.linkedin.com/pulse/before-designing-business-central-integration-open-api-saallvi-vkpqf) | [BC AI HUB \| LinkedIn](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `9f857aba-9aad-410a-822f-64cfaf6dbebb` |
 | 2026-11-30 00:42 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central Blog Series: Configuration Packages](https://yzhums.com/77109/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `a03fcb7a-1341-46fe-84c0-a095d58b62d9` |
 | 2026-11-29 19:42 | live (DUPLICATE) | blogs | D365 Business Central | ✅ sent | [Business Central Licensing: 7 Traps Hiding in Your Microsoft Invoice](https://www.abccgroup.com/post/business-central-licensing) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `` |

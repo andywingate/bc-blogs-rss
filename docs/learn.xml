@@ -1369,19 +1369,19 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Work with blanket sales orders or purchase orders - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-create-blanket-sales-orders</link>
+      <guid isPermaLink="false">f259cd2e756f69a6507960f65c0166439fc6f2d8</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Use blanket orders when a customer agrees to buy large quantities that you deliver in small shipments over a period of time.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
       <title>Process returns or cancellations - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-process-purchase-returns-cancellations</link>
       <guid isPermaLink="false">b63a952f10be7656ada0bdfdbc671735088723f2</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Explains how to create and post a purchase credit memo when you want to return items to a vendor or cancel purchased services.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Record purchases with purchase invoices - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchases</link>
-      <guid isPermaLink="false">b080d2f89f95fad605f0f4edc0d7c42954ef57f2</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to purchase inventory, noninventory items, or resources by creating and posting purchase invoices or orders.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>

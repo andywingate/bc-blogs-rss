@@ -25,6 +25,14 @@
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
+      <title>The Role of the Solution Architect in an SMB ERP Implementation</title>
+      <link>https://www.linkedin.com/pulse/role-solution-architect-smb-erp-implementation-alfredo-iorio-hysje</link>
+      <guid isPermaLink="false">e87aedcff5da811d80318a22be599d863001c5cf</guid>
+      <pubDate>Sat, 28 Nov 2026 09:27:09 GMT</pubDate>
+      <description>What a Solution Architect does in ERP implementation: owning design decisions that neither the client nor the partner can own alone</description>
+      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
+    </item>
+    <item>
       <title>M365 Cowork Plugins for Business Central and Everything Else</title>
       <link>https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html</link>
       <guid isPermaLink="false">152f43bea5370488cca7cfe2f9365100b292d63f</guid>
@@ -569,6 +577,14 @@
       <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
     </item>
     <item>
+      <title>The Disappearing Divide Between SMB and Enterprise Software</title>
+      <link>https://www.linkedin.com/pulse/disappearing-divide-between-smb-enterprise-software-alfredo-iorio-mqene</link>
+      <guid isPermaLink="false">bfce2eb741eea3ce7f255157edfc441c97283871</guid>
+      <pubDate>Thu, 12 Nov 2026 09:30:43 GMT</pubDate>
+      <description>A £70,000 ERP customisation avoided without compromising business goals. Discover why challenging requirements before implementation can save money.</description>
+      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
+    </item>
+    <item>
       <title>The Copilot Bundle Fixes the Per-User Price. It Doesn't Price the Agents.</title>
       <link>https://www.linkedin.com/pulse/copilot-bundle-fixes-per-user-price-doesnt-agents-ammolh-saallvi-sw1xf</link>
       <guid isPermaLink="false">83bb68e8073e9f3377716346021948b04eee9a27</guid>
@@ -681,6 +697,14 @@
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
     <item>
+      <title>How to Choose the Right Microsoft Dynamics Partner</title>
+      <link>https://www.linkedin.com/pulse/how-choose-right-microsoft-dynamics-partner-alfredo-iorio-ahcie</link>
+      <guid isPermaLink="false">fdcd38792408ef42ae8a916189433f937e6d7f92</guid>
+      <pubDate>Tue, 10 Nov 2026 09:45:05 GMT</pubDate>
+      <description>You are not buying Microsoft expertise. You are buying domain expertise, governance and advisory.</description>
+      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
+    </item>
+    <item>
       <title>Vibe Coding: Just because you can, doesn’t mean you should</title>
       <link>https://lubenheimer.com/vibe-coding-just-because-you-can-doesnt-mean-you-should/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=vibe-coding-just-because-you-can-doesnt-mean-you-should</link>
       <guid isPermaLink="false">59051e2589b572ec3e4431e4a2bcbfd3af34b7e3</guid>
@@ -767,22 +791,6 @@
       <pubDate>Mon, 09 Nov 2026 11:01:00 GMT</pubDate>
       <description>What do you do if you need to transfer from Business Central to a remote SFTP server? A common case when dealing with banks. Now, instead of using Azure Functions, we can do SFTP transfers directly from AL. Check out the video:</description>
       <source url="https://www.hougaard.com/feed/">hougaard.com</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 02: Simple Warehouse Setup</title>
-      <link>https://www.youtube.com/watch?v=Hr424KYERak</link>
-      <guid isPermaLink="false">6bbff048e463d1a6d0817d00c5ea25a99e5a33aa</guid>
-      <pubDate>Mon, 09 Nov 2026 08:01:11 GMT</pubDate>
-      <description>How to set up a simple warehouse location in Dynamics 365 Business Central with Require Receive and Shipment, without bins. Complete with a Purchase and Sales walk through. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website:…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 01: Item Templates and New Items</title>
-      <link>https://www.youtube.com/watch?v=HcvMYDW8yss</link>
-      <guid isPermaLink="false">c702e749b148a872047add1e4316bd7f85438565</guid>
-      <pubDate>Mon, 09 Nov 2026 07:58:24 GMT</pubDate>
-      <description>How to set up item templates in Dynamics 365 Business Central and use them to create new items. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203 4111…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
   </channel>
 </rss>
