@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:06:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:54:55 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Before Designing a Business Central Integration, Open API Overview</title>
+      <link>https://www.linkedin.com/pulse/before-designing-business-central-integration-open-api-saallvi-vkpqf</link>
+      <guid isPermaLink="false">8298f5078fafe164d4a825fec6cb288e014ea4f7</guid>
+      <pubDate>Mon, 30 Nov 2026 03:54:55 GMT</pubDate>
+      <description>An integration discussion often begins with a requirement such as: “Send customers, items and inventory from Business Central to another system.” The next question should be simple: Which APIs are actually available in this Business Central environment? Starting with Business Central 2026 release wa</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central Blog Series: Configuration Packages</title>
       <link>https://yzhums.com/77109/</link>
