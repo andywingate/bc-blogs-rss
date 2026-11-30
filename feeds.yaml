@@ -45,8 +45,6 @@ outputs:
     sources:
       - name: "Wingate365"
         url: "https://blog.wingate365.com/index.xml"
-      - name: "Blog - Katson.com | MVP"
-        url: "https://rss.app/feeds/U5YhXbVfeNk8BNBn.xml"
       - name: "BC Development Notebook"
         url: "https://bcdevnotebook.com/feed/"
       - name: "Michelle Serna's Business Central Solutions"
