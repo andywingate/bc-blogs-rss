@@ -7,7 +7,13 @@ name: Dependabot auto-merge
 #   - Python packages: patch and minor only; major versions wait for a human
 # A failed test leaves the PR open and the run shows as failed.
 
-on: pull_request
+# Only the files Dependabot changes, so other PRs (e.g. a new feed) don't start
+# it at all. The jobs also check the PR is from Dependabot.
+on:
+  pull_request:
+    paths:
+      - .github/workflows/**
+      - aggregator/requirements*.txt
 
 permissions:
   contents: read
