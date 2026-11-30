@@ -6,8 +6,32 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 14:12:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:28:47 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>docs: extractor 5 rollout as it went; unlimited is not a code-only sw…</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/20101b195e37b9441dc75d360b7460c43fa6ed3b</link>
+      <guid isPermaLink="false">02d4ed25854ef6a81f366f8899fa6130d2f89f05</guid>
+      <pubDate>Mon, 30 Nov 2026 15:28:47 GMT</pubDate>
+      <description>docs: extractor 5 rollout as it went; unlimited is not a code-only switch (D131) (#67) The spec and the RUNBOOK said the catch-up run makes no model call. It cleared the link backlog with no quotas and was cancelled before its final commit. Co-authored-by: waldo &lt;wauteri@ifacto.be&gt; Co-authored-by:…</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 (18 items)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/80a336407d543a80aa2952a2b993aa5154f36b90</link>
+      <guid isPermaLink="false">67e1567f61dfb820b8c68304b89310e698488a40</guid>
+      <pubDate>Mon, 30 Nov 2026 15:12:50 GMT</pubDate>
+      <description>content: nightly 2026-11-30 (18 items)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 3</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/eca3bcde15d067a7636803ba6f19629cea8fcb8c</link>
+      <guid isPermaLink="false">0d6321fe2e844e935475011d34c6182afce5c738</guid>
+      <pubDate>Mon, 30 Nov 2026 14:13:40 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 3</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
     <item>
       <title>Harden PR file validation and refresh E2E coverage (#2479)</title>
       <link>https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7</link>
@@ -15,6 +39,142 @@
       <pubDate>Mon, 30 Nov 2026 14:12:56 GMT</pubDate>
       <description>Harden PR file validation and refresh E2E coverage (#2479) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `44cd5a4907056e9953ecca3e1dc376cb22ca8a8d` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 2</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/72a777ce3b6a77ca858df47d9ff849f54967a71d</link>
+      <guid isPermaLink="false">f3e96572688ec1ca6e7736faa418fe6471c7babc</guid>
+      <pubDate>Mon, 30 Nov 2026 13:53:46 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 2</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 1</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/e7373f0a60b5e6521813ae4a29fe09667a2e5ec7</link>
+      <guid isPermaLink="false">3db05e1fc1a4f5beb0934b18ab333a45d9a57f1b</guid>
+      <pubDate>Mon, 30 Nov 2026 13:35:07 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 1</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 (2 items)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/44ecb9281335c2d6e813ca8fe90fd951dd4d650d</link>
+      <guid isPermaLink="false">ad035da803309647db063160d01d59a436f845fe</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:44 GMT</pubDate>
+      <description>content: nightly 2026-11-30 (2 items)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 1</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/2ad3f0291b33cfbd5aa31b2bbbae8edbf7cc7f86</link>
+      <guid isPermaLink="false">36487492d5e1ef73416ac5d239e4eddb60d4af8b</guid>
+      <pubDate>Mon, 30 Nov 2026 10:58:04 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 1</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: derive 2026-11-30 (6637dae2)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/95c66a718ca62545102c86ccf65eb3acc94c5549</link>
+      <guid isPermaLink="false">dc45fe8e142832f4d7f030421a58cfe9dcc62dce</guid>
+      <pubDate>Mon, 30 Nov 2026 10:35:54 GMT</pubDate>
+      <description>content: derive 2026-11-30 (6637dae2)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 3</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/6637dae26cee41fe71c3ac66798d3016bede0579</link>
+      <guid isPermaLink="false">14c45a56f510f4883dc10a4ce4ebc19c9229452a</guid>
+      <pubDate>Mon, 30 Nov 2026 09:22:37 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 3</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 2</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/86315e908743c2dd72b957c8a237107d52da6c3f</link>
+      <guid isPermaLink="false">be43f0549a1380e5e0d08689102ea4a6d7d8a09e</guid>
+      <pubDate>Mon, 30 Nov 2026 09:02:41 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 2</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 checkpoint 1</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/d7891e026e2f047ba410b32ee56c76e38476d3c4</link>
+      <guid isPermaLink="false">dcb95fa5e5ab5f607ff2b7ef91eff7abdf8a2ff7</guid>
+      <pubDate>Mon, 30 Nov 2026 08:42:47 GMT</pubDate>
+      <description>content: nightly 2026-11-30 checkpoint 1</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>fix(code): procedures in a #if region after the global variables are …</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/bd0430f22c76787337d3dca3e94c42594ad9c3dd</link>
+      <guid isPermaLink="false">30bfeed18a94e53039b62c2a610c9403b0e42b99</guid>
+      <pubDate>Mon, 30 Nov 2026 08:21:49 GMT</pubDate>
+      <description>fix(code): procedures in a #if region after the global variables are extracted (D131, M64) (#65) * checkpoint(league): start * checkpoint(league): plan * checkpoint(league): red * checkpoint(league): green * checkpoint(league): docs * checkpoint(league): docs * fix(docs): review of PR #65: spec…</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: derive 2026-11-30 (b72ff976)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/2c3a8e5139a8abfaceb60a5bbc1c849254e21b94</link>
+      <guid isPermaLink="false">4535d5e7f776bd7758090954bc8ad82bb3fc5557</guid>
+      <pubDate>Mon, 30 Nov 2026 08:12:09 GMT</pubDate>
+      <description>content: derive 2026-11-30 (b72ff976)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>fix: a cross-linked page's title is no repeat; a published post witho…</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/b72ff976c68b41cf71dcbd0aa4390c21f1a2d8ab</link>
+      <guid isPermaLink="false">eb6106fe951e3d99933936dc9ef86c6fec48d950</guid>
+      <pubDate>Mon, 30 Nov 2026 08:08:08 GMT</pubDate>
+      <description>fix: a cross-linked page's title is no repeat; a published post without a page is rendered again (D132) (#66) The nightly of 2026-11-30 removed content/posts/yzhums-com/68656.md and left six pages linking to it, so validate:content failed on every pull request. Co-authored-by: waldo…</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-30 (5 items)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/60f7d34c467cc80e9b1e1c9cd212fc2224c6027f</link>
+      <guid isPermaLink="false">aa88b79aa088e038008df88488f2aa95d016c667</guid>
+      <pubDate>Mon, 30 Nov 2026 00:49:00 GMT</pubDate>
+      <description>content: nightly 2026-11-30 (5 items)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>docs: spec for procedures in a #if region after the global variables …</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/e9af518e6e284f57f6b60f5d8d992550b8a074f8</link>
+      <guid isPermaLink="false">0871b654ac525c073241b50d4c984a34cff459e2</guid>
+      <pubDate>Sun, 29 Nov 2026 09:18:43 GMT</pubDate>
+      <description>docs: spec for procedures in a #if region after the global variables (D131, M64) Issue #64. Co-Authored-By: Claude Fable 5.2 &lt;noreply@anthropic.com&gt;</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-29 (5 items)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/7f146053d229d9e192226c8f974e6e59718de419</link>
+      <guid isPermaLink="false">96d814a143715b514fbfa341f1949445890db30a</guid>
+      <pubDate>Sun, 29 Nov 2026 00:48:59 GMT</pubDate>
+      <description>content: nightly 2026-11-29 (5 items)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-28 (37 items)</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/59e452ba3820190ddc175d2207219386183518ec</link>
+      <guid isPermaLink="false">89fbc366d193a17e5cad54fa03e3eccf94e14872</guid>
+      <pubDate>Sat, 28 Nov 2026 01:11:37 GMT</pubDate>
+      <description>content: nightly 2026-11-28 (37 items)</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-28 checkpoint 2</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/71e89a434893b8371071840eae91dfc13de93dcb</link>
+      <guid isPermaLink="false">16428358140c311f9b0af9ff91c95d35c5245243</guid>
+      <pubDate>Sat, 28 Nov 2026 00:33:30 GMT</pubDate>
+      <description>content: nightly 2026-11-28 checkpoint 2</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
+    </item>
+    <item>
+      <title>content: nightly 2026-11-28 checkpoint 1</title>
+      <link>https://github.com/waldo1001/waldo.BCObservatory/commit/58664a513df43d3937fc4d77ec7a81071a0b9db8</link>
+      <guid isPermaLink="false">fcd42a5b39d61b2e42e7a2f53b589a236c7f6c3e</guid>
+      <pubDate>Sat, 28 Nov 2026 00:14:53 GMT</pubDate>
+      <description>content: nightly 2026-11-28 checkpoint 1</description>
+      <source url="https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom">waldo.BCObservatory</source>
     </item>
     <item>
       <title>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470)</title>
