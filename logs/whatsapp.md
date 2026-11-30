@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 85 of 85 (85 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 86 of 86 (86 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 20:14 | live | blogs | D365 Business Central | ✅ sent | [Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)](https://www.youtube.com/watch?v=pVaL6M2WV6o) | [Tek Na Msangi](https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w) | `dde48174-2c7b-4750-8d5c-fb9ddc6096a0` |
 | 2026-11-30 19:27 | live | learn | MS Learn Updates | ✅ sent | [Transfer WIP items between subcontractors - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-wip-transfers) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `05141cb5-dcb3-4d1e-90f8-e851610092ec` |
 | 2026-11-30 14:16 | live | github | Recent Commits | ✅ sent | [Harden PR file validation and refresh E2E coverage (#2479)](https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `2fe6f504-d718-4422-9c91-0d8e047fd8de` |
 | 2026-11-30 11:14 | live | blogs | D365 Business Central | ✅ sent | [How I reduced my on-prem pipeline from 138 to 17 builds!](https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/) | [hougaard.com](https://www.hougaard.com/feed/) | `391f0092-24e9-4ef1-9174-a9dbbb89a124` |

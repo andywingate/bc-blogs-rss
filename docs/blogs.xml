@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:41:18 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)</title>
+      <link>https://www.youtube.com/watch?v=pVaL6M2WV6o</link>
+      <guid isPermaLink="false">0895e691ba67fc3f8533390e32f6226feb3ad5d1</guid>
+      <pubDate>Mon, 30 Nov 2026 19:41:18 GMT</pubDate>
+      <description>Business skills let you give Copilot in Business Central your own business rules, written in plain language. This video follows on from my Edit with Copilot video. I write a skill for customer and vendor onboarding, and Copilot then follows it when it creates new records. Contents 0:00…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
+    </item>
     <item>
       <title>How I reduced my on-prem pipeline from 138 to 17 builds!</title>
       <link>https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/</link>
