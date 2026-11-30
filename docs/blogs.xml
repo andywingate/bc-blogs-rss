@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:06:24 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central Blog Series: Configuration Packages</title>
+      <link>https://yzhums.com/77109/</link>
+      <guid isPermaLink="false">ac8097c1afa1a255d4d910499b252c892423adfa</guid>
+      <pubDate>Mon, 30 Nov 2026 00:06:24 GMT</pubDate>
+      <description>A collection of articles about Configuration Packages in Dynamics 365 Business Central. Articles in this series: How to Export and Import Data (Using Configuration Packages) How to Export and Import Data (Using Configuration Packages) How to use Configuration Package to post documents How to use…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>M365 Cowork Plugins for Business Central and Everything Else</title>
       <link>https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html</link>
@@ -639,14 +647,6 @@
       <pubDate>Wed, 11 Nov 2026 04:49:22 GMT</pubDate>
       <description>A customer has 40 Business Central users. At renewal, someone asks whether all 40 should move to the new Business Central + Copilot bundle.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
-    </item>
-    <item>
-      <title>Business Central 2026 release wave 2 (BC29.1): Cross-environment Master Data Management</title>
-      <link>https://yzhums.com/77263/</link>
-      <guid isPermaLink="false">f19d584ba31853d79971eaab9592323b6751bf78</guid>
-      <pubDate>Wed, 11 Nov 2026 01:41:46 GMT</pubDate>
-      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>The Food ERP Wake-Up Call Hiding in Your Supplier Contracts</title>
