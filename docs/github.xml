@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 25 Nov 2026 13:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:12:56 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Harden PR file validation and refresh E2E coverage (#2479)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7</link>
+      <guid isPermaLink="false">86f9d73f3809948c17a67a1de838ecaccf028fe9</guid>
+      <pubDate>Mon, 30 Nov 2026 14:12:56 GMT</pubDate>
+      <description>Harden PR file validation and refresh E2E coverage (#2479) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `44cd5a4907056e9953ecca3e1dc376cb22ca8a8d` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470)</title>
       <link>https://github.com/microsoft/AL-Go/commit/c19c8a231459490a6f2fcc8b5d0f18a92508eae6</link>

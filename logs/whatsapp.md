@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 83 of 83 (83 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 84 of 84 (84 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 14:16 | live | github | Recent Commits | ✅ sent | [Harden PR file validation and refresh E2E coverage (#2479)](https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `2fe6f504-d718-4422-9c91-0d8e047fd8de` |
 | 2026-11-30 11:14 | live | blogs | D365 Business Central | ✅ sent | [How I reduced my on-prem pipeline from 138 to 17 builds!](https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/) | [hougaard.com](https://www.hougaard.com/feed/) | `391f0092-24e9-4ef1-9174-a9dbbb89a124` |
 | 2026-11-30 10:48 | live | blogs | D365 Business Central | ✅ sent | [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/) | [think about IT](https://thinkaboutit.be/feed/) | `3b77a8db-8368-49b9-a67c-78f02d412694` |
 | 2026-11-30 08:21 | live | blogs | D365 Business Central | ✅ sent | [The Role of the Solution Architect in an SMB ERP Implementation](https://www.linkedin.com/pulse/role-solution-architect-smb-erp-implementation-alfredo-iorio-hysje) | [The Architecture of Business \| LinkedIn](https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml) | `2253b54d-cd47-4470-b8c0-0581bdb19e1e` |
