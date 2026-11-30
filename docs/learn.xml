@@ -6,8 +6,16 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 13:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Transfer WIP items between subcontractors - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-wip-transfers</link>
+      <guid isPermaLink="false">8a24fbde0508b1e198102d61c1435ea4826da901</guid>
+      <pubDate>Mon, 30 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to transfer work-in-progress (WIP) items between subcontractors using transfer orders, track WIP quantities in a dedicated ledger, and adjust or clean up WIP quantities.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
     <item>
       <title>Using Event Log to Monitor Long-Running SQL Queries - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshoot-long-running-queries-using-event-log</link>
@@ -1366,14 +1374,6 @@
       <guid isPermaLink="false">f527a7d62619ceb661743fc827082546ac2e0501</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Describes how to create a sales order linked to a purchase order to enable shipment directly from the vendor to the customer.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Work with blanket sales orders or purchase orders - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-create-blanket-sales-orders</link>
-      <guid isPermaLink="false">f259cd2e756f69a6507960f65c0166439fc6f2d8</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Use blanket orders when a customer agrees to buy large quantities that you deliver in small shipments over a period of time.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
