@@ -776,21 +776,5 @@
       <description>November 2026 cumulative updates, covering Business Central on-premises 29.1, 28.7 and 27.13. Online tenants move to 29.1 over the coming weeks.</description>
       <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
     </item>
-    <item>
-      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 04: Directed Put away and Pick Setup</title>
-      <link>https://www.youtube.com/watch?v=mQ8TDokcX7o</link>
-      <guid isPermaLink="false">18c929a246d9c3ddfca2d56188cf3e73499176ae</guid>
-      <pubDate>Mon, 09 Nov 2026 14:46:45 GMT</pubDate>
-      <description>How to set up a warehouse location with directed put-away and pick in Dynamics 365 Business Central. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Inventory and Warehousing Guide 03: Full Warehouse without Directed.</title>
-      <link>https://www.youtube.com/watch?v=vsMhbxYQdXY</link>
-      <guid isPermaLink="false">bf1c57707528959ee61b95fd1f55a7e0db2cb7a0</guid>
-      <pubDate>Mon, 09 Nov 2026 14:42:36 GMT</pubDate>
-      <description>How to set up a full warehouse location in Dynamics 365 Business Central without directed put-away and pick. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call:…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
   </channel>
 </rss>
