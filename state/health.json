@@ -355,11 +355,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-11-30T21:21:22Z",
+  "last_attempt": "2026-11-30T21:28:00Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-30T21:21:22Z",
+  "last_error_at": "2026-11-30T21:28:00Z",
   "last_status": "403",
   "last_success": "2026-11-30",
   "name": "JAVIER ARMESTO",
@@ -722,15 +722,6 @@
   "name": "Roberto Stefanetti NAV Blog",
   "newest_item": "2024-12-29",
   "site": "https://robertostefanettinavblog.com/"
- },
- "https://rss.app/feeds/U5YhXbVfeNk8BNBn.xml": {
-  "consecutive_failures": 0,
-  "item_count": 0,
-  "last_status": "ok",
-  "last_success": "2026-11-30",
-  "name": "Blog - Katson.com | MVP",
-  "newest_item": null,
-  "site": "https://katson.com/blog/"
  },
  "https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml": {
   "consecutive_failures": 0,
