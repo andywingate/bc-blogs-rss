@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 82 of 82 (82 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 83 of 83 (83 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 11:14 | live | blogs | D365 Business Central | ✅ sent | [How I reduced my on-prem pipeline from 138 to 17 builds!](https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/) | [hougaard.com](https://www.hougaard.com/feed/) | `391f0092-24e9-4ef1-9174-a9dbbb89a124` |
 | 2026-11-30 10:48 | live | blogs | D365 Business Central | ✅ sent | [Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta](https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/) | [think about IT](https://thinkaboutit.be/feed/) | `3b77a8db-8368-49b9-a67c-78f02d412694` |
 | 2026-11-30 08:21 | live | blogs | D365 Business Central | ✅ sent | [The Role of the Solution Architect in an SMB ERP Implementation](https://www.linkedin.com/pulse/role-solution-architect-smb-erp-implementation-alfredo-iorio-hysje) | [The Architecture of Business \| LinkedIn](https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml) | `2253b54d-cd47-4470-b8c0-0581bdb19e1e` |
 | 2026-11-30 04:18 | live | blogs | D365 Business Central | ✅ sent | [Before Designing a Business Central Integration, Open API Overview](https://www.linkedin.com/pulse/before-designing-business-central-integration-open-api-saallvi-vkpqf) | [BC AI HUB \| LinkedIn](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `9f857aba-9aad-410a-822f-64cfaf6dbebb` |

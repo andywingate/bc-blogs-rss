@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 10:43:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:01:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>How I reduced my on-prem pipeline from 138 to 17 builds!</title>
+      <link>https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/</link>
+      <guid isPermaLink="false">548ac3e71a8ac7f6712a0bb4ae690be7eaa73a3b</guid>
+      <pubDate>Mon, 30 Nov 2026 11:01:00 GMT</pubDate>
+      <description>This week I went on a side quest to modernize and speed up my build pipeline for on-premises app files for all our apps. Check out the video:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
     <item>
       <title>Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta</title>
       <link>https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/</link>
@@ -791,14 +799,6 @@
       <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
       <description>The November 2–6 round of Business Central Trivia had 250 questions, and 53 percent of the answers were correct.</description>
       <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
-    </item>
-    <item>
-      <title>FTP, FTPS, SFTP: What’s the difference, and what about AL?</title>
-      <link>https://www.hougaard.com/ftp-ftps-sftp-whats-the-difference-and-what-about-al/</link>
-      <guid isPermaLink="false">a626ed5c3519e4c70f28d1fc8a74fdd5e69cb89f</guid>
-      <pubDate>Mon, 09 Nov 2026 11:01:00 GMT</pubDate>
-      <description>What do you do if you need to transfer from Business Central to a remote SFTP server? A common case when dealing with banks. Now, instead of using Azure Functions, we can do SFTP transfers directly from AL. Check out the video:</description>
-      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
   </channel>
 </rss>
