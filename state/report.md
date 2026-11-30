@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 130 sources in 6.3s.
+Fetched 130 sources in 9.3s.
 
 | Output | Items | Sources OK |
 |---|---|---|
