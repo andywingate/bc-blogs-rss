@@ -132,6 +132,18 @@ while the age limit is raised, e.g. disabling a source frees places in a capped 
 The Action can also send the newest N blog posts to the test group: Actions → Aggregate
 feeds → Run workflow → "send_latest_to_test".
 
+## Checks
+
+- **PR checks** (`.github/workflows/pr-checks.yml`): on every pull request, and on your own
+  pushes to main that change code or config. Every YAML file must parse (PyYAML), every
+  Python file must compile ([`tests/validate.py`](tests/validate.py)), and the WhatsApp poster
+  tests must pass ([`tests/test_notify.py`](tests/test_notify.py): fake API, no secrets).
+- **Feeds check**: extra checks when `feeds.yaml` changes (see below).
+- `main` is deliberately not locked to pull requests. The bot commits feeds, logs and state
+  there up to every 10 minutes, and its commits don't trigger these checks.
+
+Run them locally: `python tests/validate.py` and `python tests/test_notify.py`.
+
 ## Suggesting a new blog
 
 Open an issue with the **[Add a blog feed](../../issues/new?template=add-feed.yml)** form.
