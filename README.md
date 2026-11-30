@@ -171,6 +171,26 @@ python aggregator/feed_request.py --url https://example.com --name "Example" --o
 python aggregator/feed_request.py --url https://example.com --name "Example" --output blogs --apply  # check and add
 ```
 
+## Pausing a feed
+
+Open an issue with the **[Pause a feed](../../issues/new?template=pause-feed.yml)** form,
+giving the source's name or URL and a reason.
+
+1. A bot finds the source and comments with its name, feed and URL. It flags no match
+   (with suggestions), more than one match, or a source that's already disabled. Editing
+   the issue re-runs the check.
+2. A maintainer adds the **`approved`** label. The bot sets `enabled: false` on the source
+   with a note pointing at the issue (any earlier note is kept after it), runs the
+   aggregator and closes the issue. The source is no longer fetched, its posts drop out of
+   the published feeds, and nothing new from it is sent to WhatsApp.
+
+To resume a paused source, remove `enabled: false` from its entry in `feeds.yaml`. Locally:
+
+```
+python aggregator/feed_pause.py --source "Example" --reason "Off topic"           # find only
+python aggregator/feed_pause.py --source "Example" --reason "Off topic" --apply   # find and pause
+```
+
 ## Editing the source list
 
 Edit `feeds.yaml` and push. Per source: `name`, `url`, `group` (optional label, e.g. `LinkedIn Newsletters`), and

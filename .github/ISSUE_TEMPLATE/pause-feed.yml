@@ -1,0 +1,25 @@
+name: Pause a feed
+description: Stop a source being published and posted to WhatsApp (it stays listed in feeds.yaml, disabled).
+title: "Pause feed: "
+labels: ["pause-feed"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A bot will find the source as soon as you submit this, then a maintainer reviews it.
+        Once approved, the source is set to `enabled: false`: nothing new from it is published or sent to WhatsApp.
+  - type: input
+    id: source
+    attributes:
+      label: Feed name or URL
+      description: The source's name as it appears in the feed, or its feed / site URL.
+      placeholder: e.g. Stefano Demiliani, or https://example.com/feed/
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why it should be paused (off-topic posts, broken feed, duplicates, owner's request...).
+    validations:
+      required: true

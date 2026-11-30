@@ -1,0 +1,109 @@
+name: Feed pause
+
+# "Pause a feed" issues (label: pause-feed).
+#  - opened / edited: find the source and post (or update) one bot comment.
+#  - labelled "approved" by a maintainer: set enabled: false in feeds.yaml,
+#    run the aggregator, close the issue.
+# Issue text is passed to scripts via env vars only, never into shell code.
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  check:
+    if: >-
+      (github.event.action == 'opened' || github.event.action == 'edited') &&
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'pause-feed')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: aggregator/requirements.txt
+      - run: pip install --require-hashes -r aggregator/requirements.txt
+      - name: Find source
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python aggregator/feed_pause.py --from-issue --comment-file comment.md
+      - name: Post or update bot comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          printf '<!-- feed-pause -->\n' | cat - comment.md > body.md
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" --paginate \
+                 --jq '[.[] | select(.user.login=="github-actions[bot]" and (.body|startswith("<!-- feed-pause -->")))][0].id // empty')
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@body.md > /dev/null
+          else
+            gh issue comment "$ISSUE_NUMBER" --body-file body.md
+          fi
+
+  pause:
+    if: >-
+      github.event.action == 'labeled' &&
+      github.event.label.name == 'approved' &&
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'pause-feed')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: feed-add   # one feeds.yaml edit at a time, shared with feed-request.yml
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: aggregator/requirements.txt
+      - run: pip install --require-hashes -r aggregator/requirements.txt
+      - name: Find and pause source
+        id: req
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python aggregator/feed_pause.py --from-issue --apply --comment-file comment.md
+      - name: Commit and push
+        if: steps.req.outputs.applied == 'true'
+        env:
+          FEED_NAME: ${{ steps.req.outputs.name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feeds.yaml
+          git commit -m "Pause feed $FEED_NAME (closes #$ISSUE_NUMBER)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
+      - name: Run aggregator now
+        if: steps.req.outputs.applied == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run aggregate.yml --ref main
+      - name: Comment and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          APPLIED: ${{ steps.req.outputs.applied }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file comment.md
+          if [ "$APPLIED" = "true" ]; then
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          else
+            gh issue edit "$ISSUE_NUMBER" --remove-label approved
+          fi
