@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 131 sources in 31.3s.
+Fetched 131 sources in 9.0s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -13,7 +13,7 @@ Fetched 131 sources in 31.3s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 48 (auto-skipped) | HTTP 403 | never |
-| [Discover Microsoft Business Central](https://www.bertverbeek.nl/feed/) | 1 | ReadTimeout: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Read timed out. (read timeout=15) | 2026-11-30 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 1 | HTTP 403 | 2026-11-30 |
 
 ## Sources returning no items
 
