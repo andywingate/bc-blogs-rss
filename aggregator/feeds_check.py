@@ -104,6 +104,15 @@ def main() -> int:
         if enabled(src) and (norm not in head_urls or (now is not None and not enabled(now))):
             disabled.append((key, src))
 
+    # A new URL replacing a removed one with the same name and output is a URL
+    # change (e.g. an rss.app proxy swapped for the blog's own feed): check the
+    # new URL, but don't count the old URL's posts as duplicates of it.
+    name_of = lambda s: (s.get("name") or "").strip()
+    gone = {(k, name_of(s)): s for k, s in disabled}
+    swapped = {id(s): gone[(k, name_of(s))] for k, s in new if enabled(s) and (k, name_of(s)) in gone}
+    replaced = {id(old) for old in swapped.values()}
+    disabled = [(k, s) for k, s in disabled if id(s) not in replaced]
+
     # --- check each added or re-enabled feed, against the BASE config so it
     # doesn't match itself
     lookup = base if base else {"outputs": {}, "settings": head["settings"]}
@@ -123,6 +132,10 @@ def main() -> int:
         if res["feed_url"] != src["url"]:
             errors.append(f"{label}: the URL isn't a feed itself; use the feed URL `{res['feed_url']}`.")
         is_new = (key, src) in new
+        old = swapped.get(id(src))
+        if old:
+            res["overlap"] = {s: n for s, n in res["overlap"].items() if s != name_of(old)}
+            res["known"] = {s: n for s, n in res["known"].items() if s not in (name_of(old), old["url"])}
         if is_new and res["overlap"]:
             where = ", ".join(f"{s} ({n})" for s, n in res["overlap"].items())
             errors.append(f"{label}: its posts already come in via another source: {where}.")
@@ -137,10 +150,11 @@ def main() -> int:
         if key == "blogs" and res["item_count"] and res["bc_matches"] * 3 < res["item_count"]:
             warnings.append(f"{label}: only {res['bc_matches']} of {res['item_count']} titles look like "
                             "Business Central content.")
-        if is_new and not src.get("note"):
+        if is_new and not old and not src.get("note"):
             warnings.append(f"{label}: no `note` (e.g. \"Added YYYY-MM-DD on request\").")
-        checked.append(f"{label}: {res['item_count']} items, newest {res['newest'] or 'undated'}, "
-                       f"{res['bc_matches']} BC-looking titles. Latest: {(res['sample'] or [''])[0][:90]}")
+        checked.append(f"{label}{' (URL changed)' if old else ''}: {res['item_count']} items, newest "
+                       f"{res['newest'] or 'undated'}, {res['bc_matches']} BC-looking titles. "
+                       f"Latest: {(res['sample'] or [''])[0][:90]}")
 
     # --- settings that can bring older posts back into a feed (and so
     # re-send them): see the duplicates lesson in the README
