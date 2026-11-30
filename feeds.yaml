@@ -398,6 +398,10 @@ outputs:
         group: "LinkedIn Newsletters"
         note: "Added 2026-11-30 on request. Weekly insights on business strategy, enterprise software and AI"
 
+      - name: "TEST Kauffmann direct"
+        url: "https://www.kauffmann.nl/feed/"
+        group: "Test"
+
   learn:
     title: "D365 BC Learn Updates"
     description: "New and updated Business Central pages on Microsoft Learn. Each real update to a page is a new item."
