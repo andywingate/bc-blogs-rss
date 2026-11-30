@@ -1361,14 +1361,6 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Invoice sales - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales</link>
-      <guid isPermaLink="false">f62347275b8d6ff0b336206becb77896e9ca6e02</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to create a sales invoice or sales order to record a sale to a customer.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
       <title>Make drop shipments - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-drop-shipment</link>
       <guid isPermaLink="false">f527a7d62619ceb661743fc827082546ac2e0501</guid>
@@ -1414,6 +1406,14 @@
       <guid isPermaLink="false">7eae2a78a0a3a1c6e2c542bd6a3e01b587d30548</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Outlines tasks to manage your purchasing or procurement processes, including how purchase invoices and purchase orders work.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Record special sales prices and discounts - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements</link>
+      <guid isPermaLink="false">7d3f59d57fb1a344d127776ea1574bc59a5fc808</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to define pricing and discount agreements for sales documents.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
