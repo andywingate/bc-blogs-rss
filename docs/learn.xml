@@ -481,14 +481,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Analyzing Extension Lifecycle Trace Telemetry - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-extension-lifecycle-trace</link>
-      <guid isPermaLink="false">c41c4342709ef815fbfd410d7d9287f1e61710be</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Analyze Business Central extension lifecycle telemetry to track publishing, installation, synchronization, updates, and failures across environments.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Set Up Business Central Data Mirroring to Microsoft Fabric - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-fabric-mirroring</link>
       <guid isPermaLink="false">c1bb7aa25802bdb936a2741a8495636204fc8096</guid>
