@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 87 of 87 (87 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 88 of 88 (88 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 21:13 | live | blogs | D365 Business Central | ✅ sent | [Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed](https://blog.wingate365.com/2026/11/is-there-anything-github-actions-cant-do-rebuilding-the-bc-blogs-feed.html) | [Wingate365](https://blog.wingate365.com/index.xml) | `b8466aae-c3b5-40cd-a2d2-9f36302dd835` |
 | 2026-11-30 20:37 | live | blogs | D365 Business Central | ✅ sent | [Read the Byline: 7 Ways to Vet a Dynamics 365 Implementation Partner in 2026](https://www.abccgroup.com/post/dynamics-365-implementation-partner) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `a28d7172-2402-4f57-994e-2940e8e9feae` |
 | 2026-11-30 20:14 | live | blogs | D365 Business Central | ✅ sent | [Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)](https://www.youtube.com/watch?v=pVaL6M2WV6o) | [Tek Na Msangi](https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w) | `dde48174-2c7b-4750-8d5c-fb9ddc6096a0` |
 | 2026-11-30 19:27 | live | learn | MS Learn Updates | ✅ sent | [Transfer WIP items between subcontractors - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-wip-transfers) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `05141cb5-dcb3-4d1e-90f8-e851610092ec` |
