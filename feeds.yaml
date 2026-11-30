@@ -397,6 +397,10 @@ outputs:
         url: "https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml"
         group: "LinkedIn Newsletters"
         note: "Added 2026-11-30 on request. Weekly insights on business strategy, enterprise software and AI"
+      - name: "Katson.com"
+        url: "https://katson.com/feed/"
+        group: "Requested"
+        note: "Added 2026-11-30 via issue #15"
 
   learn:
     title: "D365 BC Learn Updates"
