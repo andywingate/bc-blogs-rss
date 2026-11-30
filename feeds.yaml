@@ -215,7 +215,7 @@ outputs:
       - name: "Dynamics Essentials"
         url: "https://navessentials.wordpress.com/feed/"
       - name: "Kauffmann @ Dynamics 365 Business Central"
-        url: "https://rss.app/feeds/CHrAs4lLlJ8ubXKm.xml"
+        url: "https://www.kauffmann.nl/feed/"
       - name: "That NAV Guy"
         url: "https://thatnavguy.com/feed/"
       - name: "Nilesh Gajjar - Business Central & NAV"
