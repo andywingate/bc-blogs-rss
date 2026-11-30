@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 19:41:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:30:36 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Read the Byline: 7 Ways to Vet a Dynamics 365 Implementation Partner in 2026</title>
+      <link>https://www.abccgroup.com/post/dynamics-365-implementation-partner</link>
+      <guid isPermaLink="false">d621e695a462678643c3b7b5454099463784c89a</guid>
+      <pubDate>Mon, 30 Nov 2026 20:30:36 GMT</pubDate>
+      <description>Dynamics 365 Implementation Partner Snapshot Most "best partner" lists are written by partners. Read the byline before you trust the ranking. Run the Handoff Test. The firm selling your project should be able to name the people who will build it. Check 2026 credentials. Microsoft retired Gold…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)</title>
       <link>https://www.youtube.com/watch?v=pVaL6M2WV6o</link>
