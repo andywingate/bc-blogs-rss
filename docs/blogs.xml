@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 03:54:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:43:25 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta</title>
+      <link>https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/</link>
+      <guid isPermaLink="false">a88935067943ac73071d1685091bfb92c5318e45</guid>
+      <pubDate>Mon, 30 Nov 2026 10:43:25 GMT</pubDate>
+      <description>A Business Central online update from 29.0 to 29.1 failed while synchronizing the Customer table. A similar sandbox update succeeded after orphaned extension data was removed. Here’s how to check whether that lead applies to your environment. … Read More →</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
     <item>
       <title>Before Designing a Business Central Integration, Open API Overview</title>
       <link>https://www.linkedin.com/pulse/before-designing-business-central-integration-open-api-saallvi-vkpqf</link>
