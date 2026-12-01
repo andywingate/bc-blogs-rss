@@ -373,11 +373,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-12-01T09:52:25Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-01T08:59:21Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-01T09:52:25Z",
+  "last_status": "403",
   "last_success": "2026-12-01",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -559,12 +560,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-01T09:39:16Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-01T09:39:16Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-01",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-10-21",
@@ -625,12 +625,11 @@
   "site": "https://navnilesh.blogspot.com/"
  },
  "https://never-stop-learning.de/category/microsoft/msdyn365bc/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-01T09:39:16Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='never-stop-learning.de', port=443): Max retries exceeded with url: /category/microsoft/msdyn365bc/feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='never-stop-learni",
   "last_error_at": "2026-12-01T09:39:16Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-01",
   "name": "MSDyn365BC Archives - Never Stop Learning",
   "newest_item": "2023-04-30",
@@ -765,12 +764,11 @@
   "site": "https://shawnblogs.com"
  },
  "https://simonofhh.tech/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-01T09:39:16Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='simonofhh.tech', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='simonofhh.tech', port=443): Failed to establish a new c",
   "last_error_at": "2026-12-01T09:39:16Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-01",
   "name": "SimonOfHH",
   "newest_item": "2026-07-10",
@@ -960,12 +958,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-01T09:39:16Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-01T09:39:16Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-01",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
