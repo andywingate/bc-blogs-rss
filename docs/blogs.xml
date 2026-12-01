@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 15:33:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:57:02 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Hiring a Dynamics 365 Consultant? 7 Red Flags Hiding in Plain Sight</title>
+      <link>https://www.abccgroup.com/post/dynamics-365-consultant</link>
+      <guid isPermaLink="false">fc7a3d8783dcd6eda923cc6ca7648ac253c64ce0</guid>
+      <pubDate>Tue, 01 Dec 2026 16:57:02 GMT</pubDate>
+      <description>Dynamics 365 Consultant Snapshot What a Dynamics 365 consultant does: They translate how your business runs into a working Microsoft system, covering discovery, configuration, data migration, training, and support after launch. Most projects call on four roles: a functional consultant, a…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>Business Central ERP Services, Unpacked: 7 Things Your Partner Should Deliver</title>
       <link>https://www.abccgroup.com/post/business-central-erp-services</link>

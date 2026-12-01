@@ -828,6 +828,11 @@
    "how": "chat-export",
    "id": null
   },
+  "fc7a3d8783dcd6eda923cc6ca7648ac253c64ce0": {
+   "at": "2026-12-01T17:00:06Z",
+   "how": "sent",
+   "id": "b7636760-6e8c-43f7-8ddf-4c804b751776"
+  },
   "fd00dcbd9e974293b60e94a4e88a83030ee77fb8": {
    "at": "2026-11-29T19:27:26Z",
    "how": "chat-export",
