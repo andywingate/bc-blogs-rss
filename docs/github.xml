@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 14:12:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:02:34 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Refactor review fixtures into article-local registrations (#292)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/863acaa2bcbd27d73e72d02527c65c8dc5af5d01</link>
+      <guid isPermaLink="false">8661c890f5bdce3f87f24e173ae1614d19a417e8</guid>
+      <pubDate>Tue, 01 Dec 2026 09:02:34 GMT</pubDate>
+      <description>Refactor review fixtures into article-local registrations (#292) * Decouple article-local review fixture registrations Preserve legacy fixture snapshots and stable case selection while allowing independent article registrations. Cover context isolation, strict scoring, registration-only coverage…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Document external business event transaction behavior (#291)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/58071eb12e62e689492d155fa88afcbf0246a689</link>
+      <guid isPermaLink="false">049b24339f2977c7b17c510c8aab0d2aaf553f35</guid>
+      <pubDate>Mon, 30 Nov 2026 15:05:15 GMT</pubDate>
+      <description>Document external business event transaction behavior (#291) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Harden PR file validation and refresh E2E coverage (#2479)</title>
       <link>https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7</link>
@@ -15,6 +31,30 @@
       <pubDate>Mon, 30 Nov 2026 14:12:56 GMT</pubDate>
       <description>Harden PR file validation and refresh E2E coverage (#2479) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `44cd5a4907056e9953ecca3e1dc376cb22ca8a8d` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>knowledge(testing): a changed permission set needs a test that runs a…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/7fcef386fd6471f114a9106b746b2e512ed840dc</link>
+      <guid isPermaLink="false">b649a83b97726bb733be286d2a637866d342a22a</guid>
+      <pubDate>Mon, 30 Nov 2026 09:39:58 GMT</pubDate>
+      <description>knowledge(testing): a changed permission set needs a test that runs an allowed operation under it (#279) * knowledge(testing): a changed permission set needs a test that runs an allowed operation under it Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; * knowledge(testing): reach…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Attachment cleanup by document type (#290)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/02994d82a9490163d3fcbc865fa4d816a5037970</link>
+      <guid isPermaLink="false">7cffa56366effd80666d990a40c541bee540411b</guid>
+      <pubDate>Mon, 30 Nov 2026 09:38:42 GMT</pubDate>
+      <description>Attachment cleanup by document type (#290)</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>workflow-library-registration (#289)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/39f77bbfc4da14c5f5064927cd0f3d9df55de7e1</link>
+      <guid isPermaLink="false">4a5f7825cc70ede1fa2e853d25f1664710d0edde</guid>
+      <pubDate>Mon, 30 Nov 2026 09:38:13 GMT</pubDate>
+      <description>workflow-library-registration (#289) * workflow-library-registration * AddResponseToLibrary fix</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
       <title>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470)</title>
@@ -49,12 +89,68 @@
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
     <item>
+      <title>Add community heroes spotlight and contributor page (#282)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/aaaf6c13c219294fcebf644f1662f4d77061e2f7</link>
+      <guid isPermaLink="false">f3c32fde899e84cbece4458be9f7e5b60b59f889</guid>
+      <pubDate>Fri, 20 Nov 2026 12:17:53 GMT</pubDate>
+      <description>Add community heroes spotlight and contributor page (#282) Recognize community contributors near the top of the README with an avatar spotlight: the top three by knowledge articles added and the top three remaining by merged contributions. Microsoft is credited collectively. A new…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>knowledge: translations, assisted setup, API queries, and a new xmlpo…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/dd49341915045164248349bd891b106ebb4b34cb</link>
+      <guid isPermaLink="false">cb67a7f6ac55a7a9e1aadeb41117631bf0089cb9</guid>
+      <pubDate>Thu, 19 Nov 2026 15:23:15 GMT</pubDate>
+      <description>knowledge: translations, assisted setup, API queries, and a new xmlport domain (#277) * knowledge: translations, assisted setup, API queries, MaskType, dependency versions Adds 14 articles in existing domains, each with a Microsoft Learn source: - style: generated XLIFF file is overwritten on…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Minor consistency fixes: bc-version format, CI permissions, community…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/e69064fc7ddec5a5473a58380082587536e7cdf4</link>
+      <guid isPermaLink="false">57e27da96b1807fe72d1689407f72b1eff45e373</guid>
+      <pubDate>Thu, 19 Nov 2026 12:39:04 GMT</pubDate>
+      <description>Minor consistency fixes: bc-version format, CI permissions, community skill retrieval (#276) * Minor consistency fixes: bc-version format, CI permissions, community skill retrieval - Write bc-version as an unquoted open range in two performance articles ([16..], [23..]), matching every other…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>knowledge(testing): ExpectedError must identify the intended error; s…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/b4613eafba00ad35994ef1e7cba1b8b5839a1ed1</link>
+      <guid isPermaLink="false">d4495e75a0166a895169f54e9f81ae119315b7c1</guid>
+      <pubDate>Thu, 19 Nov 2026 12:17:57 GMT</pubDate>
+      <description>knowledge(testing): ExpectedError must identify the intended error; substring matching and code-only checks (#280) Co-authored-by: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>fix: align READ domain examples and the event parameter addition arti…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/f771f2b908dd1088dc3fc998e63349969ce95e9b</link>
+      <guid isPermaLink="false">326c9c1e5376823fde35ba6bcfa5d88d57731143</guid>
+      <pubDate>Thu, 19 Nov 2026 12:17:50 GMT</pubDate>
+      <description>fix: align READ domain examples and the event parameter addition article (#281) - skills/read.md: the `domain` field listed values that no knowledge folder uses (ux, api, pipelines, supply-chain, manufacturing, jobs). List domains that exist and state that a file's domain is its…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
       <title>Implement retry logic for GitHub App token requests to handle transie…</title>
       <link>https://github.com/microsoft/AL-Go/commit/403f36ab563291207687c513c8dedd93f683f8ce</link>
       <guid isPermaLink="false">117e79f70640e04047dd1e0bfcc14a9f95c25c67</guid>
       <pubDate>Thu, 19 Nov 2026 11:46:20 GMT</pubDate>
       <description>Implement retry logic for GitHub App token requests to handle transient errors (#2444) ### ❔What, Why &amp; How `GetGitHubAppAuthToken` in `Actions/Github-Helper.psm1` exchanges a GitHub App JWT for an installation token with two requests that were not retried: `GET /repos/{owner}/{repo}/installation`…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>knowledge(performance): Get behind a key-is-set check in and-conditio…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/398bece9cc0c50ef1e061fa53b3c907bbd6d9479</link>
+      <guid isPermaLink="false">193d623cb0e55d35f936d31a215e78ae5cb96f94</guid>
+      <pubDate>Wed, 18 Nov 2026 09:17:45 GMT</pubDate>
+      <description>knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call (#275) * knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call Extend the no-short-circuit rule with the case where Rec.Get is the dependent operand behind a Key &lt;&gt; 0 / ''…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>knowledge(error-handling): a bare [TryFunction] call propagates its e…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/90540bb901abb89de6d075a4014389df73ab8b64</link>
+      <guid isPermaLink="false">40db17130a9f85244c00c418ab7faccfff2c4018</guid>
+      <pubDate>Tue, 17 Nov 2026 10:17:43 GMT</pubDate>
+      <description>knowledge(error-handling): a bare [TryFunction] call propagates its error (#211) * knowledge(error-handling): a bare [TryFunction] call propagates its error The review agent repeatedly flagged bare calls to [TryFunction] procedures (e.g. the System Application "Xml Validation" Try* APIs) as…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
       <title>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447)</title>
@@ -65,12 +161,28 @@
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
     <item>
+      <title>knowledge(style): SetFilter date operands as replacement values; prod…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/d576b0fd6da902bf6e4cd7dd837b1f27b170edd2</link>
+      <guid isPermaLink="false">dc3d4001151aa301fdc7909feae697a439673428</guid>
+      <pubDate>Fri, 13 Nov 2026 11:44:14 GMT</pubDate>
+      <description>knowledge(style): SetFilter date operands as replacement values; product name via ProductName (#273) Adds setfilter-date-operands-must-be-replacement-values and use-productname-instead-of-hardcoded-product-name, each with good/bad samples, a worklist cue in al-style-review (ProductName reported as…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
       <title>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457)</title>
       <link>https://github.com/microsoft/AL-Go/commit/957ea1ea2e286bc966ac24c9f24035dbd30d72ed</link>
       <guid isPermaLink="false">9e3699d53b1f6289cc92366aa782a6ed13aa0c89</guid>
       <pubDate>Thu, 12 Nov 2026 16:49:37 GMT</pubDate>
       <description>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457) ### ❔What, Why &amp; How Test discovery in RunTests action fails on PowerShell 5.1 Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit tests) - [x] Update RELEASENOTES.md - [ ] Update documentation (e.g. for new settings…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>knowledge(testing): license-entitlement failures on posted tables in …</title>
+      <link>https://github.com/microsoft/BCQuality/commit/416f1308b6a2b507d0ac29e33b53d321b5d0a170</link>
+      <guid isPermaLink="false">91ed1e4bc5c975c60dcc96a0afeefd8a9d4047d7</guid>
+      <pubDate>Thu, 12 Nov 2026 12:40:33 GMT</pubDate>
+      <description>knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental (#141) * knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental * Correct posted-table license triage and promote testing guidance Retain the…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
 </rss>

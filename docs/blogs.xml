@@ -6,16 +6,8 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 09:02:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:56:12 GMT</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>Refactor review fixtures into article-local registrations (#292)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/863acaa2bcbd27d73e72d02527c65c8dc5af5d01</link>
-      <guid isPermaLink="false">8661c890f5bdce3f87f24e173ae1614d19a417e8</guid>
-      <pubDate>Tue, 01 Dec 2026 09:02:34 GMT</pubDate>
-      <description>Refactor review fixtures into article-local registrations (#292) * Decouple article-local review fixture registrations Preserve legacy fixture snapshots and stable case selection while allowing independent article registrations. Cover context isolation, strict scoring, registration-only coverage…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
     <item>
       <title>Dynamics 365 Business Central: How to add a new menu to the Role Center</title>
       <link>https://yzhums.com/12967/</link>
@@ -41,14 +33,6 @@
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
     </item>
     <item>
-      <title>Document external business event transaction behavior (#291)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/58071eb12e62e689492d155fa88afcbf0246a689</link>
-      <guid isPermaLink="false">049b24339f2977c7b17c510c8aab0d2aaf553f35</guid>
-      <pubDate>Mon, 30 Nov 2026 15:05:15 GMT</pubDate>
-      <description>Document external business event transaction behavior (#291) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
       <title>How I reduced my on-prem pipeline from 138 to 17 builds!</title>
       <link>https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/</link>
       <guid isPermaLink="false">548ac3e71a8ac7f6712a0bb4ae690be7eaa73a3b</guid>
@@ -63,30 +47,6 @@
       <pubDate>Mon, 30 Nov 2026 10:43:25 GMT</pubDate>
       <description>A Business Central online update from 29.0 to 29.1 failed while synchronizing the Customer table. A similar sandbox update succeeded after orphaned extension data was removed. Here’s how to check whether that lead applies to your environment. … Read More →</description>
       <source url="https://thinkaboutit.be/feed/">think about IT</source>
-    </item>
-    <item>
-      <title>knowledge(testing): a changed permission set needs a test that runs a…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/7fcef386fd6471f114a9106b746b2e512ed840dc</link>
-      <guid isPermaLink="false">b649a83b97726bb733be286d2a637866d342a22a</guid>
-      <pubDate>Mon, 30 Nov 2026 09:39:58 GMT</pubDate>
-      <description>knowledge(testing): a changed permission set needs a test that runs an allowed operation under it (#279) * knowledge(testing): a changed permission set needs a test that runs an allowed operation under it Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; * knowledge(testing): reach…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
-      <title>Attachment cleanup by document type (#290)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/02994d82a9490163d3fcbc865fa4d816a5037970</link>
-      <guid isPermaLink="false">7cffa56366effd80666d990a40c541bee540411b</guid>
-      <pubDate>Mon, 30 Nov 2026 09:38:42 GMT</pubDate>
-      <description>Attachment cleanup by document type (#290)</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
-      <title>workflow-library-registration (#289)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/39f77bbfc4da14c5f5064927cd0f3d9df55de7e1</link>
-      <guid isPermaLink="false">4a5f7825cc70ede1fa2e853d25f1664710d0edde</guid>
-      <pubDate>Mon, 30 Nov 2026 09:38:13 GMT</pubDate>
-      <description>workflow-library-registration (#289) * workflow-library-registration * AddResponseToLibrary fix</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
     </item>
     <item>
       <title>Is There Anything GitHub Actions Can't Do? Rebuilding the BC Blogs Feed</title>
@@ -377,14 +337,6 @@
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
     <item>
-      <title>Add community heroes spotlight and contributor page (#282)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/aaaf6c13c219294fcebf644f1662f4d77061e2f7</link>
-      <guid isPermaLink="false">f3c32fde899e84cbece4458be9f7e5b60b59f889</guid>
-      <pubDate>Fri, 20 Nov 2026 12:17:53 GMT</pubDate>
-      <description>Add community heroes spotlight and contributor page (#282) Recognize community contributors near the top of the README with an avatar spotlight: the top three by knowledge articles added and the top three remaining by merged contributions. Microsoft is credited collectively. A new…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
       <title>The Future of ERP Consulting Through My Lens</title>
       <link>https://www.linkedin.com/pulse/future-erp-consulting-through-my-lens-ammolh-saallvi-h0zaf</link>
       <guid isPermaLink="false">b8643e28f43f55ffb3671b5b4ca9f8257cbcb026</guid>
@@ -417,44 +369,12 @@
       <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
-      <title>knowledge: translations, assisted setup, API queries, and a new xmlpo…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/dd49341915045164248349bd891b106ebb4b34cb</link>
-      <guid isPermaLink="false">cb67a7f6ac55a7a9e1aadeb41117631bf0089cb9</guid>
-      <pubDate>Thu, 19 Nov 2026 15:23:15 GMT</pubDate>
-      <description>knowledge: translations, assisted setup, API queries, and a new xmlport domain (#277) * knowledge: translations, assisted setup, API queries, MaskType, dependency versions Adds 14 articles in existing domains, each with a Microsoft Learn source: - style: generated XLIFF file is overwritten on…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
-      <title>Minor consistency fixes: bc-version format, CI permissions, community…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/e69064fc7ddec5a5473a58380082587536e7cdf4</link>
-      <guid isPermaLink="false">57e27da96b1807fe72d1689407f72b1eff45e373</guid>
-      <pubDate>Thu, 19 Nov 2026 12:39:04 GMT</pubDate>
-      <description>Minor consistency fixes: bc-version format, CI permissions, community skill retrieval (#276) * Minor consistency fixes: bc-version format, CI permissions, community skill retrieval - Write bc-version as an unquoted open range in two performance articles ([16..], [23..]), matching every other…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
       <title>Dynamics 365 Business Central Finance Guide 10: Expense Management Walkthrough</title>
       <link>https://www.youtube.com/watch?v=QejaRsEUrfY</link>
       <guid isPermaLink="false">db5bb623d2149fa1fa020c101f9175f35a486578</guid>
       <pubDate>Thu, 19 Nov 2026 12:31:43 GMT</pubDate>
       <description>Simple walkthrough on how to process expenses in Dynamics 365 Business Central without expense agent. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>knowledge(testing): ExpectedError must identify the intended error; s…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/b4613eafba00ad35994ef1e7cba1b8b5839a1ed1</link>
-      <guid isPermaLink="false">d4495e75a0166a895169f54e9f81ae119315b7c1</guid>
-      <pubDate>Thu, 19 Nov 2026 12:17:57 GMT</pubDate>
-      <description>knowledge(testing): ExpectedError must identify the intended error; substring matching and code-only checks (#280) Co-authored-by: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
-      <title>fix: align READ domain examples and the event parameter addition arti…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/f771f2b908dd1088dc3fc998e63349969ce95e9b</link>
-      <guid isPermaLink="false">326c9c1e5376823fde35ba6bcfa5d88d57731143</guid>
-      <pubDate>Thu, 19 Nov 2026 12:17:50 GMT</pubDate>
-      <description>fix: align READ domain examples and the event parameter addition article (#281) - skills/read.md: the `domain` field listed values that no knowledge folder uses (ux, api, pipelines, supply-chain, manufacturing, jobs). List domains that exist and state that a file's domain is its…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
     </item>
     <item>
       <title>Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines</title>
@@ -487,14 +407,6 @@
       <pubDate>Wed, 18 Nov 2026 13:28:10 GMT</pubDate>
       <description>Set up the new expense management module in Business Central without the Expense Agent. Smarter D365 helps businesses and Microsoft partners get more from Dynamics 365 Business Central. Website: www.smarterd365.com Email: smarter@smarterd365.com WhatsApp: +44 7701 389985 Call: +44 203 4111 064…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>knowledge(performance): Get behind a key-is-set check in and-conditio…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/398bece9cc0c50ef1e061fa53b3c907bbd6d9479</link>
-      <guid isPermaLink="false">193d623cb0e55d35f936d31a215e78ae5cb96f94</guid>
-      <pubDate>Wed, 18 Nov 2026 09:17:45 GMT</pubDate>
-      <description>knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call (#275) * knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call Extend the no-short-circuit rule with the case where Rec.Get is the dependent operand behind a Key &lt;&gt; 0 / ''…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
     </item>
     <item>
       <title>Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)</title>
@@ -543,14 +455,6 @@
       <pubDate>Tue, 17 Nov 2026 11:35:36 GMT</pubDate>
       <description>YAMPI (the open source D365 Business Central Admin MCP Server I’ve released last year at Directions EMEA) lets AI assistants … More</description>
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
-    <item>
-      <title>knowledge(error-handling): a bare [TryFunction] call propagates its e…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/90540bb901abb89de6d075a4014389df73ab8b64</link>
-      <guid isPermaLink="false">40db17130a9f85244c00c418ab7faccfff2c4018</guid>
-      <pubDate>Tue, 17 Nov 2026 10:17:43 GMT</pubDate>
-      <description>knowledge(error-handling): a bare [TryFunction] call propagates its error (#211) * knowledge(error-handling): a bare [TryFunction] call propagates its error The review agent repeatedly flagged bare calls to [TryFunction] procedures (e.g. the System Application "Xml Validation" Try* APIs) as…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
     </item>
     <item>
       <title>Business Central 29.1 Adds Fixed Asset Journal Approvals. What Should Finance Review?</title>
@@ -673,14 +577,6 @@
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
     <item>
-      <title>knowledge(style): SetFilter date operands as replacement values; prod…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/d576b0fd6da902bf6e4cd7dd837b1f27b170edd2</link>
-      <guid isPermaLink="false">dc3d4001151aa301fdc7909feae697a439673428</guid>
-      <pubDate>Fri, 13 Nov 2026 11:44:14 GMT</pubDate>
-      <description>knowledge(style): SetFilter date operands as replacement values; product name via ProductName (#273) Adds setfilter-date-operands-must-be-replacement-values and use-productname-instead-of-hardcoded-product-name, each with good/bad samples, a worklist cue in al-style-review (ProductName reported as…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
-    </item>
-    <item>
       <title>AI and prompt injections: the invoice that approves itself.</title>
       <link>https://demiliani.com/2026/11/13/ai-and-prompt-injections-the-invoice-that-approves-itself/</link>
       <guid isPermaLink="false">268d4d6ecee1fa54371ea914746185d3583ef795</guid>
@@ -727,14 +623,6 @@
       <pubDate>Thu, 12 Nov 2026 17:06:49 GMT</pubDate>
       <description>Directions EMEA 2026 in Paris was a blast. Chapeau to the organizers. Such beastie is hard to make it happens and satisfy 3.5K attendees. I have learned a new term: “Loopify”. Fun and so real at the same time. But heart throbbed most when I made all the same step as John Wick in Montmartre...…</description>
       <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
-    </item>
-    <item>
-      <title>knowledge(testing): license-entitlement failures on posted tables in …</title>
-      <link>https://github.com/microsoft/BCQuality/commit/416f1308b6a2b507d0ac29e33b53d321b5d0a170</link>
-      <guid isPermaLink="false">91ed1e4bc5c975c60dcc96a0afeefd8a9d4047d7</guid>
-      <pubDate>Thu, 12 Nov 2026 12:40:33 GMT</pubDate>
-      <description>knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental (#141) * knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental * Correct posted-table license triage and promote testing guidance Retain the…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">BCQuality Repo Commits</source>
     </item>
     <item>
       <title>The Disappearing Divide Between SMB and Enterprise Software</title>
@@ -807,6 +695,38 @@
       <pubDate>Wed, 11 Nov 2026 12:49:09 GMT</pubDate>
       <description>If you skipped Directions EMEA, you missed the most practical Expense Agent news since it went into preview: the per-expense cost is being cut in half, and a free trial is coming so you can evaluate the agent without opening a billing conversation first. What changed Two things, both landing with…</description>
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.1?</title>
+      <link>https://thinkaboutit.be/2026/11/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-1/</link>
+      <guid isPermaLink="false">07e0bc38909e08b91caabfdea5e839316dd3bf0b</guid>
+      <pubDate>Wed, 11 Nov 2026 09:21:16 GMT</pubDate>
+      <description>Business Central update 29.1 is now available, bringing the first minor update for 2026 release wave 2. Alongside the usual hotfixes, Microsoft has included several new features across finance, agents, administration, and country-specific functionality. Here’s what’s included in this update.…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
+    <item>
+      <title>Who Actually Needs the Business Central + Copilot Bundle?</title>
+      <link>https://www.linkedin.com/pulse/who-actually-needs-business-central-copilot-bundle-ammolh-saallvi-8nglf</link>
+      <guid isPermaLink="false">350909cf141466a59e37c0478b705c2aea8a740c</guid>
+      <pubDate>Wed, 11 Nov 2026 04:49:22 GMT</pubDate>
+      <description>A customer has 40 Business Central users. At renewal, someone asks whether all 40 should move to the new Business Central + Copilot bundle.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
+    <item>
+      <title>The Food ERP Wake-Up Call Hiding in Your Supplier Contracts</title>
+      <link>https://www.abccgroup.com/post/the-food-erp</link>
+      <guid isPermaLink="false">f6dc104727840e9acbd3fc81c533dd6afdef5f31</guid>
+      <pubDate>Tue, 10 Nov 2026 21:49:19 GMT</pubDate>
+      <description>Food ERP Snapshot Your customers set the deadline that counts. Major retailers already expect FSMA 204 traceability data, years ahead of FDA enforcement. The 24-hour rule is your test. If your team can't hand the FDA lot records within a day, your system has a gap. Business Central is a proven…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
+    <item>
+      <title>Secrets in Business Central Extensions: SecretText, IsolatedStorage, and Credential Leaks</title>
+      <link>https://oussamasabbouh.com/2026/11/10/secrets-in-business-central-extensions-secrettext-isolatedstorage-and-credential-leaks/</link>
+      <guid isPermaLink="false">2aea844c905b3469c9ea339822085dd08fae6be9</guid>
+      <pubDate>Tue, 10 Nov 2026 14:40:06 GMT</pubDate>
+      <description>Your Business Central extension successfully connects to an external API. Authentication works, requests are processed, and everything looks fine. But that doesn't necessarily mean the API key is secure. Where is the credential stored? Can someone see it while debugging? Could another extension…</description>
+      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
     </item>
   </channel>
 </rss>

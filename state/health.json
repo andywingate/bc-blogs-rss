@@ -332,7 +332,7 @@
   "item_count": 20,
   "last_status": "ok",
   "last_success": "2026-12-01",
-  "name": "BCQuality Repo Commits",
+  "name": "Recent Commits to BCQuality:main",
   "newest_item": "2026-12-01",
   "site": "https://github.com/microsoft/BCQuality/commits/main"
  },
@@ -373,11 +373,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-12-01T13:23:27Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-01T12:51:14Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-01T13:23:27Z",
+  "last_status": "403",
   "last_success": "2026-12-01",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
