@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 113 of 113 (113 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 114 of 114 (114 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-01 09:22 | live | blogs | D365 Business Central | ✅ sent | [Refactor review fixtures into article-local registrations (#292)](https://github.com/microsoft/BCQuality/commit/863acaa2bcbd27d73e72d02527c65c8dc5af5d01) | [BCQuality Repo Commits](https://github.com/microsoft/BCQuality/commits/main.atom) | `4025be0d-c30a-4db9-b462-749f3276f344` |
 | 2026-12-01 01:15 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: How to add a new menu to the Role Center](https://yzhums.com/12967/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `7e1e992d-41ad-4c5c-88da-efd6f5a3f0ff` |
 | 2026-11-30 21:40 | live | github | Recent Commits | ✅ sent | [docs: extractor 5 rollout as it went; unlimited is not a code-only sw…](https://github.com/waldo1001/waldo.BCObservatory/commit/20101b195e37b9441dc75d360b7460c43fa6ed3b) | [waldo.BCObservatory](https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom) | `0a95bc5c-0003-43cc-9e68-8699d42bbf1b` |
 | 2026-11-30 21:40 | live | github | Recent Commits | ✅ sent | [content: nightly 2026-11-30 (18 items)](https://github.com/waldo1001/waldo.BCObservatory/commit/80a336407d543a80aa2952a2b993aa5154f36b90) | [waldo.BCObservatory](https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom) | `e45ca032-d73c-4c3f-a7e7-1c581a920c04` |
