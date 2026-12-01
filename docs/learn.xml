@@ -417,14 +417,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Autofill fields with Copilot (preview) - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot</link>
-      <guid isPermaLink="false">f3c65c4e30587af5dc44c4f522d0aca0772df66e</guid>
-      <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
-      <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Data movement across geographies for Business Central Copilot and agent capabilities - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ai-copilot-data-movement</link>
       <guid isPermaLink="false">d625a70b26ca96356100236129cd282c07c57b06</guid>
