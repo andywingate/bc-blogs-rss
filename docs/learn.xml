@@ -14,7 +14,7 @@
       <guid isPermaLink="false">327c6c594f552107c7748ad00665ee70daba8658</guid>
       <pubDate>Tue, 01 Dec 2026 19:04:00 GMT</pubDate>
       <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>System requirements for Business Central 2025 release wave 2 - Business Central</title>
@@ -422,7 +422,7 @@
       <guid isPermaLink="false">f3c65c4e30587af5dc44c4f522d0aca0772df66e</guid>
       <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
       <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Data movement across geographies for Business Central Copilot and agent capabilities - Business Central</title>
