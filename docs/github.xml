@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 09:02:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:23:08 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>De-duplicate library app dependencies when delivering app source apps…</title>
+      <link>https://github.com/microsoft/AL-Go/commit/b3fdc14b8e5582bed73b0e3bcd65c5b3dfeccebf</link>
+      <guid isPermaLink="false">ec44146cd659f60058f6e42e4b393e488f30f1bc</guid>
+      <pubDate>Tue, 01 Dec 2026 16:23:08 GMT</pubDate>
+      <description>De-duplicate library app dependencies when delivering app source apps. (#2465) ### ❔What, Why &amp; How If an app A has a dependency to X with version 1.1 and app B has a dependency to A and to X with version 1.2, then the dependencies zip will include X twice. X should be de-duplicated such that only…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Refactor review fixtures into article-local registrations (#292)</title>
       <link>https://github.com/microsoft/BCQuality/commit/863acaa2bcbd27d73e72d02527c65c8dc5af5d01</link>
