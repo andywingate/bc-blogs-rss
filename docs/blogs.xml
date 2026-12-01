@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 20:30:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:56:12 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to add a new menu to the Role Center</title>
+      <link>https://yzhums.com/12967/</link>
+      <guid isPermaLink="false">6958d2e52ab4be653e05a36562f985d4f8712dcf</guid>
+      <pubDate>Tue, 01 Dec 2026 00:56:12 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center.As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Read the Byline: 7 Ways to Vet a Dynamics 365 Implementation Partner in 2026</title>
       <link>https://www.abccgroup.com/post/dynamics-365-implementation-partner</link>
@@ -735,14 +743,6 @@
       <pubDate>Thu, 12 Nov 2026 06:59:17 GMT</pubDate>
       <description>When Microsoft announced bundles of Business Central with Microsoft 365 Copilot Business at Directions EMEA, the headline numbers were easy to remember: $95 per user per month with Essentials, $125 with Premium, available from January 1, 2027. Those figures answer one question, which is what a seat</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
-    </item>
-    <item>
-      <title>Business Central 2026 release wave 2 (BC29.1): Data mirroring to Microsoft Fabric (No APIs or OData Needed)</title>
-      <link>https://yzhums.com/77184/</link>
-      <guid isPermaLink="false">119843a2b6111a192aeb5d9a689e1b4eed662fb8</guid>
-      <pubDate>Thu, 12 Nov 2026 04:08:56 GMT</pubDate>
-      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Your CFO Loves It, Your Warehouse Doesn't: 8 Sage Intacct Alternatives Compared</title>
