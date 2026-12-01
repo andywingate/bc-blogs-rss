@@ -744,13 +744,5 @@
       <description>A customer has 40 Business Central users. At renewal, someone asks whether all 40 should move to the new Business Central + Copilot bundle.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
     </item>
-    <item>
-      <title>The Food ERP Wake-Up Call Hiding in Your Supplier Contracts</title>
-      <link>https://www.abccgroup.com/post/the-food-erp</link>
-      <guid isPermaLink="false">f6dc104727840e9acbd3fc81c533dd6afdef5f31</guid>
-      <pubDate>Tue, 10 Nov 2026 21:49:19 GMT</pubDate>
-      <description>Food ERP Snapshot Your customers set the deadline that counts. Major retailers already expect FSMA 204 traceability data, years ahead of FDA enforcement. The 24-hour rule is your test. If your team can't hand the FDA lot records within a day, your system has a gap. Business Central is a proven…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
   </channel>
 </rss>
