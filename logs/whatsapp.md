@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 137 of 137 (137 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 138 of 138 (138 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-01 14:49 | live | blogs | D365 Business Central | ✅ sent | [Dimensions: The Reporting Structure You Already Paid For](https://kimdandnavbc.com/dimensions-the-reporting-structure-you-already-paid-for/) | [kimdandnavbc.com](https://kimdandnavbc.com/feed/) | `086615c0-b665-4ad4-bdba-633e28cff8d6` |
 | 2026-12-01 14:18 | live | learn | MS Learn Updates | ✅ sent | [System requirements for Business Central 2025 release wave 2 - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v27) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `06d4666b-83ea-4241-bab7-6df8c484ad2d` |
 | 2026-12-01 14:18 | live | learn | MS Learn Updates | ✅ sent | [System requirements for Business Central 2026 release wave 1 - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/deployment/system-requirements-business-central-v28) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `f38b7c05-9466-4892-a3c6-e531df68b8de` |
 | 2026-12-01 13:59 | live | learn | MS Learn Updates | ✅ sent | [Composing Permission Sets from Other Permission Sets - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-permissionset-composing) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `51d0801b-6a2a-4d34-8413-09b307704db0` |

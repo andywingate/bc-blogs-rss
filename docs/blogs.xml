@@ -17,6 +17,14 @@
       <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
     </item>
     <item>
+      <title>Dimensions: The Reporting Structure You Already Paid For</title>
+      <link>https://kimdandnavbc.com/dimensions-the-reporting-structure-you-already-paid-for/</link>
+      <guid isPermaLink="false">af493435868007c453614bf3599026540cadc548</guid>
+      <pubDate>Tue, 01 Dec 2026 10:48:00 GMT</pubDate>
+      <description>Kim’s Korner · Hiding in Plain Sight, Article 6 of 7 | By Kim Dallefeld, Microsoft MVP A controller asks for the income statement by department. Then by department and location. Then, because the board meeting is next week, by department, location, and project. In a lot of organizations, that…</description>
+      <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
+    </item>
+    <item>
       <title>Dynamics 365 Business Central: How to add a new menu to the Role Center</title>
       <link>https://yzhums.com/12967/</link>
       <guid isPermaLink="false">6958d2e52ab4be653e05a36562f985d4f8712dcf</guid>
@@ -727,14 +735,6 @@
       <pubDate>Tue, 10 Nov 2026 21:49:19 GMT</pubDate>
       <description>Food ERP Snapshot Your customers set the deadline that counts. Major retailers already expect FSMA 204 traceability data, years ahead of FDA enforcement. The 24-hour rule is your test. If your team can't hand the FDA lot records within a day, your system has a gap. Business Central is a proven…</description>
       <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>Secrets in Business Central Extensions: SecretText, IsolatedStorage, and Credential Leaks</title>
-      <link>https://oussamasabbouh.com/2026/11/10/secrets-in-business-central-extensions-secrettext-isolatedstorage-and-credential-leaks/</link>
-      <guid isPermaLink="false">2aea844c905b3469c9ea339822085dd08fae6be9</guid>
-      <pubDate>Tue, 10 Nov 2026 14:40:06 GMT</pubDate>
-      <description>Your Business Central extension successfully connects to an external API. Authentication works, requests are processed, and everything looks fine. But that doesn't necessarily mean the API key is secure. Where is the credential stored? Can someone see it while debugging? Could another extension…</description>
-      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
     </item>
   </channel>
 </rss>

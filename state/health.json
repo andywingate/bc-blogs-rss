@@ -373,11 +373,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "item_count": 20,
-  "last_attempt": "2026-12-01T14:34:32Z",
+  "last_attempt": "2026-12-01T14:49:05Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-01T14:34:32Z",
+  "last_error_at": "2026-12-01T14:49:05Z",
   "last_status": "403",
   "last_success": "2026-12-01",
   "name": "JAVIER ARMESTO",
@@ -421,7 +421,7 @@
   "last_status": "ok",
   "last_success": "2026-12-01",
   "name": "kimdandnavbc.com",
-  "newest_item": "2026-11-17",
+  "newest_item": "2026-12-01",
   "site": "https://kimdandnavbc.com"
  },
  "https://ksdconsultancy.blog/feed/": {
