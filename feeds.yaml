@@ -399,10 +399,6 @@ outputs:
         url: "https://katson.com/feed/"
         group: "Requested"
         note: "Added 2026-11-30 via issue #15"
-      - name: "BCQuality Repo Commits"
-        url: "https://github.com/microsoft/BCQuality/commits/main.atom"
-        group: "Requested"
-        note: "Added 2026-11-30 via issue #18"
 
   learn:
     title: "D365 BC Learn Updates"
@@ -456,6 +452,10 @@ outputs:
         url: "https://github.com/microsoft/AL/commits/master.atom"
         group: "Repo Commits"
         note: "Re-enabled 2026-11-29: was DISABLED in Feed Informer, now fetches OK"
+      - name: "Recent Commits to BCQuality:main"
+        url: "https://github.com/microsoft/BCQuality/commits/main.atom"
+        group: "Repo Commits"
+        note: "Added 2026-11-30 via issue #18"
       - name: "waldo.BCObservatory"
         url: "https://github.com/waldo1001/waldo.BCObservatory/commits/main.atom"
         group: "Requested"
