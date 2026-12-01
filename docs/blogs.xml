@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:33:47 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central ERP Services, Unpacked: 7 Things Your Partner Should Deliver</title>
+      <link>https://www.abccgroup.com/post/business-central-erp-services</link>
+      <guid isPermaLink="false">43e9f41193fe5ef6ae7d8eca23ab3c8aa8a88d14</guid>
+      <pubDate>Tue, 01 Dec 2026 15:33:47 GMT</pubDate>
+      <description>You picked a new ERP because you wanted fewer spreadsheets and cleaner books. Then the change orders started showing up. If that sounds familiar, you're in good company. In our experience, most Microsoft Dynamics 365 Business Central projects that stall do so long after the license is signed,…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>Default Interface Methods in AL 18.0</title>
       <link>https://ssosic.com/development/default-interface-methods-in-al-18-0/</link>
