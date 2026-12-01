@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 141 of 141 (141 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 142 of 142 (142 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-01 19:17 | live | learn | MS Learn Updates | ✅ sent | [Autofill fields with Copilot (preview) - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `0517f7f9-389c-45d5-9230-da5e5eda8f5f` |
 | 2026-12-01 17:00 | live | blogs | D365 Business Central | ✅ sent | [Hiring a Dynamics 365 Consultant? 7 Red Flags Hiding in Plain Sight](https://www.abccgroup.com/post/dynamics-365-consultant) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `b7636760-6e8c-43f7-8ddf-4c804b751776` |
 | 2026-12-01 16:38 | live | github | Recent Commits | ✅ sent | [De-duplicate library app dependencies when delivering app source apps…](https://github.com/microsoft/AL-Go/commit/b3fdc14b8e5582bed73b0e3bcd65c5b3dfeccebf) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `c8dc0eab-8e4f-470f-98de-a9e4163ada48` |
 | 2026-12-01 15:35 | live | blogs | D365 Business Central | ✅ sent | [Business Central ERP Services, Unpacked: 7 Things Your Partner Should Deliver](https://www.abccgroup.com/post/business-central-erp-services) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `fc33a8da-2360-4274-8ccf-d794f6714ec8` |
