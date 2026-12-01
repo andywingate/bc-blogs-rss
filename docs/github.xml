@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 16:23:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:25:42 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bump @github/copilot from 1.0.112 to 1.0.114 in /Actions (#2481)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/ce8db32c90acfae57b5c8e8764ec615c6e0fad71</link>
+      <guid isPermaLink="false">9253b792d3197ecd3acc15ae52cc06cbc6068210</guid>
+      <pubDate>Tue, 01 Dec 2026 22:25:42 GMT</pubDate>
+      <description>Bump @github/copilot from 1.0.112 to 1.0.114 in /Actions (#2481) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.112 to 1.0.114. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>De-duplicate library app dependencies when delivering app source apps…</title>
       <link>https://github.com/microsoft/AL-Go/commit/b3fdc14b8e5582bed73b0e3bcd65c5b3dfeccebf</link>
