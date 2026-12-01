@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 16:57:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:48:17 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365</title>
+      <link>https://www.youtube.com/shorts/7Nd2cCUHfOs</link>
+      <guid isPermaLink="false">81faede29adbaec91d07fd738ab63f3ceaaf1654</guid>
+      <pubDate>Tue, 01 Dec 2026 22:48:17 GMT</pubDate>
+      <description>Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365 Copilot, then connect it to your ERP data. Which task would you hand off first? #TipsForTuesday #Microsoft365Copilot #AccountingTok #SmallBusinessTips #BusinessCentral</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
+    </item>
     <item>
       <title>Hiring a Dynamics 365 Consultant? 7 Red Flags Hiding in Plain Sight</title>
       <link>https://www.abccgroup.com/post/dynamics-365-consultant</link>
