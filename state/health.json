@@ -3,7 +3,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "larswestman.se",
   "newest_item": "2023-04-20",
   "site": "https://larswestman.se"
@@ -12,7 +12,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "theDenSter",
   "newest_item": "2024-03-20",
   "site": "https://thedenster.com/"
@@ -21,7 +21,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Aardvark Labs",
   "newest_item": "2026-11-27",
   "site": "https://aardvarklabs.blog"
@@ -30,7 +30,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamicstips",
   "newest_item": "2023-08-05",
   "site": "https://alexandrahorbatenko.blogspot.com/"
@@ -39,7 +39,7 @@
   "consecutive_failures": 0,
   "item_count": 5,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "AnZwDev",
   "newest_item": "2022-01-22",
   "site": "https://anzwdev.wordpress.com"
@@ -48,7 +48,7 @@
   "consecutive_failures": 0,
   "item_count": 8,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "azureskills.tech",
   "newest_item": "2024-11-26",
   "site": "https://azureskills.tech"
@@ -57,7 +57,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central explained",
   "newest_item": "2024-08-26",
   "site": "https://bc365.co"
@@ -66,7 +66,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BCAIHUB — Business Central & AI Consulting",
   "newest_item": "2026-10-28",
   "site": "https://bcaihub.com"
@@ -75,7 +75,7 @@
   "consecutive_failures": 0,
   "item_count": 6,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BC Development Notebook",
   "newest_item": "2026-10-27",
   "site": "https://bcdevnotebook.com"
@@ -84,7 +84,7 @@
   "consecutive_failures": 0,
   "item_count": 16,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central For Finance",
   "newest_item": "2026-11-22",
   "site": "https://bcforfinance.com/"
@@ -93,7 +93,7 @@
   "consecutive_failures": 0,
   "item_count": 16,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central For Finance",
   "newest_item": "2026-11-22",
   "site": "https://bcforfinance.com/"
@@ -102,7 +102,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BC Internals",
   "newest_item": "2024-08-14",
   "site": "https://bcinternals.com/"
@@ -111,7 +111,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Peik's Corner",
   "newest_item": "2026-11-03",
   "site": "https://blog.versionmanager.dk"
@@ -120,7 +120,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Wingate365",
   "newest_item": "2026-11-30",
   "site": "https://blog.wingate365.com/"
@@ -131,7 +131,7 @@
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='businesscentralgeek.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-11-29T15:37:59Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central Geek",
   "newest_item": "2024-06-27",
   "site": "https://businesscentralgeek.com/"
@@ -140,7 +140,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Chris D'silva's Blog – Dynamics NAV & D365 Business Central",
   "newest_item": "2023-07-17",
   "site": "https://chrisdsilvablog.wordpress.com"
@@ -149,7 +149,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Sharing The Righter Way Cynthiapriebe.com",
   "newest_item": "2026-08-19",
   "site": "https://cynthiapriebe.com"
@@ -158,7 +158,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "DANIELE INCALZA - CONSULTANT BOARD DIARY",
   "newest_item": "2025-12-02",
   "site": "https://danieleincalza.blogspot.com/"
@@ -167,7 +167,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dan Kinsella",
   "newest_item": "2021-01-19",
   "site": "https://dankinsella.blog"
@@ -176,7 +176,7 @@
   "consecutive_failures": 0,
   "item_count": 17,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Everything Dynamics 365 BC",
   "newest_item": "2026-11-26",
   "site": "https://dara365.blogspot.com/"
@@ -185,7 +185,7 @@
   "consecutive_failures": 0,
   "item_count": 30,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Stefano Demiliani",
   "newest_item": "2026-11-17",
   "site": "https://demiliani.com"
@@ -194,7 +194,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Divyesh Chitte",
   "newest_item": "2026-01-06",
   "site": "https://divyeshchittenavbc.wordpress.com"
@@ -203,7 +203,7 @@
   "consecutive_failures": 0,
   "item_count": 100,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Microsoft Learn - in BusinessCentral",
   "newest_item": "2026-11-30",
   "site": "https://learn.microsoft.com"
@@ -212,7 +212,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics 365 Business Central tales, myths, legends. And something serious.",
   "newest_item": "2026-11-12",
   "site": "https://duiliotacconi.com"
@@ -221,7 +221,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "The Dynamics GP Blogster",
   "newest_item": "2026-11-17",
   "site": "http://www.theworkbench.blog/"
@@ -230,7 +230,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "365 BC UG Egypt",
   "newest_item": "2024-09-05",
   "site": "https://dynamicslifestyle.wordpress.com"
@@ -239,7 +239,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics Power Play",
   "newest_item": "2026-07-23",
   "site": "https://dynamicspowerplay.com/"
@@ -248,7 +248,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Deep Dive into Business Central Development",
   "newest_item": "2026-07-31",
   "site": "https://fbakkensen.github.io/"
@@ -257,7 +257,7 @@
   "consecutive_failures": 0,
   "item_count": 197,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics Corner",
   "newest_item": "2026-07-14",
   "site": "https://www.dynamicscorner.com"
@@ -266,7 +266,7 @@
   "consecutive_failures": 0,
   "item_count": 48,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Window on Technology",
   "newest_item": "2026-11-23",
   "site": "https://tobiasfenster.io"
@@ -275,7 +275,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Van Vugt's DynamiXs",
   "newest_item": "2023-07-07",
   "site": "https://fluxxus.nl"
@@ -286,7 +286,7 @@
   "last_error": "HTTP 454",
   "last_error_at": "2026-11-29T21:32:31Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Fredborg",
   "newest_item": "2026-06-21",
   "site": "https://fredborg.org/"
@@ -295,7 +295,7 @@
   "consecutive_failures": 0,
   "item_count": 6,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Gerardo Rentería Blog",
   "newest_item": "2026-11-15",
   "site": "https://gerardorenteria.blog"
@@ -304,7 +304,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Recent Commits to AL-Go:main",
   "newest_item": "2026-11-30",
   "site": "https://github.com/microsoft/AL-Go/commits/main"
@@ -313,7 +313,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Recent Commits to AL:master",
   "newest_item": "2026-10-19",
   "site": "https://github.com/microsoft/AL/commits/master"
@@ -322,7 +322,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Recent Commits to ALAppExtensions:main",
   "newest_item": "2026-10-19",
   "site": "https://github.com/microsoft/ALAppExtensions/commits/main"
@@ -331,7 +331,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BCQuality Repo Commits",
   "newest_item": "2026-11-30",
   "site": "https://github.com/microsoft/BCQuality/commits/main"
@@ -340,7 +340,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Recent Commits to BCTech:master",
   "newest_item": "2026-09-03",
   "site": "https://github.com/microsoft/BCTech/commits/master"
@@ -349,7 +349,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Recent Commits to alguidelines:main",
   "newest_item": "2026-09-08",
   "site": "https://github.com/microsoft/alguidelines/commits/main"
@@ -367,17 +367,17 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central - Ivan Singleton",
   "newest_item": "2026-07-26",
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-11-30T23:57:56Z",
+  "last_attempt": "2026-12-01T00:48:52Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-11-30T23:57:56Z",
+  "last_error_at": "2026-12-01T00:48:52Z",
   "last_status": "403",
   "last_success": "2026-11-30",
   "name": "JAVIER ARMESTO",
@@ -388,7 +388,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Josh Anglesea",
   "newest_item": "2024-10-04",
   "site": "https://joshanglesea.wordpress.com"
@@ -397,7 +397,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "James Pearson",
   "newest_item": "2026-03-20",
   "site": "https://jpearson.blog"
@@ -406,7 +406,7 @@
   "consecutive_failures": 0,
   "item_count": 5,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Katson.com",
   "newest_item": "2026-07-17",
   "site": "https://katson.com"
@@ -417,7 +417,7 @@
   "last_error": "HTTP 502",
   "last_error_at": "2026-11-30T16:40:34Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-11-17",
   "site": "https://kimdandnavbc.com"
@@ -426,7 +426,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "ARKSD Consultancy Private Limited",
   "newest_item": "2026-01-09",
   "site": "https://ksdconsultancy.blog"
@@ -435,7 +435,7 @@
   "consecutive_failures": 0,
   "item_count": 100,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Microsoft Learn - in dynamics365-bc-app",
   "newest_item": "2026-11-30",
   "site": "https://learn.microsoft.com"
@@ -444,7 +444,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Learn Beyond BC - Business Central Technical Blog",
   "newest_item": "2026-10-24",
   "site": "https://learnbeyondbc.com"
@@ -453,7 +453,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Lubenheimer",
   "newest_item": "2026-11-10",
   "site": "https://lubenheimer.com"
@@ -462,7 +462,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Lubenheimer",
   "newest_item": "2025-11-08",
   "site": "https://lubenheimer.wordpress.com"
@@ -471,7 +471,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Maique00 Blog",
   "newest_item": "2025-05-15",
   "site": "https://maique00.wixsite.com/blog/blog"
@@ -480,7 +480,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "ML blog",
   "newest_item": "2026-02-25",
   "site": "https://mariolongo.com"
@@ -489,7 +489,7 @@
   "consecutive_failures": 0,
   "item_count": 79,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "matalino",
   "newest_item": "2026-04-14",
   "site": "https://matalino.io/"
@@ -498,7 +498,7 @@
   "consecutive_failures": 0,
   "item_count": 3,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Stories by Vidura Ishan on Medium",
   "newest_item": "2024-05-10",
   "site": "https://medium.com/@viduravishan97?source=rss-917ddaa35dee------2"
@@ -507,7 +507,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Miljan Milosavljević",
   "newest_item": "2025-12-29",
   "site": "https://miljan.rs"
@@ -516,7 +516,7 @@
   "consecutive_failures": 0,
   "item_count": 7,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "mmilince.com",
   "newest_item": "2024-06-05",
   "site": "https://mmilince.com"
@@ -525,7 +525,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Mohana's D365 Business Central & NAV Blog",
   "newest_item": "2026-11-27",
   "site": "http://mohana-dynamicsnav.blogspot.com/"
@@ -543,7 +543,7 @@
   "consecutive_failures": 0,
   "item_count": 11,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Mrinal Singha's Dynamics NAV Tip & Tricks Blog",
   "newest_item": "2023-03-15",
   "site": "https://mrinmax.blogspot.com/"
@@ -552,7 +552,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "MVP Roberto Corella",
   "newest_item": "2026-11-25",
   "site": "https://msdyn365bc.blogspot.com/"
@@ -563,7 +563,7 @@
   "last_error": "HTTP 415",
   "last_error_at": "2026-11-30T04:18:19Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-10-21",
   "site": "https://msdynamicsblogs.com"
@@ -572,7 +572,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "My Business Central Diary",
   "newest_item": "2023-05-07",
   "site": "https://mybusinesscentraldiary.wordpress.com"
@@ -581,7 +581,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "The BC Docs Librarian",
   "newest_item": "2026-10-02",
   "site": "https://nataliekarolak.wordpress.com"
@@ -590,7 +590,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "_ nav /codecrunch/",
   "newest_item": "2023-04-20",
   "site": "https://navcodecrunch.blogspot.com/"
@@ -599,7 +599,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics Essentials",
   "newest_item": "2021-10-14",
   "site": "https://navessentials.wordpress.com"
@@ -608,7 +608,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "NAVfreak",
   "newest_item": "2024-02-28",
   "site": "https://navfreak.com"
@@ -617,7 +617,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Nilesh Gajjar - Business Central & NAV",
   "newest_item": "2024-06-22",
   "site": "https://navnilesh.blogspot.com/"
@@ -626,7 +626,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "MSDyn365BC Archives - Never Stop Learning",
   "newest_item": "2023-04-30",
   "site": "https://never-stop-learning.de/category/microsoft/msdyn365bc/"
@@ -635,7 +635,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central – Not a Pickle",
   "newest_item": "2025-08-13",
   "site": "https://notapickle.blog"
@@ -646,7 +646,7 @@
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='nubimancy.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-11-30T13:49:53Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "nubimancy.com",
   "newest_item": "2026-03-15",
   "site": "https://nubimancy.com"
@@ -655,7 +655,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Patrick Schiefer",
   "newest_item": "2024-10-16",
   "site": "https://patrickschiefer.com"
@@ -664,7 +664,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central Onboarding | LinkedIn",
   "newest_item": "2024-06-06",
   "site": "https://www.linkedin.com/newsletters/business-central-onboarding-7072146701339226112/"
@@ -673,7 +673,7 @@
   "consecutive_failures": 0,
   "item_count": 4,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "The Architecture of Business | LinkedIn",
   "newest_item": "2026-11-28",
   "site": "https://www.linkedin.com/newsletters/the-architecture-of-business-7527055528645246976"
@@ -682,7 +682,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BC AI HUB | LinkedIn",
   "newest_item": "2026-11-30",
   "site": "https://www.linkedin.com/newsletters/bc-ai-hub-7310211213844484096/"
@@ -691,7 +691,7 @@
   "consecutive_failures": 0,
   "item_count": 18,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "BC: AI, Skills, and Survival | LinkedIn",
   "newest_item": "2026-10-27",
   "site": "https://www.linkedin.com/newsletters/bc-ai-skills-and-survival-7402011360232013824/"
@@ -700,7 +700,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "DUG Digest | LinkedIn",
   "newest_item": "2026-11-11",
   "site": "https://www.linkedin.com/newsletters/dug-digest-7115699295776870400/"
@@ -709,7 +709,7 @@
   "consecutive_failures": 0,
   "item_count": 13,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "waldo.be (via rss.app)",
   "newest_item": "2026-11-11",
   "site": "https://www.waldo.be"
@@ -718,7 +718,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Oussama Sabbouh - Microsoft Dynamics 365 Business Central",
   "newest_item": "2026-11-24",
   "site": "https://oussamasabbouh.com/"
@@ -727,7 +727,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Roberto Stefanetti NAV Blog",
   "newest_item": "2024-12-29",
   "site": "https://robertostefanettinavblog.com/"
@@ -736,7 +736,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Kennie on Business Central | LinkedIn",
   "newest_item": "2026-04-25",
   "site": "https://www.linkedin.com/newsletters/kennie-on-business-central-6981923051273658368/"
@@ -745,7 +745,7 @@
   "consecutive_failures": 0,
   "item_count": 12,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "D365BC Sustainability | LinkedIn",
   "newest_item": "2026-08-06",
   "site": "https://www.linkedin.com/newsletters/d365bc-sustainability-7051195642722885632/"
@@ -754,7 +754,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Shawn Sissenwein",
   "newest_item": "2025-08-20",
   "site": "https://shawnblogs.com"
@@ -765,7 +765,7 @@
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='simonofhh.tech', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-11-30T00:59:43Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "SimonOfHH",
   "newest_item": "2026-07-10",
   "site": "https://simonofhh.tech"
@@ -774,7 +774,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Stefan’s BC Blog",
   "newest_item": "2026-11-17",
   "site": "https://ssosic.com/"
@@ -783,7 +783,7 @@
   "consecutive_failures": 0,
   "item_count": 96,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Home on Stefan Maron blog",
   "newest_item": "2026-09-10",
   "site": "https://stefanmaron.com/posts/"
@@ -792,7 +792,7 @@
   "consecutive_failures": 0,
   "item_count": 19,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Suraj Patel - Microsoft Dynamics NAV | Business Central",
   "newest_item": "2021-06-07",
   "site": "https://suraj-nav.blogspot.com/"
@@ -801,7 +801,7 @@
   "consecutive_failures": 0,
   "item_count": 30,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Business Central Musings",
   "newest_item": "2026-10-01",
   "site": "https://svirlan.com/"
@@ -810,7 +810,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Tech Sphere Dynamics",
   "newest_item": "2026-11-16",
   "site": "https://techspheredynamics.com"
@@ -819,7 +819,7 @@
   "consecutive_failures": 0,
   "item_count": 248,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "That NAV Guy",
   "newest_item": "2026-11-13",
   "site": "https://thatnavguy.com/"
@@ -828,7 +828,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "thedynamicsexplorer.com",
   "newest_item": "2026-05-18",
   "site": "https://thedynamicsexplorer.com"
@@ -837,7 +837,7 @@
   "consecutive_failures": 0,
   "item_count": 100,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "think about IT",
   "newest_item": "2026-11-30",
   "site": "https://thinkaboutit.be"
@@ -846,7 +846,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Tech Adventures in Business Central",
   "newest_item": "2026-10-18",
   "site": "https://tine.staric.net/"
@@ -855,7 +855,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Tech blog by Tobias Fenster",
   "newest_item": "2026-11-07",
   "site": "https://tobiasfenster.io/"
@@ -864,7 +864,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Totovic Dynamics 365 Blog",
   "newest_item": "2026-09-07",
   "site": "https://totovic.com"
@@ -873,7 +873,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "visicn blog",
   "newest_item": "2026-05-22",
   "site": "https://visicnblog.wordpress.com"
@@ -882,7 +882,7 @@
   "consecutive_failures": 0,
   "item_count": 56,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Navision & Dynamics 365 Business Central",
   "newest_item": "2026-11-03",
   "site": "https://vld-bc.com"
@@ -891,7 +891,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "A BC Consulting Group",
   "newest_item": "2026-11-30",
   "site": "https://www.abccgroup.com/blog"
@@ -900,7 +900,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Confessions of a Dynamics 365 Business Central Consultant",
   "newest_item": "2026-11-25",
   "site": "https://www.apcdynamics.com/articles/"
@@ -909,7 +909,7 @@
   "consecutive_failures": 0,
   "item_count": 9,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Phil Berrill's Business Central Blog page",
   "newest_item": "2025-02-14",
   "site": "https://berrill.net/"
@@ -920,7 +920,7 @@
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-11-30T15:15:08Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Discover Microsoft Business Central",
   "newest_item": "2026-11-07",
   "site": "https://www.bertverbeek.nl"
@@ -937,7 +937,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Cecile's D365 Business Central Online Blog",
   "newest_item": "2026-11-05",
   "site": "https://www.dinhcecile.com/"
@@ -946,7 +946,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "DvlprLife.com",
   "newest_item": "2026-11-23",
   "site": "https://www.dvlprlife.com/"
@@ -957,7 +957,7 @@
   "last_error": "HTTP 415",
   "last_error_at": "2026-11-30T04:18:19Z",
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
   "site": "https://www.fajdiga.info/"
@@ -966,7 +966,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Finn Pedersen’s Blog",
   "newest_item": "2026-09-04",
   "site": "https://www.finnpedersenfrance.com/"
@@ -975,7 +975,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "hougaard.com",
   "newest_item": "2026-11-30",
   "site": "https://www.hougaard.com"
@@ -984,7 +984,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
   "site": "https://www.kauffmann.nl"
@@ -993,7 +993,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Blog - Kerry Peters, Microsoft MVP",
   "newest_item": "2021-06-08",
   "site": "https://www.kerrypeters.com/blog/"
@@ -1002,7 +1002,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Key to Good Code",
   "newest_item": "2026-01-09",
   "site": "https://www.keytogoodcode.com/blog"
@@ -1011,7 +1011,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Kristen Hosman’s Dynamics 365 Business Central Blog",
   "newest_item": "2026-10-26",
   "site": "https://www.kristenhosman.com/"
@@ -1020,7 +1020,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics 365 Business Central - Microsoft Dynamics 365 Blog",
   "newest_item": "2026-07-28",
   "site": "https://www.microsoft.com/en-us/dynamics-365/blog/product/dynamics-365-business-central/"
@@ -1029,7 +1029,7 @@
   "consecutive_failures": 0,
   "item_count": 95,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Olof Simren – Microsoft Dynamics NAV & 365 Business Central Blog",
   "newest_item": "2026-11-05",
   "site": "https://www.olofsimren.com"
@@ -1038,7 +1038,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Saurav Dhyani - #MSDynNAV & #MSDyn365bc",
   "newest_item": "2026-10-19",
   "site": "https://www.sauravdhyani.com/"
@@ -1047,7 +1047,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Michelle Serna's Business Central Solutions",
   "newest_item": "2025-03-25",
   "site": "https://www.sernabizcentralsolutions.com/blog"
@@ -1056,7 +1056,7 @@
   "consecutive_failures": 0,
   "item_count": 25,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "From GP to BC- All Things Dynamics ERP",
   "newest_item": "2026-05-16",
   "site": "https://www.shannonmullinsmsft.com/"
@@ -1065,7 +1065,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "The Shubh's Blog",
   "newest_item": "2026-03-12",
   "site": "https://www.shubhfordynamics.com/blog"
@@ -1074,7 +1074,7 @@
   "consecutive_failures": 0,
   "item_count": 3,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Smarter D365 Blog",
   "newest_item": "2026-11-13",
   "site": "https://www.smarterd365.com/blog"
@@ -1083,7 +1083,7 @@
   "consecutive_failures": 0,
   "item_count": 42,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "TharangaC",
   "newest_item": "2026-11-16",
   "site": "https://tharangac.com/"
@@ -1092,7 +1092,7 @@
   "consecutive_failures": 0,
   "item_count": 20,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "The Dynamics Mindset",
   "newest_item": "2026-11-08",
   "site": "https://www.thedynamicsmindset.com/"
@@ -1101,7 +1101,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Wanamics",
   "newest_item": "2026-03-10",
   "site": "https://www.wanamics.fr"
@@ -1110,7 +1110,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "saurav dhyani",
   "newest_item": "2026-10-09",
   "site": "https://www.youtube.com/channel/UC2SnEeamdCLN98MXFprKd_w"
@@ -1119,7 +1119,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Stefan Maron",
   "newest_item": "2026-05-08",
   "site": "https://www.youtube.com/channel/UC96RLsspoArRJu6dhwkOsWQ"
@@ -1128,7 +1128,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Gurdeep Bahra",
   "newest_item": "2026-11-20",
   "site": "https://www.youtube.com/channel/UCA21QVzmUFJy0KGDta65jmg"
@@ -1137,7 +1137,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Microsoft Dynamics 365 Business Central",
   "newest_item": "2026-10-29",
   "site": "https://www.youtube.com/channel/UCLErzd6kpQ0DAJSGsGjtxbA"
@@ -1146,7 +1146,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Tek Na Msangi",
   "newest_item": "2026-11-30",
   "site": "https://www.youtube.com/channel/UCMZ2ZkBvwVc0hFXBJs7G36w"
@@ -1155,7 +1155,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "B Central with Jenn Claridge",
   "newest_item": "2026-07-27",
   "site": "https://www.youtube.com/channel/UCSECDNqknRGCI2gz4I4IIbA"
@@ -1164,7 +1164,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Areopa webinars",
   "newest_item": "2026-11-25",
   "site": "https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ"
@@ -1173,7 +1173,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Mariano Gomez",
   "newest_item": "2021-08-10",
   "site": "https://www.youtube.com/channel/UCWrnDvyh6bgqmXFPRkhYT9g"
@@ -1182,7 +1182,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "I use dynamics",
   "newest_item": "2025-05-17",
   "site": "https://www.youtube.com/channel/UCh_cFVrtqXrO23nq-geNV1Q"
@@ -1191,7 +1191,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics Corner",
   "newest_item": "2026-07-14",
   "site": "https://www.youtube.com/channel/UCiC0ZMYcrfBCUIicN1DwbJQ"
@@ -1200,7 +1200,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Mary Myers",
   "newest_item": "2026-09-24",
   "site": "https://www.youtube.com/channel/UCm3J0j9IPJAyfBzTVd795ug"
@@ -1209,7 +1209,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Steve Endow",
   "newest_item": "2026-11-28",
   "site": "https://www.youtube.com/channel/UCsP1S8tZ1qZX8PJTubGIDVQ"
@@ -1218,7 +1218,7 @@
   "consecutive_failures": 0,
   "item_count": 15,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Smarter D365 (YouTube)",
   "newest_item": "2026-11-19",
   "site": "https://www.youtube.com/channel/UCXk7OWUySqky2XbZXaVf00g"
@@ -1227,7 +1227,7 @@
   "consecutive_failures": 0,
   "item_count": 10,
   "last_status": "ok",
-  "last_success": "2026-11-30",
+  "last_success": "2026-12-01",
   "name": "Dynamics 365 Lab",
   "newest_item": "2026-11-30",
   "site": "https://yzhums.com"
