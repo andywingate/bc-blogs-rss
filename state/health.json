@@ -393,11 +393,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 8,
+  "consecutive_failures": 9,
   "item_count": 20,
-  "last_attempt": "2026-12-02T03:24:19Z",
+  "last_attempt": "2026-12-02T03:47:41Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-02T03:24:19Z",
+  "last_error_at": "2026-12-02T03:47:41Z",
   "last_status": "403",
   "last_success": "2026-12-02",
   "name": "JAVIER ARMESTO",
@@ -726,7 +726,7 @@
   "last_status": "ok",
   "last_success": "2026-12-02",
   "name": "BC AI HUB | LinkedIn",
-  "newest_item": "2026-11-30",
+  "newest_item": "2026-12-02",
   "site": "https://www.linkedin.com/newsletters/bc-ai-hub-7310211213844484096/"
  },
  "https://rss.app/feeds/FnC9psqfEc31R3a6.xml": {

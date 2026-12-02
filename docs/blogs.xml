@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 01:43:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:27:47 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Connector or MCP Server? Choose the Tool Before Building the Agent</title>
+      <link>https://www.linkedin.com/pulse/business-central-connector-mcp-server-choose-tool-before-saallvi-thkvf</link>
+      <guid isPermaLink="false">f0ed2f6a078397996d0744561b4dbf4b6c250539</guid>
+      <pubDate>Wed, 02 Dec 2026 03:27:47 GMT</pubDate>
+      <description>An agent requirement can sound straightforward: “Find the customer, check the outstanding balance, confirm item availability and prepare a sales order.” The first design question is often assumed to be: What instructions should we give the agent? There is an earlier question that matters more: How s</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)</title>
       <link>https://yzhums.com/77717/</link>
