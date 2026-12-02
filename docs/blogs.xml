@@ -736,13 +736,5 @@
       <description>The short version Microsoft is moving supported Business Central releases from .NET 8 to .NET 10, online and on-premises. If you are online, Microsoft does this for you For Business Central online, the transition is handled under the hood. Microsoft migrates the environment during its configured…</description>
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
     </item>
-    <item>
-      <title>Expense Agent just got half as expensive, and you can now try it for free</title>
-      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/expense-agent-just-got-half-as.html</link>
-      <guid isPermaLink="false">42ffbdc582ec175535761e74fa7181fb1329f45d</guid>
-      <pubDate>Wed, 11 Nov 2026 12:49:09 GMT</pubDate>
-      <description>If you skipped Directions EMEA, you missed the most practical Expense Agent news since it went into preview: the per-expense cost is being cut in half, and a free trial is coming so you can evaluate the agent without opening a billing conversation first. What changed Two things, both landing with…</description>
-      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
-    </item>
   </channel>
 </rss>
