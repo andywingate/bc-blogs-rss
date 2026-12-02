@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 20:32:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:47:29 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Teams changed how we work</title>
+      <link>https://www.youtube.com/shorts/cv3hChrq7sM</link>
+      <guid isPermaLink="false">24a635aa605a59f37ce3972cfae7f42639e391f8</guid>
+      <pubDate>Wed, 02 Dec 2026 23:47:29 GMT</pubDate>
+      <description>Teams changed how we work. Copilot is the next evolution, and it's coming faster than most companies are ready for. Microsoft MVP take. Tell me I'm wrong #Copilot #MicrosoftTeams #Microsoft365 #AI #FutureOfWork</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
+    </item>
     <item>
       <title>QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next</title>
       <link>https://www.abccgroup.com/post/quickbooks-enterprise-alternatives-8-signs-you-ve-outgrown-it-and-the-erp-options-that-come-next</link>

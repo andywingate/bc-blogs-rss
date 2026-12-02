@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 167 of 167 (167 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 168 of 168 (168 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-02 23:49 | live | blogs | D365 Business Central | ✅ sent | [Teams changed how we work](https://www.youtube.com/shorts/cv3hChrq7sM) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `47fa0422-dac8-459d-a75c-cc4d3b1181dc` |
 | 2026-12-02 20:35 | live | blogs | D365 Business Central | ✅ sent | [QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next](https://www.abccgroup.com/post/quickbooks-enterprise-alternatives-8-signs-you-ve-outgrown-it-and-the-erp-options-that-come-next) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `c0a67918-2db1-4b33-bf0c-06b22c16bf6c` |
 | 2026-12-02 20:19 | live | blogs | D365 Business Central | ✅ sent | [ERP Readiness Assessment: 20 Questions to Answer Before You Talk to Vendors](https://www.abccgroup.com/post/erp-readiness-assessment) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `115124f1-625d-4de1-843b-0151a82b22ee` |
 | 2026-12-02 13:51 | live | learn | MS Learn Updates | ✅ sent | [Test the advanced sample extension - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `14b9e4eb-8ea0-4639-8c8d-4154ac996c71` |
