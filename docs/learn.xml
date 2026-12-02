@@ -6,8 +6,80 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Test the advanced sample extension - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test</link>
+      <guid isPermaLink="false">f957d510cfcfa7bfb5e9afca22889b309ab37ba1</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Includes test code for the advanced example extension.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Marketplace Technical Validation Process FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process</link>
+      <guid isPermaLink="false">cedc9a8511510621f1ef3b67ed0f59cbb66d305e</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Hotfix a Marketplace App in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app</link>
+      <guid isPermaLink="false">8ab0b4c4482234e276329e4a15ccffba90114914</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Understand hotfix submissions for Business Central Marketplace apps, including version selection, compatibility validation, and public API changes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Analyzing Marketplace Submission Validation Telemetry - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace</link>
+      <guid isPermaLink="false">807e88c7d6b38685ef0ba9f4cccdcff6407dda32</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Analyze Business Central Marketplace submission validation telemetry to track validation stages, identify diagnostics, and investigate publication failures.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>FAQ About Updating Your Business Central App - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-update</link>
+      <guid isPermaLink="false">7f942d48326c7168095f1112d4ce9d8200e9c312</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Find answers about updating Business Central apps, including validation, version compatibility, environment updates, dependencies, and critical hotfixes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Rules and guidelines for AL code - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/compliance/apptest-overview</link>
+      <guid isPermaLink="false">7ef0f5b2a66f24e5d740ad69ae5a888e485a82a3</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Describing the steps you must go through to successfully submit your Dynamics 365 Business Central app to Marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Lifecycle of Apps and Extensions FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq</link>
+      <guid isPermaLink="false">4eb8210f3a93a9bb2a59782715d1234cb912fedf</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to submit Marketplace app updates for Business Central, manage compatible versions, test upgrades, and handle critical customer hotfixes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Development process for moving tables and fields between extensions - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-scenarios-moving-table-fields</link>
+      <guid isPermaLink="false">203b717fc032e9d8d24a2ae3a1da14f954bbbc38</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>A step-by-step guide on how to implement different scenarios for moving tables or fields</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Technical Validation Checklist - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission</link>
+      <guid isPermaLink="false">19c538b6e3c18679a48411ff64f55dfc486372bc</guid>
+      <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Autofill fields with Copilot (preview) - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot</link>
@@ -46,14 +118,6 @@
       <guid isPermaLink="false">e66fb72bb2c676dbe3c44f6596b134a929ef0b98</guid>
       <pubDate>Tue, 01 Dec 2026 13:04:00 GMT</pubDate>
       <description>Sign Business Central AL app packages with Azure Key Vault or a PFX certificate, review signing prerequisites, and check package signatures.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Hotfix a Marketplace App in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-hotfixing-appsource-app</link>
-      <guid isPermaLink="false">e194318c5efb20b5d30ea50454683397f71b39f7</guid>
-      <pubDate>Tue, 01 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Understand hotfix submissions for Business Central Marketplace apps, including version selection, compatibility validation, and public API changes.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -249,14 +313,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Technical Validation Checklist - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission</link>
-      <guid isPermaLink="false">cb3aa54851ea2356adf87c6cb86c23f9bfa590fb</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Business Central Server instance settings - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/server-instance-settings</link>
       <guid isPermaLink="false">a5dab831a6c33893757dc25872e8a34dba990733</guid>
@@ -270,14 +326,6 @@
       <guid isPermaLink="false">909f5497d7cf944de29e2ab52a08e0b5078eb987</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Describes how to optimize performance when accessing data from the SQL Server database.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Marketplace Technical Validation Process FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-validation-process</link>
-      <guid isPermaLink="false">896908f0786713f63a5f78c66fc80381b89d6521</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Describes the most common questions about the validation process when submitting your app to Marketplace for Business Central.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -393,14 +441,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Lifecycle of Apps and Extensions FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-update-app-life-cycle-faq</link>
-      <guid isPermaLink="false">1405730bb05a07c2949fc8d36534bc5416d0110a</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to submit Marketplace app updates for Business Central, manage compatible versions, test upgrades, and handle critical customer hotfixes.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Marketplace Code-Signing Validation FAQ - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign</link>
       <guid isPermaLink="false">0d2f96f36d186b507a2f465bd892109def6cd9df</guid>
@@ -447,14 +487,6 @@
       <pubDate>Thu, 26 Nov 2026 19:06:00 GMT</pubDate>
       <description>Learn about the AI technology of Autofill in Business Central, considerations, details about how AI is used, tested, evaluated, and limitations.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Analyzing Marketplace Submission Validation Telemetry - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-appsource-submission-validation-trace</link>
-      <guid isPermaLink="false">65e876d437b2f540630c31b3edae5e87b838ef30</guid>
-      <pubDate>Wed, 25 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Analyze Business Central Marketplace submission validation telemetry to track validation stages, identify diagnostics, and investigate publication failures.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Business Central AI Resources for Copilot Development - Business Central</title>
@@ -601,14 +633,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>What's New or Changed in Business Central 2025 Release Wave 1 Update 26.0 - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-26-0</link>
-      <guid isPermaLink="false">d29bad52a0230d0fdf280e2a9f4f3e0a6670e560</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Get an overview of new and changed capabilities in the 26.0 update of Business Central online, which is part of 2025 release wave 1.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Resources for partners - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
       <guid isPermaLink="false">c8ad4cfd8408e4f003263c7de0ba7b522c7551bf</guid>
@@ -662,22 +686,6 @@
       <guid isPermaLink="false">83e1428718b241bfbab209a7a5440f934016d5f7</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Connect Business Central online or on-premises environments to Azure Application Insights to collect telemetry and troubleshoot issues.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central Cloud Migration Setup Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-setup-overview</link>
-      <guid isPermaLink="false">7fbd2cc8de523bc4a1dff7dcc95f58d2e1898b26</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Learn what happens when you set up cloud migration from on-premises to Business Central online, including the data pipeline and connection process.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Analyze Incoming Web Service Telemetry - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-webservices-trace</link>
-      <guid isPermaLink="false">7a8d62777c7f20ed7527cdb127f76dc572df1ba0</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Analyze incoming Business Central web service telemetry to identify callers, investigate failed requests, and troubleshoot endpoint performance.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -806,14 +814,6 @@
       <guid isPermaLink="false">166b6a9272a596448e4a004c50d0dd3cf119197b</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>This article provides recommendations to help you define your cloud migration strategy and get environments and users ready for cloud migration.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Troubleshooting Cloud Migration - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-troubleshooting</link>
-      <guid isPermaLink="false">0bf0f8d509ee70f2dc04b97bfa6a5833ec660374</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to troubleshoot problems that you might experience with the cloud migration to Business Central online from on-premises.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
