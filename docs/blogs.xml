@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 20:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:32:51 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next</title>
+      <link>https://www.abccgroup.com/post/quickbooks-enterprise-alternatives-8-signs-you-ve-outgrown-it-and-the-erp-options-that-come-next</link>
+      <guid isPermaLink="false">537e3d15acaf65003391cbedeb2e00265f5245cf</guid>
+      <pubDate>Wed, 02 Dec 2026 20:32:51 GMT</pubDate>
+      <description>Key Takeaways: QuickBooks Enterprise Alternatives Outgrowing QuickBooks is about complexity, not company size. Multiple entities, multiple warehouses and spreadsheet-based reporting are stronger signals than headcount or revenue. Not every company needs to leave Intuit. QuickBooks Online Advanced…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>ERP Readiness Assessment: 20 Questions to Answer Before You Talk to Vendors</title>
       <link>https://www.abccgroup.com/post/erp-readiness-assessment</link>
@@ -719,14 +727,6 @@
       <pubDate>Thu, 12 Nov 2026 06:59:17 GMT</pubDate>
       <description>When Microsoft announced bundles of Business Central with Microsoft 365 Copilot Business at Directions EMEA, the headline numbers were easy to remember: $95 per user per month with Essentials, $125 with Premium, available from January 1, 2027. Those figures answer one question, which is what a seat</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
-    </item>
-    <item>
-      <title>Your CFO Loves It, Your Warehouse Doesn't: 8 Sage Intacct Alternatives Compared</title>
-      <link>https://www.abccgroup.com/post/sage-intacct-alternatives-compared</link>
-      <guid isPermaLink="false">82b169953d1e6c29c187e8bfecc67062007a6dea</guid>
-      <pubDate>Wed, 11 Nov 2026 20:28:46 GMT</pubDate>
-      <description>Sage Intacct Alternatives Snapshot Why teams leave: Sage Intacct alternatives usually come up when operations outgrow a finance-first system, especially once inventory and production enter the picture. The shortlist: Business Central leads for Microsoft 365 companies, while NetSuite suits…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
   </channel>
 </rss>
