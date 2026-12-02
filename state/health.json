@@ -477,12 +477,11 @@
   "site": "https://learnbeyondbc.com"
  },
  "https://lubenheimer.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-02T09:52:28Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-02T09:52:28Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-02",
   "name": "Lubenheimer",
   "newest_item": "2026-11-10",
@@ -509,12 +508,11 @@
   "site": "https://maique00.wixsite.com/blog/blog"
  },
  "https://mariolongo.com/index.php/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-02T09:52:28Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-02T09:52:28Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-02",
   "name": "ML blog",
   "newest_item": "2026-02-25",
