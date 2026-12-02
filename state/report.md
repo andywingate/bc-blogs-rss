@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 132 sources in 12.5s.
+Fetched 132 sources in 6.5s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 92 | 123/125 |
+| blogs | 92 | 122/125 |
 | learn | 183 | 2/2 |
 | github | 30 | 6/6 |
 
@@ -13,6 +13,7 @@ Fetched 132 sources in 12.5s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 50 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 15 | HTTP 403 | 2026-12-02 |
+| [Katson.com](https://katson.com/feed/) | 1 | not a feed (SAXParseException) | 2026-12-02 |
+| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 1 | not a feed (SAXParseException) | 2026-12-02 |
 
 1 source(s) auto-skipped this run (retry every 24h).
