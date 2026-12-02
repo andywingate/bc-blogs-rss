@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 13:37:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:01:15 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ERP Readiness Assessment: 20 Questions to Answer Before You Talk to Vendors</title>
+      <link>https://www.abccgroup.com/post/erp-readiness-assessment</link>
+      <guid isPermaLink="false">a92422806844c0a9f21b65342551a78a98330b28</guid>
+      <pubDate>Wed, 02 Dec 2026 20:01:15 GMT</pubDate>
+      <description>Key Takeaways: ERP Readiness Assessment Readiness is decided before the first demo. Most ERP budget and schedule problems trace back to decisions made during selection, not to the software itself. Score yourself across five areas. Business case, processes, data, people, and budget and timeline.…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>Autofill - Auto paste in Business Central online update 29</title>
       <link>https://www.youtube.com/watch?v=7SezOKelI7k</link>
