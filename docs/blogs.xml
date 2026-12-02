@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 03:27:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>#HumpDayHacks: Stop Hardcoding Object IDs in Business Central AL Code</title>
+      <link>https://bcdevnotebook.com/2026/12/02/humpdayhacks-stop-hardcoding-object-ids-in-business-central-al-code/</link>
+      <guid isPermaLink="false">7d6ee6b89bebb078af3a3bc1df62a1e3cbf660a4</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <description>When I started this blog, I wanted to create a reference for new developers learning the basics of AL development. But I’ll be honest: even experienced developers (and AI) can make mistakes or miss best practices. Over the past month, one of the projects I manage has gone through a complete app…</description>
+      <source url="https://bcdevnotebook.com/feed/">BC Development Notebook</source>
+    </item>
     <item>
       <title>Business Central Connector or MCP Server? Choose the Tool Before Building the Agent</title>
       <link>https://www.linkedin.com/pulse/business-central-connector-mcp-server-choose-tool-before-saallvi-thkvf</link>
