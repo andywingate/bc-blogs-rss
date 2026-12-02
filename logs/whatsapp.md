@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 154 of 154 (154 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 156 of 156 (156 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-02 13:39 | live | blogs | D365 Business Central | ✅ sent | [Autofill - Auto paste in Business Central online update 29](https://www.youtube.com/watch?v=7SezOKelI7k) | [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | `7c3fac76-79ad-4852-998f-b4afd84b51d1` |
+| 2026-12-02 13:38 | live | blogs | D365 Business Central | ✅ sent | [Edit data with Copilot - an Early Access Preview for partners](https://www.youtube.com/watch?v=RtG0l-4zlCI) | [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | `40ba5df7-f72b-4b11-844f-c2afeca413c1` |
 | 2026-12-02 13:02 | live | blogs | D365 Business Central | ✅ sent | [#HumpDayHacks: Stop Hardcoding Object IDs in Business Central AL Code](https://bcdevnotebook.com/2026/12/02/humpdayhacks-stop-hardcoding-object-ids-in-business-central-al-code/) | [BC Development Notebook](https://bcdevnotebook.com/feed/) | `33ef5c51-8441-4e4c-8609-311cbc83e996` |
 | 2026-12-02 12:27 | live | learn | MS Learn Updates | ✅ sent | [RecordRef.FieldExist(Integer) Method - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-method) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d7ffa92a-01ee-408a-9354-981591b41f47` |
 | 2026-12-02 09:22 | live | github | Recent Commits | ✅ sent | [Bump the external-dependencies group across 3 directories with 4 upda…](https://github.com/microsoft/AL-Go/commit/a9095c9ef4bb2dd52ca25ad06d3b0317fedf199e) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `bbe0f623-dc61-4b12-93fc-7c7660cc8188` |

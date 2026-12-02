@@ -6,8 +6,24 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:37:58 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Autofill - Auto paste in Business Central online update 29</title>
+      <link>https://www.youtube.com/watch?v=7SezOKelI7k</link>
+      <guid isPermaLink="false">154b7f458f4a211518ed5b75d977bb59d8cdc28d</guid>
+      <pubDate>Wed, 02 Dec 2026 13:37:58 GMT</pubDate>
+      <description>Have you ever found yourself frustrated by the tedious task of filling out forms, wishing you could just pull the information directly from an email, document, or note you already have? See how the new Autofill - Auto paste feature available in Business Central online from update 29 can help you…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA">Microsoft Dynamics 365 Business Central</source>
+    </item>
+    <item>
+      <title>Edit data with Copilot - an Early Access Preview for partners</title>
+      <link>https://www.youtube.com/watch?v=RtG0l-4zlCI</link>
+      <guid isPermaLink="false">f6b7f94944c9779d8765c78d8e1179ee123c1188</guid>
+      <pubDate>Wed, 02 Dec 2026 13:34:12 GMT</pubDate>
+      <description>Building upon the new Copilot in Business Central, we're excited to introduce you to Edit with Copilot, available now to partners only, as an Early Access Preview. This exciting new toolset allows Copilot to create, edit, and delete records, run actions, and reason over the BC UI similar to how…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA">Microsoft Dynamics 365 Business Central</source>
+    </item>
     <item>
       <title>#HumpDayHacks: Stop Hardcoding Object IDs in Business Central AL Code</title>
       <link>https://bcdevnotebook.com/2026/12/02/humpdayhacks-stop-hardcoding-object-ids-in-business-central-al-code/</link>
