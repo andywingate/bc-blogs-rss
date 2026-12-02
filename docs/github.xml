@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 22:25:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:39:04 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Merge pull request #8385 from microsoft/al-home-models</title>
+      <link>https://github.com/microsoft/AL/commit/5584b0e9b3f453651aa084b50132f25cd2ea2515</link>
+      <guid isPermaLink="false">b1755bf000b1a6a6ec18b93e039895cf987166b6</guid>
+      <pubDate>Wed, 02 Dec 2026 08:39:04 GMT</pubDate>
+      <description>Merge pull request #8385 from microsoft/al-home-models Models roll-out</description>
+      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
+    </item>
     <item>
       <title>Bump @github/copilot from 1.0.112 to 1.0.114 in /Actions (#2481)</title>
       <link>https://github.com/microsoft/AL-Go/commit/ce8db32c90acfae57b5c8e8764ec615c6e0fad71</link>
@@ -23,6 +31,38 @@
       <pubDate>Tue, 01 Dec 2026 16:23:08 GMT</pubDate>
       <description>De-duplicate library app dependencies when delivering app source apps. (#2465) ### ❔What, Why &amp; How If an app A has a dependency to X with version 1.1 and app B has a dependency to A and to X with version 1.2, then the dependencies zip will include X twice. X should be de-duplicated such that only…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Update News.md</title>
+      <link>https://github.com/microsoft/AL/commit/8b0a4a387c00a5cdc7dec4603cf0b6c3410f744f</link>
+      <guid isPermaLink="false">ac9c34e18465d262fae0750625cb8291f60c51de</guid>
+      <pubDate>Tue, 01 Dec 2026 11:59:55 GMT</pubDate>
+      <description>Update News.md</description>
+      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
+    </item>
+    <item>
+      <title>Update News.md</title>
+      <link>https://github.com/microsoft/AL/commit/85df745eb57c6d6fa32fcebe4feddf9e6208d9a7</link>
+      <guid isPermaLink="false">e2e36301815fe612f9426b4620b41c415c26158a</guid>
+      <pubDate>Tue, 01 Dec 2026 11:41:20 GMT</pubDate>
+      <description>Update News.md</description>
+      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
+    </item>
+    <item>
+      <title>Update News.md</title>
+      <link>https://github.com/microsoft/AL/commit/9b999b482bbc3aa7ca51b5fd66581c644c70c120</link>
+      <guid isPermaLink="false">95bd8f6caeea339f94aeae84333f377aeeeceed5</guid>
+      <pubDate>Tue, 01 Dec 2026 11:39:40 GMT</pubDate>
+      <description>Update News.md</description>
+      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
+    </item>
+    <item>
+      <title>Update News.md</title>
+      <link>https://github.com/microsoft/AL/commit/4c04d2a647f9b6baa14b58682f06390caba93b09</link>
+      <guid isPermaLink="false">c0e7ced56f84752cf70d2302ee6837238b36216a</guid>
+      <pubDate>Tue, 01 Dec 2026 11:38:55 GMT</pubDate>
+      <description>Update News.md</description>
+      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
     </item>
     <item>
       <title>Refactor review fixtures into article-local registrations (#292)</title>

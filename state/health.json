@@ -335,7 +335,7 @@
   "last_status": "ok",
   "last_success": "2026-12-02",
   "name": "Recent Commits to AL:master",
-  "newest_item": "2026-10-19",
+  "newest_item": "2026-12-02",
   "site": "https://github.com/microsoft/AL/commits/master"
  },
  "https://github.com/microsoft/ALAppExtensions/commits/main.atom": {
@@ -393,11 +393,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 10,
+  "consecutive_failures": 11,
   "item_count": 20,
-  "last_attempt": "2026-12-02T08:25:19Z",
+  "last_attempt": "2026-12-02T08:48:23Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-02T08:25:19Z",
+  "last_error_at": "2026-12-02T08:48:23Z",
   "last_status": "403",
   "last_success": "2026-12-02",
   "name": "JAVIER ARMESTO",
@@ -438,12 +438,11 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-02T08:25:19Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-02T08:25:19Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-02",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",

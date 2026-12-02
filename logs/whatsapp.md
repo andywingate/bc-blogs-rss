@@ -1,9 +1,14 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 146 of 146 (146 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 151 of 151 (151 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-02 08:48 | live | github | Recent Commits | ✅ sent | [Merge pull request #8385 from microsoft/al-home-models](https://github.com/microsoft/AL/commit/5584b0e9b3f453651aa084b50132f25cd2ea2515) | [Recent Commits to AL:master](https://github.com/microsoft/AL/commits/master.atom) | `4d52bb17-173f-41a5-82f8-12074bff1113` |
+| 2026-12-02 08:48 | live | github | Recent Commits | ✅ sent | [Update News.md](https://github.com/microsoft/AL/commit/8b0a4a387c00a5cdc7dec4603cf0b6c3410f744f) | [Recent Commits to AL:master](https://github.com/microsoft/AL/commits/master.atom) | `b231fcf7-10ff-4cee-8470-247cb26aa3e4` |
+| 2026-12-02 08:48 | live | github | Recent Commits | ✅ sent | [Update News.md](https://github.com/microsoft/AL/commit/85df745eb57c6d6fa32fcebe4feddf9e6208d9a7) | [Recent Commits to AL:master](https://github.com/microsoft/AL/commits/master.atom) | `7ea18247-492b-4657-ac36-3b852f7fd781` |
+| 2026-12-02 08:48 | live | github | Recent Commits | ✅ sent | [Update News.md](https://github.com/microsoft/AL/commit/9b999b482bbc3aa7ca51b5fd66581c644c70c120) | [Recent Commits to AL:master](https://github.com/microsoft/AL/commits/master.atom) | `cb56c8fc-170c-4a9c-8c1b-e1b0acdd6da4` |
+| 2026-12-02 08:48 | live | github | Recent Commits | ✅ sent | [Update News.md](https://github.com/microsoft/AL/commit/4c04d2a647f9b6baa14b58682f06390caba93b09) | [Recent Commits to AL:master](https://github.com/microsoft/AL/commits/master.atom) | `56d7048e-d492-4279-9484-4c2161f9a419` |
 | 2026-12-02 03:47 | live | blogs | D365 Business Central | ✅ sent | [Business Central Connector or MCP Server? Choose the Tool Before Building the Agent](https://www.linkedin.com/pulse/business-central-connector-mcp-server-choose-tool-before-saallvi-thkvf) | [BC AI HUB \| LinkedIn](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `f7bcab3f-4549-4aef-afc0-e7688b35430b` |
 | 2026-12-02 01:52 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](https://yzhums.com/77717/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `e6b73031-c0b4-4c25-b21b-2fbbf46255b7` |
 | 2026-12-01 22:53 | live | blogs | D365 Business Central | ✅ sent | [Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365](https://www.youtube.com/shorts/7Nd2cCUHfOs) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `d565bc47-a1dc-4b83-9407-aaf9893b126a` |
