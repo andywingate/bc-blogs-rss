@@ -113,6 +113,14 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>RecordRef.FieldExist(Integer) Method - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-method</link>
+      <guid isPermaLink="false">8f57c7dd6652be9cdc7c71cb26cd90160d7eda9c</guid>
+      <pubDate>Tue, 01 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Determines if the field that has the number FieldNo exists in the table that is referred to by the RecordRef.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Upgrading Marketplace Apps in Production - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-upgrade-appsource-app-in-prod</link>
       <guid isPermaLink="false">87604b2c90247c10a9b98bb510c679403a64d64e</guid>
@@ -702,14 +710,6 @@
       <guid isPermaLink="false">63efb72c3e6a9d51798c9238684e44470f5a08dc</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Get an overview of new and changed capabilities in the 28.0 update of Business Central online, which is part of 2026 release wave 1.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Cloud Migration Data Replication Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-data-replication</link>
-      <guid isPermaLink="false">5f6b2dfd12bd5b8403b2a72bf44c636317b76575</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Learn how cloud migration data replication moves on-premises data to Business Central online, initializes companies, and handles subsequent replication runs.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
