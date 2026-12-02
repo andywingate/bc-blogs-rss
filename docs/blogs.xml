@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 22:48:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:43:37 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)</title>
+      <link>https://yzhums.com/77717/</link>
+      <guid isPermaLink="false">608fbbd0a863d76ead8f7601f339bc807277c78d</guid>
+      <pubDate>Wed, 02 Dec 2026 01:43:37 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another simple but useful setting in Business Central, how to change the logo position on sales documents (Logo Position on Documents).As you know, we can set up the company logo on the Company Information page. And the logo can be displayed on various…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365</title>
       <link>https://www.youtube.com/shorts/7Nd2cCUHfOs</link>
@@ -631,14 +639,6 @@
       <pubDate>Fri, 13 Nov 2026 09:41:21 GMT</pubDate>
       <description>Want to embed your Power BI reports into Business Central, but you're not a developer? No problem—this session is for you! Whether you're using the new out-of-the-box Power BI app or creating your own custom reports, we’ll walk you through everything you need to know. You’ll learn how to deploy…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
-    </item>
-    <item>
-      <title>Business Central 2026 release wave 2 (BC29.1): Use batch totals for payment journals</title>
-      <link>https://yzhums.com/77363/</link>
-      <guid isPermaLink="false">81e14e269c4ef6349533486e65c368a3e2491716</guid>
-      <pubDate>Fri, 13 Nov 2026 01:13:19 GMT</pubDate>
-      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.1) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (November, 2026).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>What Is Holding Your Microsoft Dynamics 365 Business Central Back?</title>

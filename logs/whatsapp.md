@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 144 of 144 (144 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 145 of 145 (145 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-02 01:52 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)](https://yzhums.com/77717/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `e6b73031-c0b4-4c25-b21b-2fbbf46255b7` |
 | 2026-12-01 22:53 | live | blogs | D365 Business Central | ✅ sent | [Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365](https://www.youtube.com/shorts/7Nd2cCUHfOs) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `d565bc47-a1dc-4b83-9407-aaf9893b126a` |
 | 2026-12-01 22:32 | live | github | Recent Commits | ✅ sent | [Bump @github/copilot from 1.0.112 to 1.0.114 in /Actions (#2481)](https://github.com/microsoft/AL-Go/commit/ce8db32c90acfae57b5c8e8764ec615c6e0fad71) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `a35a57b5-76b1-4d6a-9108-4a6e727442c3` |
 | 2026-12-01 19:17 | live | learn | MS Learn Updates | ✅ sent | [Autofill fields with Copilot (preview) - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `0517f7f9-389c-45d5-9230-da5e5eda8f5f` |
