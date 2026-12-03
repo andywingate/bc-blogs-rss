@@ -752,13 +752,5 @@
       <description>Copy the Applications folder from a Business Central Docker container to your local PC.</description>
       <source url="https://thatnavguy.com/feed/">That NAV Guy</source>
     </item>
-    <item>
-      <title>About Online Upgrades to Dynamics 365 Business Central 2026 Wave 2 (v29)</title>
-      <link>https://duiliotacconi.com/2026/11/12/about-online-upgrades-to-dynamics-365-business-central-2026-wave-2-v29/</link>
-      <guid isPermaLink="false">ef6ae1b0cfc137008ce743e58d1a2fa72ad2bc12</guid>
-      <pubDate>Thu, 12 Nov 2026 17:06:49 GMT</pubDate>
-      <description>Directions EMEA 2026 in Paris was a blast. Chapeau to the organizers. Such beastie is hard to make it happens and satisfy 3.5K attendees. I have learned a new term: “Loopify”. Fun and so real at the same time. But heart throbbed most when I made all the same step as John Wick in Montmartre...…</description>
-      <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
-    </item>
   </channel>
 </rss>
