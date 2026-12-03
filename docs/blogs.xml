@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 08:19:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:19:58 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)</title>
+      <link>https://thinkaboutit.be/2026/12/quick-tip-edit-layout-can-fail-for-standard-word-layouts-in-business-central-29-unsupportedexternalcontentfields/</link>
+      <guid isPermaLink="false">c3e2a9952618c1d342b899a6cd4082d4ecaa5599</guid>
+      <pubDate>Thu, 03 Dec 2026 09:19:58 GMT</pubDate>
+      <description>A few days ago during a training I wanted to show how to edit a Word layout. On the Report Layouts page, I selected a standard Word layout for Standard Sales – Invoice (report 1306) and chose Edit Layout. Business Central showed this error before Word opened: Errors were detected in the Word…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
     <item>
       <title>Copilot Quota and AI consumption in Business Central.</title>
       <link>https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/</link>
