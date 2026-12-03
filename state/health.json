@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 20,
-  "last_attempt": "2026-12-03T17:49:54Z",
+  "last_attempt": "2026-12-03T17:59:09Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-03T17:49:54Z",
+  "last_error_at": "2026-12-03T17:59:09Z",
   "last_status": "403",
   "last_success": "2026-12-03",
   "name": "JAVIER ARMESTO",
@@ -442,11 +442,12 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-03T17:59:09Z",
   "last_error": "HTTP 502",
-  "last_error_at": "2026-12-03T17:34:41Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-03T17:59:09Z",
+  "last_status": "502",
   "last_success": "2026-12-03",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",
@@ -1159,9 +1160,12 @@
   "site": "https://tharangac.com/"
  },
  "https://www.thedynamicsmindset.com/mindset-blog?format=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
-  "last_status": "ok",
+  "last_attempt": "2026-12-03T17:59:09Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.thedynamicsmindset.com', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-03T17:59:09Z",
+  "last_status": "error",
   "last_success": "2026-12-03",
   "name": "The Dynamics Mindset",
   "newest_item": "2026-11-08",
