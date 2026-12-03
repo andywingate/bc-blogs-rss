@@ -6,16 +6,8 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 21:53:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:52:29 GMT</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>What an ERP Implementation Consultant Actually Does, Phase by Phase</title>
-      <link>https://www.abccgroup.com/post/what-an-erp-implementation-consultant-actually-does-phase-by-phase</link>
-      <guid isPermaLink="false">56328ae11fd96515736803f95c7cbbd8468aebea</guid>
-      <pubDate>Thu, 03 Dec 2026 21:53:03 GMT</pubDate>
-      <description>Key Takeaways: ERP Implementation Consultant An ERP implementation consultant is a translator, not just a configurator. The core job is turning how your business works into how the software is set up, then proving it works before go-live. The work runs in phases, each with deliverables you can…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
     <item>
       <title>Should You Build Your Finance System With AI?</title>
       <link>https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central</link>
@@ -73,22 +65,6 @@
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
     </item>
     <item>
-      <title>QuickBooks Enterprise Alternatives: 8 Signs You've Outgrown It and the ERP Options That Come Next</title>
-      <link>https://www.abccgroup.com/post/quickbooks-enterprise-alternatives-8-signs-you-ve-outgrown-it-and-the-erp-options-that-come-next</link>
-      <guid isPermaLink="false">537e3d15acaf65003391cbedeb2e00265f5245cf</guid>
-      <pubDate>Wed, 02 Dec 2026 20:32:51 GMT</pubDate>
-      <description>Key Takeaways: QuickBooks Enterprise Alternatives Outgrowing QuickBooks is about complexity, not company size. Multiple entities, multiple warehouses and spreadsheet-based reporting are stronger signals than headcount or revenue. Not every company needs to leave Intuit. QuickBooks Online Advanced…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>ERP Readiness Assessment: 20 Questions to Answer Before You Talk to Vendors</title>
-      <link>https://www.abccgroup.com/post/erp-readiness-assessment</link>
-      <guid isPermaLink="false">a92422806844c0a9f21b65342551a78a98330b28</guid>
-      <pubDate>Wed, 02 Dec 2026 20:01:15 GMT</pubDate>
-      <description>Key Takeaways: ERP Readiness Assessment Readiness is decided before the first demo. Most ERP budget and schedule problems trace back to decisions made during selection, not to the software itself. Score yourself across five areas. Business case, processes, data, people, and budget and timeline.…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
       <title>Autofill - Auto paste in Business Central online update 29</title>
       <link>https://www.youtube.com/watch?v=7SezOKelI7k</link>
       <guid isPermaLink="false">154b7f458f4a211518ed5b75d977bb59d8cdc28d</guid>
@@ -137,22 +113,6 @@
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
     </item>
     <item>
-      <title>Hiring a Dynamics 365 Consultant? 7 Red Flags Hiding in Plain Sight</title>
-      <link>https://www.abccgroup.com/post/dynamics-365-consultant</link>
-      <guid isPermaLink="false">fc7a3d8783dcd6eda923cc6ca7648ac253c64ce0</guid>
-      <pubDate>Tue, 01 Dec 2026 16:57:02 GMT</pubDate>
-      <description>Dynamics 365 Consultant Snapshot What a Dynamics 365 consultant does: They translate how your business runs into a working Microsoft system, covering discovery, configuration, data migration, training, and support after launch. Most projects call on four roles: a functional consultant, a…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>Business Central ERP Services, Unpacked: 7 Things Your Partner Should Deliver</title>
-      <link>https://www.abccgroup.com/post/business-central-erp-services</link>
-      <guid isPermaLink="false">43e9f41193fe5ef6ae7d8eca23ab3c8aa8a88d14</guid>
-      <pubDate>Tue, 01 Dec 2026 15:33:47 GMT</pubDate>
-      <description>You picked a new ERP because you wanted fewer spreadsheets and cleaner books. Then the change orders started showing up. If that sounds familiar, you're in good company. In our experience, most Microsoft Dynamics 365 Business Central projects that stall do so long after the license is signed,…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
       <title>Default Interface Methods in AL 18.0</title>
       <link>https://ssosic.com/development/default-interface-methods-in-al-18-0/</link>
       <guid isPermaLink="false">efb2be609e0075ad28a86f33264cbcdb6f6023d4</guid>
@@ -175,14 +135,6 @@
       <pubDate>Tue, 01 Dec 2026 00:56:12 GMT</pubDate>
       <description>Hi, Readers.Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center.As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
-    <item>
-      <title>Read the Byline: 7 Ways to Vet a Dynamics 365 Implementation Partner in 2026</title>
-      <link>https://www.abccgroup.com/post/dynamics-365-implementation-partner</link>
-      <guid isPermaLink="false">d621e695a462678643c3b7b5454099463784c89a</guid>
-      <pubDate>Mon, 30 Nov 2026 20:30:36 GMT</pubDate>
-      <description>Dynamics 365 Implementation Partner Snapshot Most "best partner" lists are written by partners. Read the byline before you trust the ranking. Run the Handoff Test. The firm selling your project should be able to name the people who will build it. Check 2026 credentials. Microsoft retired Gold…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
       <title>Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)</title>
@@ -273,14 +225,6 @@
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
     </item>
     <item>
-      <title>Microsoft Business Central Pricing and Implementation Cost: 12 Costs Behind $80 a User</title>
-      <link>https://www.abccgroup.com/post/microsoft-business-central-pricing-1</link>
-      <guid isPermaLink="false">7ec263ccc357222548f49cd892c1f0b415b29ae7</guid>
-      <pubDate>Thu, 26 Nov 2026 16:23:15 GMT</pubDate>
-      <description>Key Takeaways: Microsoft Business Central Pricing License prices and the renewal catch. Microsoft raised Business Central prices on November 1, 2025, for the first time in over five years, and many existing customers only feel it at renewal. Your license mix. Moving light users to $8 Team Members…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
       <title>Dynamics 365 Business Central, Power BI and Microsoft Fabric: The Next Generation of ERP Reporting</title>
       <link>https://dara365.blogspot.com/2026/11/dynamics-365-business-central-power-bi.html</link>
       <guid isPermaLink="false">25c008b00def39f1d8ef43ed53842124674f2a95</guid>
@@ -303,14 +247,6 @@
       <pubDate>Thu, 26 Nov 2026 03:56:33 GMT</pubDate>
       <description>A developer fixes a compiler error and runs the build again. The extension compiles.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
-    </item>
-    <item>
-      <title>Business Central Licensing: 7 Traps Hiding in Your Microsoft Invoice</title>
-      <link>https://www.abccgroup.com/post/business-central-licensing</link>
-      <guid isPermaLink="false">050c313bc004db47669cb792317c4453ee3c1e02</guid>
-      <pubDate>Wed, 25 Nov 2026 15:49:05 GMT</pubDate>
-      <description>Business Central Licensing Snapshot The 2026 price roster: Essentials is $80, Premium is $110, Team Members is $8, and Device is $45 per month on an annual term. The one-tier rule: every full user in one Business Central environment must sit on the same tier, Essentials or Premium. The compliance…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
       <title>20261123 - GitHub for Azure DevOps users</title>
@@ -353,14 +289,6 @@
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
-      <title>Dynamics 365 Sales Pricing: Why the Cheapest Seat Can Cost You the Most</title>
-      <link>https://www.abccgroup.com/post/dynamics-365-sales-pricing</link>
-      <guid isPermaLink="false">8a3bb680e2898ec3af5acd66223ba8bf03379f29</guid>
-      <pubDate>Tue, 24 Nov 2026 21:47:42 GMT</pubDate>
-      <description>Dynamics 365 Sales Pricing Snapshot Dynamics 365 Sales pricing starts at $65 per user per month, but licensing rules can raise your real cost well above the sticker price. Sales Professional can't share an environment with Enterprise or Premium, so a cheap start can force a costly upgrade later.…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
       <title>Webhooks, Business Events, or Polling? Reliable Change Detection for Business Central Integrations</title>
       <link>https://oussamasabbouh.com/2026/11/24/webhooks-business-events-or-polling-reliable-change-detection-for-business-central-integrations/</link>
       <guid isPermaLink="false">2fb051fbc0b310ce36381b68d1a26e7a4d93b5dc</guid>
@@ -383,30 +311,6 @@
       <pubDate>Tue, 24 Nov 2026 01:26:23 GMT</pubDate>
       <description>Hi, Readers.Today I would like to share a new feature in Business Central that makes it much easier to view all available APIs in the current environment.A few years ago, I shared a simple way to view the list of all APIs in Business Central using the Page Metadata virtual table. More details:…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
-    <item>
-      <title>ERP Implementation Cost, X-Rayed: What Your Quote Leaves Out</title>
-      <link>https://www.abccgroup.com/post/erp-implementation-cost</link>
-      <guid isPermaLink="false">bf9de8b39bf4d0331ece986eb830b0a3a6d837b5</guid>
-      <pubDate>Mon, 23 Nov 2026 21:49:28 GMT</pubDate>
-      <description>ERP Implementation Cost Snapshot The real range: Using the industry's 1 to 3 times license rule, most Business Central projects for small and midsize companies land between roughly $10K and $200K. What's in a quote: Consulting hours drive the bill. In our 25-user example, the subscription is only…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>Second Opinion: Healthcare ERP Vendors Sorted by Who They Serve</title>
-      <link>https://www.abccgroup.com/post/healthcare-erp-vendors</link>
-      <guid isPermaLink="false">c50a04ae3192783fd340c9c6fe3746d39100b898</guid>
-      <pubDate>Mon, 23 Nov 2026 20:37:00 GMT</pubDate>
-      <description>Healthcare ERP Vendors Snapshot ERP and EHR do different jobs. Your EHR holds the clinical record. Your ERP holds the business record. Healthcare ERP vendors live in the second category. Fit depends on your size and shape. A 40-location clinic network and a 900-bed health system need different…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>ERP Implementation Failure Rarely Starts at Go-Live: 11 Quiet Warning Signs</title>
-      <link>https://www.abccgroup.com/post/erp-implementation-failure</link>
-      <guid isPermaLink="false">3e5f7de9eeb39418e32c6a2d2e0c869e6a5e420d</guid>
-      <pubDate>Mon, 23 Nov 2026 19:44:53 GMT</pubDate>
-      <description>ERP Implementation Failure Snapshot ERP implementation failure is a slow build. Most projects show warning signs months before anyone uses the word "failure." The statistics disagree because definitions disagree. Failure rates range from about 1 in 5 to over 70%, depending on how "failure" gets…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
       <title>Keith Atherton - AI in Power Apps, but also the impact of AI on Power Apps</title>
@@ -513,22 +417,6 @@
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
-      <title>GP to Business Central Migration Checklist: 9 Phases From Planning to Go-Live</title>
-      <link>https://www.abccgroup.com/post/gp-to-business-central-migration-checklist</link>
-      <guid isPermaLink="false">bf57b7542bf461c9236b8dfe4bd5caa0a087b2a0</guid>
-      <pubDate>Thu, 19 Nov 2026 20:30:44 GMT</pubDate>
-      <description>Key Takeaways: GP to Business Central Migration Checklist Most of the work happens before data moves. Discovery, licensing, data cleanup and history decisions decide whether the migration goes smoothly. Microsoft's tool moves the data; your team proves it's right. The cloud migration tool handles…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>Dynamics GP End of Support: What It Means and When to Move</title>
-      <link>https://www.abccgroup.com/post/dynamics-gp-end-of-support</link>
-      <guid isPermaLink="false">090f656b2b41e90f7fb6c55b53361c9ab4e87c75</guid>
-      <pubDate>Thu, 19 Nov 2026 20:04:42 GMT</pubDate>
-      <description>Key Takeaways: Dynamics GP End of Support Two dates matter. Microsoft ends product enhancements, regulatory and tax updates and technical support on December 31, 2029. Security patches end on April 30, 2031. GP won't stop working overnight. The risk builds gradually: no tax updates, no bug fixes,…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
       <title>D365 Business Central Smarter Cookie: Hand in the Cookie Jar? Track Expense Claims with No Agent</title>
       <link>https://www.youtube.com/watch?v=QejaRsEUrfY</link>
       <guid isPermaLink="false">8f7244f99103897e4684c2688dc7251c20abb7c0</guid>
@@ -543,22 +431,6 @@
       <pubDate>Thu, 19 Nov 2026 01:37:34 GMT</pubDate>
       <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to hide the header and footer on a Worksheet page to show more content.A Worksheet page lets users view and manage entries in tabular or matrix form. Use it when custom filters or default field values provide…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
-    <item>
-      <title>GP to BC Migration Data: What Moves to Business Central (and What Doesn't)</title>
-      <link>https://www.abccgroup.com/post/gp-to-bc-migration-data</link>
-      <guid isPermaLink="false">6ed3e1bd71647846b569866f743bbca3c0b1780c</guid>
-      <pubDate>Wed, 18 Nov 2026 20:30:03 GMT</pubDate>
-      <description>Key Takeaways: GP to BC Migration Data Most of your day-one data moves automatically. Microsoft's cloud migration tool brings over setup, master records, open receivables and payables, open purchase orders, inventory quantities and unreconciled bank transactions. History moves as summaries, not…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
-    </item>
-    <item>
-      <title>GP to BC Migration Cost: How Much Does a Move to Business Central Really Cost?</title>
-      <link>https://www.abccgroup.com/post/gp-to-bc-migration-cost</link>
-      <guid isPermaLink="false">b4aef5496932b903c3a99748044d1225bc664b8d</guid>
-      <pubDate>Wed, 18 Nov 2026 19:36:47 GMT</pubDate>
-      <description>Key Takeaways: GP to BC Migration Cost Your cost has three parts. Business Central subscriptions, one-time implementation and data migration, and ongoing support. Implementation is usually the biggest number in year one. Licensing is published and predictable. Microsoft lists Business Central at…</description>
-      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
     </item>
     <item>
       <title>D365 Business Central Smarter Cookie: The Full Recipe for Expenses. Who Needs AI?</title>
