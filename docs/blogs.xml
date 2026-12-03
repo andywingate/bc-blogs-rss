@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 12:52:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:53:03 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>What an ERP Implementation Consultant Actually Does, Phase by Phase</title>
+      <link>https://www.abccgroup.com/post/what-an-erp-implementation-consultant-actually-does-phase-by-phase</link>
+      <guid isPermaLink="false">56328ae11fd96515736803f95c7cbbd8468aebea</guid>
+      <pubDate>Thu, 03 Dec 2026 21:53:03 GMT</pubDate>
+      <description>Key Takeaways: ERP Implementation Consultant An ERP implementation consultant is a translator, not just a configurator. The core job is turning how your business works into how the software is set up, then proving it works before go-live. The work runs in phases, each with deliverables you can…</description>
+      <source url="https://www.abccgroup.com/blog-feed.xml">A BC Consulting Group</source>
+    </item>
     <item>
       <title>Should You Build Your Finance System With AI?</title>
       <link>https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central</link>
