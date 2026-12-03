@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 173 of 173 (173 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 174 of 174 (174 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 12:52 | live | blogs | D365 Business Central | ✅ sent | [Should You Build Your Finance System With AI?](https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central) | [Smarter D365 Blog](https://www.smarterd365.com/rss.xml) | `5ff19ad9-6dd2-4fa5-8f99-bbbbc7447489` |
 | 2026-12-03 10:58 | live | blogs | D365 Business Central | ✅ sent | [Auto Paste with Copilot: Fill Business Central Pages Straight from Your Clipboard](https://ssosic.com/ai-claude-and-copilot/auto-paste-with-copilot-fill-business-central-pages-straight-from-your-clipboard/) | [Stefan’s BC Blog](https://ssosic.com/feed/) | `563dbee3-3161-435f-b4b8-870afc938642` |
 | 2026-12-03 09:22 | live | blogs | D365 Business Central | ✅ sent | [Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)](https://thinkaboutit.be/2026/12/quick-tip-edit-layout-can-fail-for-standard-word-layouts-in-business-central-29-unsupportedexternalcontentfields/) | [think about IT](https://thinkaboutit.be/feed/) | `534a1f0e-1f51-4943-816a-8a0a6ac1b44a` |
 | 2026-12-03 08:26 | live | blogs | D365 Business Central | ✅ sent | [Copilot Quota and AI consumption in Business Central.](https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/) | [Stefano Demiliani](https://demiliani.com/feed/) | `23a119f7-ff88-4635-af87-c61c5351a66c` |

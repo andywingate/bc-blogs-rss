@@ -240,13 +240,5 @@
       <description>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457) ### ❔What, Why &amp; How Test discovery in RunTests action fails on PowerShell 5.1 Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit tests) - [x] Update RELEASENOTES.md - [ ] Update documentation (e.g. for new settings…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>knowledge(testing): license-entitlement failures on posted tables in …</title>
-      <link>https://github.com/microsoft/BCQuality/commit/416f1308b6a2b507d0ac29e33b53d321b5d0a170</link>
-      <guid isPermaLink="false">91ed1e4bc5c975c60dcc96a0afeefd8a9d4047d7</guid>
-      <pubDate>Thu, 12 Nov 2026 12:40:33 GMT</pubDate>
-      <description>knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental (#141) * knowledge(testing): license-entitlement failures on posted tables in a SaaS test run are environmental * Correct posted-table license triage and promote testing guidance Retain the…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>

@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:05:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:52:29 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Should You Build Your Finance System With AI?</title>
+      <link>https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central</link>
+      <guid isPermaLink="false">84a85c15b0077f0706c3bf1418c27a3113ef1312</guid>
+      <pubDate>Thu, 03 Dec 2026 12:52:29 GMT</pubDate>
+      <description>Would your auditor sign off your books, if it is AI built? AI can build you a finance system before your coffee goes cold. It will look good too. Five questions tell you whether you should trust it with your books. Grab a brew and read on 👇</description>
+      <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
+    </item>
     <item>
       <title>Auto Paste with Copilot: Fill Business Central Pages Straight from Your Clipboard</title>
       <link>https://ssosic.com/ai-claude-and-copilot/auto-paste-with-copilot-fill-business-central-pages-straight-from-your-clipboard/</link>
