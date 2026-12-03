@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 01:23:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:34:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Financial Reports for Management-Defined Performance Measures: Reconciling Adjusted Operating Profit</title>
+      <link>https://bcforfinance.com/post/business-central-financial-reports-for-management-defined-performance-measures-reconciling-adjusted-operating-profit-ifrs-18-business-central-series-part-4-of-5</link>
+      <guid isPermaLink="false">5ebf50ca981941fe46300ec8a863443c05890f6c</guid>
+      <pubDate>Thu, 03 Dec 2026 03:34:00 GMT</pubDate>
+      <description>IFRS 18 &amp; Business Central series | Part 4 of 5</description>
+      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
+    </item>
     <item>
       <title>Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)</title>
       <link>https://yzhums.com/77758/</link>
