@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 23:47:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:23:10 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)</title>
+      <link>https://yzhums.com/77758/</link>
+      <guid isPermaLink="false">b6429b3e51883baafff4a416ad7f4009d0e150b4</guid>
+      <pubDate>Thu, 03 Dec 2026 01:23:10 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29) is generally available. More details: General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to talk…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Teams changed how we work</title>
       <link>https://www.youtube.com/shorts/cv3hChrq7sM</link>
@@ -567,14 +575,6 @@
       <pubDate>Tue, 17 Nov 2026 02:30:04 GMT</pubDate>
       <description>A controller is reviewing a fixed asset journal before month-end. The amounts match the supporting worksheet, but one line uses the wrong depreciation book.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BC AI HUB | LinkedIn</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: Enter Company Details quickly using information from Microsoft 365</title>
-      <link>https://yzhums.com/77475/</link>
-      <guid isPermaLink="false">483d15094ac05b641fe10ec995fd7259647f2950</guid>
-      <pubDate>Tue, 17 Nov 2026 01:31:32 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to enter Company Details quickly using information from Microsoft 365.Business Central organizes business entities in companies. For each company, you must fill in some of the basic company details and relevant…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>From an Excel file to Business Central with Copilot, then to a reusable skill</title>
