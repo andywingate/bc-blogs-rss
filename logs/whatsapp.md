@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 170 of 170 (170 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 171 of 171 (171 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 08:26 | live | blogs | D365 Business Central | ✅ sent | [Copilot Quota and AI consumption in Business Central.](https://demiliani.com/2026/12/03/copilot-quota-and-ai-consumption-in-business-central/) | [Stefano Demiliani](https://demiliani.com/feed/) | `23a119f7-ff88-4635-af87-c61c5351a66c` |
 | 2026-12-03 03:48 | live | blogs | D365 Business Central | ✅ sent | [Business Central Financial Reports for Management-Defined Performance Measures: Reconciling Adjusted Operating Profit](https://bcforfinance.com/post/business-central-financial-reports-for-management-defined-performance-measures-reconciling-adjusted-operating-profit-ifrs-18-business-central-series-part-4-of-5) | [Business Central For Finance](https://bcforfinance.com/feed) | `d22cf7e6-5752-431f-a12b-16c66df10377` |
 | 2026-12-03 01:42 | live | blogs | D365 Business Central | ✅ sent | [Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)](https://yzhums.com/77758/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `733de511-bc80-425a-a65e-65b7dbd913ca` |
 | 2026-12-02 23:49 | live | blogs | D365 Business Central | ✅ sent | [Teams changed how we work](https://www.youtube.com/shorts/cv3hChrq7sM) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `47fa0422-dac8-459d-a75c-cc4d3b1181dc` |
