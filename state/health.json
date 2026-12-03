@@ -397,11 +397,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-12-03T19:42:56Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-03T18:55:07Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-03T19:42:56Z",
+  "last_status": "403",
   "last_success": "2026-12-03",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -430,12 +431,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-03T19:30:35Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-03T19:30:35Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-03",
   "name": "Katson.com",
   "newest_item": "2026-07-17",
@@ -1045,12 +1045,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-03T19:30:35Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-03T19:30:35Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-03",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
@@ -1171,9 +1170,12 @@
   "site": "https://www.thedynamicsmindset.com/"
  },
  "https://www.wanamics.fr/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_status": "ok",
+  "last_attempt": "2026-12-03T19:42:56Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.wanamics.fr', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-03T19:42:56Z",
+  "last_status": "error",
   "last_success": "2026-12-03",
   "name": "Wanamics",
   "newest_item": "2026-03-10",
