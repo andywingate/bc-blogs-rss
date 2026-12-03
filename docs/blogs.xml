@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 09:19:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:05:27 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Auto Paste with Copilot: Fill Business Central Pages Straight from Your Clipboard</title>
+      <link>https://ssosic.com/ai-claude-and-copilot/auto-paste-with-copilot-fill-business-central-pages-straight-from-your-clipboard/</link>
+      <guid isPermaLink="false">1703ee5dc3f649e221cd3eafd4ad0231b427d4fe</guid>
+      <pubDate>Thu, 03 Dec 2026 10:05:27 GMT</pubDate>
+      <description>Business Central now has a clipboard button in the page header. Copy text from an email, a PDF or a web page, select Auto paste, and Copilot maps it to the right fields on the card or document. Here is how it works, what it can and cannot fill, and what to watch out for.</description>
+      <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
+    </item>
     <item>
       <title>Quick Tip: Edit Layout can fail for standard Word layouts in Business Central 29 (UnsupportedExternalContentFields)</title>
       <link>https://thinkaboutit.be/2026/12/quick-tip-edit-layout-can-fail-for-standard-word-layouts-in-business-central-29-unsupportedexternalcontentfields/</link>
