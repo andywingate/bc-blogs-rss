@@ -232,13 +232,5 @@
       <description>knowledge(style): SetFilter date operands as replacement values; product name via ProductName (#273) Adds setfilter-date-operands-must-be-replacement-values and use-productname-instead-of-hardcoded-product-name, each with good/bad samples, a worklist cue in al-style-review (ProductName reported as…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/957ea1ea2e286bc966ac24c9f24035dbd30d72ed</link>
-      <guid isPermaLink="false">9e3699d53b1f6289cc92366aa782a6ed13aa0c89</guid>
-      <pubDate>Thu, 12 Nov 2026 16:49:37 GMT</pubDate>
-      <description>Fixing codeunit discovery on PowerShell 5 for RunTests action. (#2457) ### ❔What, Why &amp; How Test discovery in RunTests action fails on PowerShell 5.1 Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit tests) - [x] Update RELEASENOTES.md - [ ] Update documentation (e.g. for new settings…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
