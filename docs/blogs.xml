@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 12:52:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:44:57 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>If you’re looking to get started with Microsoft Copilot, I don’t know where to start</title>
+      <link>https://www.youtube.com/shorts/PXspepyZ7c8</link>
+      <guid isPermaLink="false">3544fcf122e3fa4a1391c22d2ae42ca3939f962f</guid>
+      <pubDate>Thu, 03 Dec 2026 22:44:57 GMT</pubDate>
+      <description>If you’re looking to get started with Microsoft Copilot, I don’t know where to start. I always suggest the basics and check out learned that microsoft.com/copilot #Microsoft #Copilot #PowerPlatformPartner.</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
+    </item>
     <item>
       <title>Should You Build Your Finance System With AI?</title>
       <link>https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central</link>

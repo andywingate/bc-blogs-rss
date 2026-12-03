@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 179 of 179 (179 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 180 of 180 (180 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-03 22:49 | live | blogs | D365 Business Central | ✅ sent | [If you’re looking to get started with Microsoft Copilot, I don’t know where to start](https://www.youtube.com/shorts/PXspepyZ7c8) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `4011d6de-c4a6-45c4-a9f7-1424f7fbfffd` |
 | 2026-12-03 21:58 | live | blogs | D365 Business Central | ✅ sent | [What an ERP Implementation Consultant Actually Does, Phase by Phase](https://www.abccgroup.com/post/what-an-erp-implementation-consultant-actually-does-phase-by-phase) | [A BC Consulting Group](https://www.abccgroup.com/blog-feed.xml) | `50a4586f-24be-499b-9745-f3c2f14f6ac7` |
 | 2026-12-03 13:05 | live | learn | MS Learn Updates | ✅ sent | [Configure Copilot and agent capabilities - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `67636651-6bf7-481d-8290-744ebfcd35fc` |
 | 2026-12-03 13:05 | live | learn | MS Learn Updates | ✅ sent | [AI Models for Agents (preview) - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/ai-agent-models) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `9046feaa-83bf-4a3a-9bf2-d9c8f43b134e` |
