@@ -158,6 +158,8 @@ outputs:
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA"
       - name: "A BC Consulting Group"
         url: "https://www.abccgroup.com/blog-feed.xml"
+        enabled: false
+        note: "Paused 2026-12-03 via issue #22: No longer a community authored blog"
       - name: "Business Central – Not a Pickle"
         url: "https://notapickle.blog/category/business-central/feed/"
         note: "Re-enabled 2026-11-29: was DISABLED in Feed Informer, now fetches OK"
