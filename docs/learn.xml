@@ -6,8 +6,40 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Configure Copilot and agent capabilities - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
+      <guid isPermaLink="false">660e1f889f02f30de3761f068aca7e7a554048d8</guid>
+      <pubDate>Thu, 03 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn how to control Copilot and agent features in Business Central, including deactivation, user access, and data governance controls.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>AI Models for Agents (preview) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/ai-agent-models</link>
+      <guid isPermaLink="false">e150b78f83b0dd746c058df623f78b7cf1d6ddf0</guid>
+      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn about AI model availability and lifecycle, check model updates, and select models for agents in Dynamics 365 Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Resources for partners - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
+      <guid isPermaLink="false">6add126485d54291f544de298bb284188ed74fc3</guid>
+      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central AI Resources for Copilot Development - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources</link>
+      <guid isPermaLink="false">3744754f64c5d1ada33a17f0c578a8d09f019dc8</guid>
+      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to choose between Microsoft-managed Business Central AI resources and your own Azure OpenAI subscription for Copilot in Marketplace extensions.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Test the advanced sample extension - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test</link>
@@ -489,14 +521,6 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Business Central AI Resources for Copilot Development - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources</link>
-      <guid isPermaLink="false">1f0def379e21c44e805c3e14c8ab84ba3fba30ef</guid>
-      <pubDate>Wed, 25 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to choose between Microsoft-managed Business Central AI resources and your own Azure OpenAI subscription for Copilot in Marketplace extensions.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Business Central Mirroring to Microsoft Fabric FAQ - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/fabric-faq</link>
       <guid isPermaLink="false">f721e2a1c6e471b9e92c50639be7f435fb3c8b77</guid>
@@ -633,14 +657,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Resources for partners - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
-      <guid isPermaLink="false">c8ad4cfd8408e4f003263c7de0ba7b522c7551bf</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Set Up Business Central Data Mirroring to Microsoft Fabric - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-fabric-mirroring</link>
       <guid isPermaLink="false">c1bb7aa25802bdb936a2741a8495636204fc8096</guid>
@@ -705,14 +721,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Update 22.2 for Microsoft Dynamics 365 Business Central 2023 Release Wave 1 - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-22-2</link>
-      <guid isPermaLink="false">6664ccb8e3b1e22910c7f46245a7d4454ea7e913</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Get an overview of new and changed capabilities in the 22.2 update of Business Central online, which is part of 2023 release wave 1.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>What's New or Changed in Business Central 2026 release wave 1 - Update 28.0 preview - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-0</link>
       <guid isPermaLink="false">63efb72c3e6a9d51798c9238684e44470f5a08dc</guid>
@@ -759,14 +767,6 @@
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>You create item cards for services that you sell as hours and for physical products. Examples include assembly items and finished goods that you sell from your inventory.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Analyze and Monitor Telemetry with KQL - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-analyze-with-kql</link>
-      <guid isPermaLink="false">29aba4933a11a73bb55f912bea50d641645937d1</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Query Business Central telemetry with Kusto Query Language to follow sessions and users, investigate performance, and analyze report usage.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Business Central Online Data Migration Overview - Business Central</title>
@@ -1406,14 +1406,6 @@
       <guid isPermaLink="false">7eae2a78a0a3a1c6e2c542bd6a3e01b587d30548</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Outlines tasks to manage your purchasing or procurement processes, including how purchase invoices and purchase orders work.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Record special sales prices and discounts - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-record-sales-price-discount-payment-agreements</link>
-      <guid isPermaLink="false">7d3f59d57fb1a344d127776ea1574bc59a5fc808</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to define pricing and discount agreements for sales documents.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
