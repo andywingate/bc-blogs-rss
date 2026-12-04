@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 20,
-  "last_attempt": "2026-12-04T23:12:10Z",
+  "last_attempt": "2026-12-04T23:22:30Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-04T23:12:10Z",
+  "last_error_at": "2026-12-04T23:22:30Z",
   "last_status": "403",
   "last_success": "2026-12-04",
   "name": "JAVIER ARMESTO",
@@ -442,11 +442,12 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-04T23:22:30Z",
   "last_error": "HTTP 429",
-  "last_error_at": "2026-12-04T22:47:52Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-04T23:22:30Z",
+  "last_status": "429",
   "last_success": "2026-12-04",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",
@@ -1014,12 +1015,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-04T23:12:10Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x71f439f0f0e0>, 'Co",
   "last_error_at": "2026-12-04T23:12:10Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-04",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
