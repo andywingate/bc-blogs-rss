@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 196 of 196 (196 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 197 of 197 (197 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 22:57 | live | blogs | D365 Business Central | ✅ sent | [Did you know that you can create Microsoft list from Copilot inside of Business Central](https://www.youtube.com/shorts/zj5YaiCVucQ) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `0aeed623-d282-4a2b-9669-d3ef3986e9d4` |
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Payables Agent Frequently Asked Questions - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-payables-agent) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `a687a1e7-6f64-4a97-86bb-8d90f8dcf0ba` |
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Payables Agent Overview in Business Central - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `bed15df0-4bfa-4440-8983-076345d74abb` |
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Set Up Payables Agent in Business Central - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `f5dae0b0-7942-4b08-a338-ccb8d3f02f8b` |

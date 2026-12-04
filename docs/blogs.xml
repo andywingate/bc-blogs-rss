@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 17:04:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:52:03 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Did you know that you can create Microsoft list from Copilot inside of Business Central</title>
+      <link>https://www.youtube.com/shorts/zj5YaiCVucQ</link>
+      <guid isPermaLink="false">22923431efefbaee7b06a9e62fc51ca4b27c1722</guid>
+      <pubDate>Fri, 04 Dec 2026 22:52:03 GMT</pubDate>
+      <description>Did you know that you can create Microsoft list from Copilot inside of Business Central ##BusinessCentral##Copilot##Microsoft##PowerPlatformPartner</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
+    </item>
     <item>
       <title>I Need Coffee - Episode 234 - Vibe code by night, push to prod by day</title>
       <link>https://www.youtube.com/watch?v=mCKnYgWg4Kg</link>
