@@ -600,13 +600,5 @@
       <description>Business Central v29 quietly shipped a nice upgrade for developers working with ModuleInfo. If you’ve ever pulled module metadata using NavApp.GetCurrentModuleInfo, you already know the standard Runtime 17 fields: name, ID, version, publisher, dependencies, and so on. With Runtime 18, we now get…</description>
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
-    <item>
-      <title>Copilot Studio | The Copy It Calls (Upgraded)</title>
-      <link>http://www.theworkbench.blog/2026/11/copilot-studio-copy-it-calls-upgraded.html</link>
-      <guid isPermaLink="false">b88777d08bb158313cef71415dac8e76f4f29fe8</guid>
-      <pubDate>Fri, 13 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Copilot Studio will now move an agent from one harness to another, and you start it by typing a sentence into the home page: "upgrade my Coffee Coach agent." It carries over the instructions, the tools and the suggested prompts, and it can rebuild your topics as skills or workflows. It does not…</description>
-      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
-    </item>
   </channel>
 </rss>
