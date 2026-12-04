@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 09:16:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:56:34 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Admin API for PTE publishing/installing for BC29 and later (#2425)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/b09b6fbdb47bbdebc60943a47441455bf02a2269</link>
+      <guid isPermaLink="false">6e6024af765dddd982e7826160b39742aad4686e</guid>
+      <pubDate>Fri, 04 Dec 2026 08:56:34 GMT</pubDate>
+      <description>Admin API for PTE publishing/installing for BC29 and later (#2425) ### ❔What, Why &amp; How Moves PTE deployment to the Admin Center API while retaining Automation API compatibility for older environments and deployments without Admin Center authorization. The Automation API's PTE upload endpoint is…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Bump the external-dependencies group across 3 directories with 4 upda…</title>
       <link>https://github.com/microsoft/AL-Go/commit/a9095c9ef4bb2dd52ca25ad06d3b0317fedf199e</link>
