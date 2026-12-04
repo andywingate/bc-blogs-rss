@@ -14,7 +14,7 @@
       <guid isPermaLink="false">8b1270510382844740fd5fbd627b8849e3b75372</guid>
       <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
       <description>Learn how Payables Agent creates purchase invoices and credit memos in Business Central, including review controls, limitations, and responsible use.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>Payables Agent Overview in Business Central - Business Central</title>
@@ -22,7 +22,7 @@
       <guid isPermaLink="false">4f1966ad3708d9f518ee70161841a7b406930965</guid>
       <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
       <description>Payables Agent automates vendor invoice and credit note processing in Business Central. Review purchase drafts and prepare invoices and credit memos for posting.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>Set Up Payables Agent in Business Central - Business Central</title>
@@ -30,7 +30,7 @@
       <guid isPermaLink="false">1d97c19ef495daf32984bfa355d87bfbbbb906e6</guid>
       <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
       <description>Set up Payables Agent to process vendor invoices and credit notes in Business Central. Activate the agent, configure email monitoring, and manage user access.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>AL control statements - Business Central</title>
@@ -1385,14 +1385,6 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Make drop shipments - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-drop-shipment</link>
-      <guid isPermaLink="false">f527a7d62619ceb661743fc827082546ac2e0501</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to create a sales order linked to a purchase order to enable shipment directly from the vendor to the customer.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
       <title>Process returns or cancellations - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-process-purchase-returns-cancellations</link>
       <guid isPermaLink="false">b63a952f10be7656ada0bdfdbc671735088723f2</guid>
@@ -1406,14 +1398,6 @@
       <guid isPermaLink="false">a9f536dfc67bde8280db16612f24a6c8b6baa95c</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Describes how to create a sales order to record your agreement with a customer to sell or trade products under specific terms.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Trial Balance Excel Report for G/L Accounts - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/reports/report-4405</link>
-      <guid isPermaLink="false">843bd50347070102c015ab7f44a28748b6343109</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Use Excel to view a snapshot of your chart of accounts at a given point to check the debit and credit net change and closing balance.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
@@ -1470,14 +1454,6 @@
       <guid isPermaLink="false">3a87df04caef31b26a01cb0d329d543f1de74fdd</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Apply customer cash receipts or refunds to one or more open customer ledger entries.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Register a new vendor - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-register-new-vendors</link>
-      <guid isPermaLink="false">2e5a7b6f09ee65e1333caaaf5ef59e0272a02746</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to register vendors, save vendor cards as templates, and set up vendor-specific number series for self-billed purchase invoices.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
   </channel>

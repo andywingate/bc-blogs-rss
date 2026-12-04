@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-04T19:12:06Z",
+  "last_attempt": "2026-12-04T19:22:30Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-04T19:12:06Z",
+  "last_error_at": "2026-12-04T19:22:30Z",
   "last_status": "403",
   "last_success": "2026-12-04",
   "name": "JAVIER ARMESTO",
@@ -469,7 +469,7 @@
   "last_status": "ok",
   "last_success": "2026-12-04",
   "name": "Microsoft Learn - in dynamics365-bc-app",
-  "newest_item": "2026-12-03",
+  "newest_item": "2026-12-04",
   "site": "https://learn.microsoft.com"
  },
  "https://learnbeyondbc.com/rss": {
@@ -988,10 +988,10 @@
   "site": "https://www.bertverbeek.nl"
  },
  "https://www.digitalrevolutionawards.com/feed/": {
-  "consecutive_failures": 52,
-  "last_attempt": "2026-12-03T19:15:52Z",
+  "consecutive_failures": 53,
+  "last_attempt": "2026-12-04T19:22:30Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-03T19:15:52Z",
+  "last_error_at": "2026-12-04T19:22:30Z",
   "last_status": "403",
   "name": "Digital Revolution Awards"
  },
