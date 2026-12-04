@@ -397,12 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-04T07:49:19Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-04T07:49:19Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-04",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -977,11 +976,12 @@
   "site": "https://berrill.net/"
  },
  "https://www.bertverbeek.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-04T07:58:21Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2026-12-04T07:39:45Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-04T07:58:21Z",
+  "last_status": "error",
   "last_success": "2026-12-04",
   "name": "Discover Microsoft Business Central",
   "newest_item": "2026-11-07",
@@ -1014,11 +1014,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x7b16450e7920>, 'Co",
-  "last_error_at": "2026-12-02T17:59:00Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-04T07:58:21Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-04T07:58:21Z",
+  "last_status": "error",
   "last_success": "2026-12-04",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
