@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 182 of 182 (182 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 184 of 184 (184 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 11:48 | live | github | Recent Commits | ✅ sent | [Merge pull request #299 from microsoft/nav-history-page-fixes](https://github.com/microsoft/alguidelines/commit/3ac948d772bc68848580c6ba732c17a171763366) | [Recent Commits to alguidelines:main](https://github.com/microsoft/alguidelines/commits/main.atom) | `74d71a3f-df3a-45d3-96d6-8c9b03359675` |
+| 2026-12-04 11:47 | live | github | Recent Commits | ✅ sent | [NAV History Page Fixes](https://github.com/microsoft/alguidelines/commit/7f64347022385f951e45726968a9a709e1efaef3) | [Recent Commits to alguidelines:main](https://github.com/microsoft/alguidelines/commits/main.atom) | `05223ae7-ca0f-4e80-956b-f7d599d0397a` |
 | 2026-12-04 08:59 | live | github | Recent Commits | ✅ sent | [Admin API for PTE publishing/installing for BC29 and later (#2425)](https://github.com/microsoft/AL-Go/commit/b09b6fbdb47bbdebc60943a47441455bf02a2269) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `d4e6be92-0b2c-4f70-bbd1-d8b1a85cb913` |
 | 2026-12-04 00:54 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in](https://yzhums.com/75704/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `ab868b52-bde5-4607-8802-f4b6deb6959c` |
 | 2026-12-03 22:49 | live | blogs | D365 Business Central | ✅ sent | [If you’re looking to get started with Microsoft Copilot, I don’t know where to start](https://www.youtube.com/shorts/PXspepyZ7c8) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `4011d6de-c4a6-45c4-a9f7-1424f7fbfffd` |

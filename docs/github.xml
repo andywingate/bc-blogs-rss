@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 08:56:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:43:10 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Merge pull request #299 from microsoft/nav-history-page-fixes</title>
+      <link>https://github.com/microsoft/alguidelines/commit/3ac948d772bc68848580c6ba732c17a171763366</link>
+      <guid isPermaLink="false">ca0300b54a96d27f52320aa6e9c9fcfa62a742b4</guid>
+      <pubDate>Fri, 04 Dec 2026 11:43:10 GMT</pubDate>
+      <description>Merge pull request #299 from microsoft/nav-history-page-fixes NAV History Page Fixes</description>
+      <source url="https://github.com/microsoft/alguidelines/commits/main.atom">Recent Commits to alguidelines:main</source>
+    </item>
+    <item>
+      <title>NAV History Page Fixes</title>
+      <link>https://github.com/microsoft/alguidelines/commit/7f64347022385f951e45726968a9a709e1efaef3</link>
+      <guid isPermaLink="false">8837c1248be69befcbb5d3ec5749d514a212768f</guid>
+      <pubDate>Fri, 04 Dec 2026 10:46:21 GMT</pubDate>
+      <description>NAV History Page Fixes Update author references and fix author list formatting on the Patterns Authors page and the Journal Template-Batch-Line pattern page. Co-Authored-By: Claude Haiku 5.5 &lt;noreply@anthropic.com&gt;</description>
+      <source url="https://github.com/microsoft/alguidelines/commits/main.atom">Recent Commits to alguidelines:main</source>
+    </item>
     <item>
       <title>Admin API for PTE publishing/installing for BC29 and later (#2425)</title>
       <link>https://github.com/microsoft/AL-Go/commit/b09b6fbdb47bbdebc60943a47441455bf02a2269</link>
@@ -231,14 +247,6 @@
       <pubDate>Tue, 17 Nov 2026 09:54:06 GMT</pubDate>
       <description>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.104 to 1.0.105. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
-    <item>
-      <title>knowledge(style): SetFilter date operands as replacement values; prod…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/d576b0fd6da902bf6e4cd7dd837b1f27b170edd2</link>
-      <guid isPermaLink="false">dc3d4001151aa301fdc7909feae697a439673428</guid>
-      <pubDate>Fri, 13 Nov 2026 11:44:14 GMT</pubDate>
-      <description>knowledge(style): SetFilter date operands as replacement values; product name via ProductName (#273) Adds setfilter-date-operands-must-be-replacement-values and use-productname-instead-of-hardcoded-product-name, each with good/bad samples, a worklist cue in al-style-review (ProductName reported as…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
 </rss>
