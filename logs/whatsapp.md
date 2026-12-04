@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 185 of 185 (185 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 186 of 186 (186 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 14:15 | live | blogs | D365 Business Central | ✅ sent | [AI in Business Central: Copilot, Agents & Architecture](https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/) | [Oussama Sabbouh - Microsoft Dynamics 365 Business Central](https://rss.app/feeds/S3exyAr8By8qjr0l.xml) | `74ca6c1c-a06a-4f39-942a-02946027a6a0` |
 | 2026-12-04 13:14 | live | blogs | D365 Business Central | ✅ sent | [Extension Management Is Moving: What Business Central Administrators Need to Know](https://aardvarklabs.blog/2026/12/04/extension-management-is-moving-what-business-central-administrators-need-to-know/) | [Aardvark Labs](https://aardvarklabs.blog/feed/) | `1ab49ad9-ed56-49e0-b14d-7dcd585160c8` |
 | 2026-12-04 11:48 | live | github | Recent Commits | ✅ sent | [Merge pull request #299 from microsoft/nav-history-page-fixes](https://github.com/microsoft/alguidelines/commit/3ac948d772bc68848580c6ba732c17a171763366) | [Recent Commits to alguidelines:main](https://github.com/microsoft/alguidelines/commits/main.atom) | `74d71a3f-df3a-45d3-96d6-8c9b03359675` |
 | 2026-12-04 11:47 | live | github | Recent Commits | ✅ sent | [NAV History Page Fixes](https://github.com/microsoft/alguidelines/commit/7f64347022385f951e45726968a9a709e1efaef3) | [Recent Commits to alguidelines:main](https://github.com/microsoft/alguidelines/commits/main.atom) | `05223ae7-ca0f-4e80-956b-f7d599d0397a` |
