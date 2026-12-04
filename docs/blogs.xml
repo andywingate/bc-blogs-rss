@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 00:18:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Extension Management Is Moving: What Business Central Administrators Need to Know</title>
+      <link>https://aardvarklabs.blog/2026/12/04/extension-management-is-moving-what-business-central-administrators-need-to-know/</link>
+      <guid isPermaLink="false">5fe0c9ff42412a32d96ecebb0842494452939e05</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Microsoft is shifting Business Central extension management from the client’s Extension Management page to the Administration Center’s Apps experience. Administrators can centrally manage Microsoft, AppSource, per-tenant, and development extensions, including installations, updates, dependencies,…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in</title>
       <link>https://yzhums.com/75704/</link>
@@ -591,14 +599,6 @@
       <pubDate>Sat, 14 Nov 2026 05:49:43 GMT</pubDate>
       <description>This morning Steve sips an artisanal latte and talks about adventures with Automated M365 Security Audit, BC Job Queue Reliability, BC Customer Onboarding, Licensing and Payments!</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
-    </item>
-    <item>
-      <title>Business Central v29: ModuleInfo Gets Four New Runtime 18 Values</title>
-      <link>https://aardvarklabs.blog/2026/11/13/business-central-v29-moduleinfo-gets-four-new-runtime-18-values/</link>
-      <guid isPermaLink="false">2dd3840f6dd5fadc56db4ccc734ac3244a6c450b</guid>
-      <pubDate>Fri, 13 Nov 2026 13:00:00 GMT</pubDate>
-      <description>Business Central v29 quietly shipped a nice upgrade for developers working with ModuleInfo. If you’ve ever pulled module metadata using NavApp.GetCurrentModuleInfo, you already know the standard Runtime 17 fields: name, ID, version, publisher, dependencies, and so on. With Runtime 18, we now get…</description>
-      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
   </channel>
 </rss>
