@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 22:44:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:18:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in</title>
+      <link>https://yzhums.com/75704/</link>
+      <guid isPermaLink="false">1db37622747d796774552681e048890a1dfca45f</guid>
+      <pubDate>Fri, 04 Dec 2026 00:18:44 GMT</pubDate>
+      <description>Hi, Readers.Today, I would like to briefly talk about how to build a Custom Tree Navigation Menu with Control Add-in.While Business Central offers powerful Role Centers and search capabilities, some business scenarios require a clean, consolidated tree menu where users can quickly access pages,…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>If you’re looking to get started with Microsoft Copilot, I don’t know where to start</title>
       <link>https://www.youtube.com/shorts/PXspepyZ7c8</link>
@@ -449,14 +457,6 @@
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
     <item>
-      <title>Business Central 2027 wave 1 (BC30): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages)</title>
-      <link>https://yzhums.com/77505/</link>
-      <guid isPermaLink="false">d6e0e8794089e1e3e4cc1c02a931c6451e6305d5</guid>
-      <pubDate>Wed, 18 Nov 2026 00:39:48 GMT</pubDate>
-      <description>Hi, Readers.Today, I want to share an important feature removal coming in the next release, 2027 release wave 1 (version 30.0): Remove ability to expose a Microsoft page as an OData endpoint (Disable OData web services on Microsoft UI pages).This is mentioned in the official Microsoft…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
-    <item>
       <title>De un Excel a Business Central con Copilot, y de ahí a una skill reutilizable</title>
       <link>https://javiarmesto.substack.com/p/de-un-excel-a-business-central-con</link>
       <guid isPermaLink="false">f928c1a86e89c5b45729c4a50ad557a35594b972</guid>
@@ -623,22 +623,6 @@
       <pubDate>Fri, 13 Nov 2026 09:41:21 GMT</pubDate>
       <description>Want to embed your Power BI reports into Business Central, but you're not a developer? No problem—this session is for you! Whether you're using the new out-of-the-box Power BI app or creating your own custom reports, we’ll walk you through everything you need to know. You’ll learn how to deploy…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
-    </item>
-    <item>
-      <title>What Is Holding Your Microsoft Dynamics 365 Business Central Back?</title>
-      <link>https://www.smarterd365.com/blog/what-is-holding-your-microsoft-dynamics-365-business-central-back</link>
-      <guid isPermaLink="false">e04783344f0c9f7a8439b3d869a87bbaf2b1fe87</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Still running with spreadsheets at month end after go live? A new system is rarely the answer. Getting more from Microsoft Dynamics 365 Business Central starts with three questions: how it was set up, how your team was trained and what was tested.</description>
-      <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
-    </item>
-    <item>
-      <title>BC Friday Tips #88 Extract Apps from a Docker Container</title>
-      <link>https://thatnavguy.com/blog/2026/bc-friday-tips-88-extract-apps-from-docker-container/</link>
-      <guid isPermaLink="false">ca028f7bb035f5430ce22f7f48a482abbaa70271</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Copy the Applications folder from a Business Central Docker container to your local PC.</description>
-      <source url="https://thatnavguy.com/feed/">That NAV Guy</source>
     </item>
   </channel>
 </rss>
