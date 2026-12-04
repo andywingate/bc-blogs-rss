@@ -6,8 +6,72 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:05:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Payables Agent Frequently Asked Questions - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-payables-agent</link>
+      <guid isPermaLink="false">8b1270510382844740fd5fbd627b8849e3b75372</guid>
+      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
+      <description>Learn how Payables Agent creates purchase invoices and credit memos in Business Central, including review controls, limitations, and responsible use.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Payables Agent Overview in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent</link>
+      <guid isPermaLink="false">4f1966ad3708d9f518ee70161841a7b406930965</guid>
+      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
+      <description>Payables Agent automates vendor invoice and credit note processing in Business Central. Review purchase drafts and prepare invoices and credit memos for posting.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Set Up Payables Agent in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup</link>
+      <guid isPermaLink="false">1d97c19ef495daf32984bfa355d87bfbbbb906e6</guid>
+      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
+      <description>Set up Payables Agent to process vendor invoices and credit notes in Business Central. Activate the agent, configure email monitoring, and manage user access.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>AL control statements - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements</link>
+      <guid isPermaLink="false">f748259c91037af60d6488c4853c8728b78dd4b0</guid>
+      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Compound, conditional, and repetitive control statements in AL for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Arithmetic operators - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-arithmetic-operators</link>
+      <guid isPermaLink="false">f518ee11141ba97a6a959c9242b40d074f230025</guid>
+      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Description of the arithmetic operators in AL for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Field calculation methods - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-calcfields-calcsums-fielderror-fieldname-init-testfield-and-validate-methods</link>
+      <guid isPermaLink="false">69e717bad4a8252419653a566f0d019914800b60</guid>
+      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
+      <description>CalcFields, CalcSums, FieldError, FieldName, Init, TestField, and Validate Methods in Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Working With Media on Records - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-working-with-media-on-records</link>
+      <guid isPermaLink="false">47f6e0de460512cc18b335ac19c2bef182215abf</guid>
+      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to upload media, such as an image, to the database for displaying with records in the client.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Creating a Word layout report - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout</link>
+      <guid isPermaLink="false">23792d0505219087f7fc6669df05128418a9f6c2</guid>
+      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to create a report that uses a Word layout.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Configure Copilot and agent capabilities - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
@@ -705,43 +769,11 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Update 28.2 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-2</link>
-      <guid isPermaLink="false">75e9d5c893519531eff49c1644dd50251937886f</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Get an overview of new and changed capabilities in the 28.2 update of Business Central online, which is part of 2026 release wave 1</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>What's New or Changed in Business Central 2025 Release Wave 2 - Update 27.0 preview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-0</link>
-      <guid isPermaLink="false">728c3464f19d11ffce532ad0ec9b6c6c6aa51f10</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Get an overview of new and changed capabilities in the 27.0 update of Business Central online, which is part of 2025 release wave 2.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>What's New or Changed in Business Central 2026 release wave 1 - Update 28.0 preview - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-0</link>
       <guid isPermaLink="false">63efb72c3e6a9d51798c9238684e44470f5a08dc</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Get an overview of new and changed capabilities in the 28.0 update of Business Central online, which is part of 2026 release wave 1.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central 14 Reimplementation for Cloud Migration - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-bc14-reimplementation</link>
-      <guid isPermaLink="false">4f5960e5ef42832a075aacc9fab9439cdae479bc</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to migrate selected Business Central 14 data to Business Central online, configure migration options, and extend the reimplementation tool.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Complete Cloud Migration to Business Central Online - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-finish</link>
-      <guid isPermaLink="false">4efce01bd1cca88c8dc690a75e4d97c86aa6fa7c</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to complete Business Central cloud migration, migrate record links and notes, disable migration, and set up users and integrations.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -751,14 +783,6 @@
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Learn how to get help and support for Business Central. Including chat with Copilot, in-product tips, Help pane, Help &amp; Support page, product documentation, and community forums.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Analyze and Monitor Telemetry with Power BI - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-power-bi-app</link>
-      <guid isPermaLink="false">33ed31ad4e8364f6a23ab0f559303e824c280f32</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>Install and configure Power BI apps for Business Central telemetry to analyze usage, investigate errors, and monitor environment performance.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Create item cards for goods or services - Business Central</title>
@@ -806,14 +830,6 @@
       <guid isPermaLink="false">1686c7a668de1417c60f46eadbc7901eac259e31</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Get an overview of new and changed capabilities in the 22.5 update of Business Central online, which is part of 2023 release wave 1.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Plan and Prepare for Business Central Cloud Migration - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare</link>
-      <guid isPermaLink="false">166b6a9272a596448e4a004c50d0dd3cf119197b</guid>
-      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>This article provides recommendations to help you define your cloud migration strategy and get environments and users ready for cloud migration.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
