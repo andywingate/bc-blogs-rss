@@ -397,11 +397,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-12-04T21:32:04Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-04T21:12:20Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-04T21:32:04Z",
+  "last_status": "403",
   "last_success": "2026-12-04",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -441,12 +442,11 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-04T21:22:42Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-04T21:22:42Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-04",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",
@@ -671,11 +671,12 @@
   "site": "https://navnilesh.blogspot.com/"
  },
  "https://never-stop-learning.de/category/microsoft/msdyn365bc/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-04T21:32:04Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='never-stop-learning.de', port=443): Max retries exceeded with url: /category/microsoft/msdyn365bc/feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='never-stop-learni",
-  "last_error_at": "2026-12-04T20:14:37Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-04T21:32:04Z",
+  "last_status": "error",
   "last_success": "2026-12-04",
   "name": "MSDyn365BC Archives - Never Stop Learning",
   "newest_item": "2023-04-30",
@@ -810,11 +811,12 @@
   "site": "https://shawnblogs.com"
  },
  "https://simonofhh.tech/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-04T21:32:04Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='simonofhh.tech', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='simonofhh.tech', port=443): Failed to establish a new c",
-  "last_error_at": "2026-12-04T20:14:37Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-04T21:32:04Z",
+  "last_status": "error",
   "last_success": "2026-12-04",
   "name": "SimonOfHH",
   "newest_item": "2026-07-10",
