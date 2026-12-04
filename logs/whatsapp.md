@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 186 of 186 (186 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 188 of 188 (188 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-04 17:13 | live | blogs | D365 Business Central | ✅ sent | [I Need Coffee - Episode 234 - Vibe code by night, push to prod by day](https://www.youtube.com/watch?v=mCKnYgWg4Kg) | [Steve Endow](https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ) | `ffef15ae-7671-4c50-ae88-6861bb1697df` |
+| 2026-12-04 17:12 | live | blogs | D365 Business Central | ✅ sent | [Report Selections in Business Central](https://www.youtube.com/watch?v=A9UJdRpuU5M) | [Gurdeep Bahra](https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg) | `5756c8c1-95c5-41f7-a7ea-9712d1f93b45` |
 | 2026-12-04 14:15 | live | blogs | D365 Business Central | ✅ sent | [AI in Business Central: Copilot, Agents & Architecture](https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/) | [Oussama Sabbouh - Microsoft Dynamics 365 Business Central](https://rss.app/feeds/S3exyAr8By8qjr0l.xml) | `74ca6c1c-a06a-4f39-942a-02946027a6a0` |
 | 2026-12-04 13:14 | live | blogs | D365 Business Central | ✅ sent | [Extension Management Is Moving: What Business Central Administrators Need to Know](https://aardvarklabs.blog/2026/12/04/extension-management-is-moving-what-business-central-administrators-need-to-know/) | [Aardvark Labs](https://aardvarklabs.blog/feed/) | `1ab49ad9-ed56-49e0-b14d-7dcd585160c8` |
 | 2026-12-04 11:48 | live | github | Recent Commits | ✅ sent | [Merge pull request #299 from microsoft/nav-history-page-fixes](https://github.com/microsoft/alguidelines/commit/3ac948d772bc68848580c6ba732c17a171763366) | [Recent Commits to alguidelines:main](https://github.com/microsoft/alguidelines/commits/main.atom) | `74d71a3f-df3a-45d3-96d6-8c9b03359675` |

@@ -6,8 +6,24 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 14:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:04:57 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>I Need Coffee - Episode 234 - Vibe code by night, push to prod by day</title>
+      <link>https://www.youtube.com/watch?v=mCKnYgWg4Kg</link>
+      <guid isPermaLink="false">651c681b15b9b9551658161c4c622dc817862a0c</guid>
+      <pubDate>Fri, 04 Dec 2026 17:04:57 GMT</pubDate>
+      <description>Refactoring old code, unexpected requirements, Marketplace app updates, PQC hysteria, served with a hot cup of coffee!</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
+    </item>
+    <item>
+      <title>Report Selections in Business Central</title>
+      <link>https://www.youtube.com/watch?v=A9UJdRpuU5M</link>
+      <guid isPermaLink="false">5b87baa88e970dd2b67e9e6b26517ff06443389a</guid>
+      <pubDate>Fri, 04 Dec 2026 16:43:08 GMT</pubDate>
+      <description>In Microsoft Dynamics 365 Business Central, Report Selection controls which reports and layouts run by default—and in what order—when you print, send, or generate documents across different modules. In this walkthrough, we cover how Report Selection works in practice, how email body vs. email…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg">Gurdeep Bahra</source>
+    </item>
     <item>
       <title>AI in Business Central: Copilot, Agents &amp; Architecture</title>
       <link>https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/</link>
