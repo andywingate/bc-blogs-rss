@@ -608,13 +608,5 @@
       <description>Copilot Studio will now move an agent from one harness to another, and you start it by typing a sentence into the home page: "upgrade my Coffee Coach agent." It carries over the instructions, the tools and the suggested prompts, and it can rebuild your topics as skills or workflows. It does not…</description>
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
-    <item>
-      <title>AI and prompt injections: the invoice that approves itself.</title>
-      <link>https://demiliani.com/2026/11/13/ai-and-prompt-injections-the-invoice-that-approves-itself/</link>
-      <guid isPermaLink="false">268d4d6ecee1fa54371ea914746185d3583ef795</guid>
-      <pubDate>Fri, 13 Nov 2026 10:22:58 GMT</pubDate>
-      <description>Few days ago in a local Azure event I talked about the importance of raising the bar of security in … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
   </channel>
 </rss>
