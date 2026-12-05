@@ -12,6 +12,7 @@ import os
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -228,6 +229,14 @@ def source_status(src: dict, h: dict | None, threshold: int, today: str) -> tupl
     return "ok", "OK", ""
 
 
+def pause_issue_url(src: dict, label: str, detail: str) -> str:
+    """Draft a "Pause a feed" issue with the form fields filled in (issue forms read field ids from the query)."""
+    params = {"template": "pause-feed.yml", "title": f"Pause feed: {src['name']}", "source": src["url"]}
+    if detail:
+        params["reason"] = f"Status: {label} - {detail}"
+    return f"https://github.com/{REPO}/issues/new?{urlencode(params)}"
+
+
 def months_back(now: datetime, n: int) -> list[str]:
     y, m = now.year, now.month
     out = []
@@ -359,7 +368,9 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
                 f'<td data-sort="{e(newest_item)}">{e(fmt_date(newest_item) if newest_item else "—")}</td>'
                 f'<td class="num" data-sort="{per_src_30[src["url"]]}">{per_src_30[src["url"]]}</td>'
                 f'<td class="num" data-sort="{per_src_total[src["url"]]}">{per_src_total[src["url"]]}</td>'
-                f'<td><a class="feedlink" href="{e(safe_url(src["url"]))}" aria-label="RSS feed for {e(src["name"])}">RSS</a></td>'
+                f'<td><a class="feedlink" href="{e(safe_url(src["url"]))}" aria-label="RSS feed for {e(src["name"])}">RSS</a>'
+                f'<a class="pauselink" href="{e(pause_issue_url(src, label, detail))}" target="_blank" rel="noopener" '
+                f'title="Draft a Pause a feed issue for {e(src["name"])} (new tab)">Pause</a></td>'
                 f'</tr>')
         status_counts = Counter(source_status(src, health.get(src["url"]), threshold, today)[0] for src in active)
         dis_rows = "".join(f'<li><span class="name">{e(d["name"])}</span> <span class="sub">{e(d.get("note", ""))}</span></li>'
