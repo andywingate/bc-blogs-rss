@@ -68,6 +68,8 @@ outputs:
         note: "Dropped 2026-11-29: moved to vld-bc.com (already listed)"
       - name: "Digital Revolution Awards"
         url: "https://www.digitalrevolutionawards.com/feed/"
+        enabled: false
+        note: "Paused 2026-12-05 via issue #24: RSS link failing"
       - name: "Mariano Gomez"
         url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCWrnDvyh6bgqmXFPRkhYT9g"
       - name: "Ammolh Saallvi Blog"
