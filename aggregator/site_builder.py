@@ -165,6 +165,14 @@ def page(title: str, body: str, description: str = "") -> str:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css?v={asset_version('style.css')}">
 <link rel="alternate" type="application/rss+xml" title="D365 BC Blogs" href="blogs.xml">
+<script>
+  (function () {{
+    var t = null;
+    try {{ t = localStorage.getItem('theme'); }} catch (err) {{}}
+    if (t !== 'dark' && t !== 'light') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  }})();
+</script>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -172,7 +180,9 @@ def page(title: str, body: str, description: str = "") -> str:
   <nav><a href="blogs.html">Blogs</a><a href="learn.html">Learn</a><a href="github.html">Commits</a>
   <a href="https://github.com/{e(REPO)}/issues/new?template=add-feed.yml">Suggest a blog</a>
   <a href="join.html">Join on WhatsApp</a>
-  <a class="external" href="https://github.com/{e(REPO)}" target="_blank" rel="noopener" title="Open the repo on GitHub (new tab)">GitHub <span aria-hidden="true">↗</span></a></nav>
+  <a class="external" href="https://github.com/{e(REPO)}" target="_blank" rel="noopener" title="Open the repo on GitHub (new tab)">GitHub <span aria-hidden="true">↗</span></a>
+  <a class="external" href="https://blog.wingate365.com/" target="_blank" rel="noopener" title="Open the Wingate365 blog (new tab)">Wingate365 <span aria-hidden="true">↗</span></a>
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-toggle-icon" aria-hidden="true"></span></button></nav>
 </div></header>
 <main class="wrap">
 {body}
