@@ -274,7 +274,7 @@ outputs:
         url: "https://bcforfinance.com/feed"
       - name: "waldo.be (via rss.app)"
         url: "https://rss.app/feeds/OLxPi6Fw5TwXs8YW.xml"
-      - name: "BCAIHUB — Business Central & AI Consulting"
+      - name: "BCAIHUB (Blog)"
         url: "https://bcaihub.com/feed/"
       - name: "Business Central For Finance"
         url: "https://bcforfinance.com/rss.xml"
@@ -363,7 +363,7 @@ outputs:
         url: "https://moxie4nav.wordpress.com/feed/"
         enabled: false
         note: "Disabled 2026-11-29: mostly Linux kernel/hardware posts lately, not BC (was also DISABLED in Feed Informer)"
-      - name: "BC AI HUB | LinkedIn"
+      - name: "BCAIHUB (LinkedIn)"
         url: "https://rss.app/feeds/Er0fCokWibhzjMMt.xml"
         group: "LinkedIn Newsletters"
       - name: "BC: AI, Skills, and Survival | LinkedIn"
