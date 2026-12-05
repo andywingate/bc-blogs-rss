@@ -73,7 +73,7 @@
   "item_count": 10,
   "last_status": "ok",
   "last_success": "2026-12-05",
-  "name": "BCAIHUB — Business Central & AI Consulting",
+  "name": "BCAIHUB (Blog)",
   "newest_item": "2026-10-28",
   "site": "https://bcaihub.com"
  },
@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-05T18:15:02Z",
+  "last_attempt": "2026-12-05T18:20:38Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-05T18:15:02Z",
+  "last_error_at": "2026-12-05T18:20:38Z",
   "last_status": "403",
   "last_success": "2026-12-05",
   "name": "JAVIER ARMESTO",
@@ -733,7 +733,7 @@
   "item_count": 25,
   "last_status": "ok",
   "last_success": "2026-12-05",
-  "name": "BC AI HUB | LinkedIn",
+  "name": "BCAIHUB (LinkedIn)",
   "newest_item": "2026-12-02",
   "site": "https://www.linkedin.com/newsletters/bc-ai-hub-7310211213844484096/"
  },
