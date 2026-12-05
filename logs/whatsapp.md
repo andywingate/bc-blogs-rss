@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 197 of 197 (197 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 198 of 198 (198 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-05 11:41 | live | blogs | D365 Business Central | ✅ sent | [System integration and the limits of technical success](https://www.linkedin.com/pulse/system-integration-limits-technical-success-alfredo-iorio-a9sqe) | [The Architecture of Business \| LinkedIn](https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml) | `78265562-f207-4019-8c75-ae1042f63904` |
 | 2026-12-04 22:57 | live | blogs | D365 Business Central | ✅ sent | [Did you know that you can create Microsoft list from Copilot inside of Business Central](https://www.youtube.com/shorts/zj5YaiCVucQ) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `0aeed623-d282-4a2b-9669-d3ef3986e9d4` |
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Payables Agent Frequently Asked Questions - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-payables-agent) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `a687a1e7-6f64-4a97-86bb-8d90f8dcf0ba` |
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Payables Agent Overview in Business Central - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `bed15df0-4bfa-4440-8983-076345d74abb` |

@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 22:52:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:37:01 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>System integration and the limits of technical success</title>
+      <link>https://www.linkedin.com/pulse/system-integration-limits-technical-success-alfredo-iorio-a9sqe</link>
+      <guid isPermaLink="false">7dd01b9693c0ec210f4e671c716f968f4a2b961a</guid>
+      <pubDate>Sat, 05 Dec 2026 10:37:01 GMT</pubDate>
+      <description>Why technical success is not enough in system integration. What decision makers should ask about data ownership and consistency before connecting ERP and CRM.</description>
+      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
+    </item>
     <item>
       <title>Did you know that you can create Microsoft list from Copilot inside of Business Central</title>
       <link>https://www.youtube.com/shorts/zj5YaiCVucQ</link>
