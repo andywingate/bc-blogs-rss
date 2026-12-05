@@ -1,5 +1,16 @@
-// Copy buttons, sortable + filterable tables, chart tooltips. No dependencies.
+// Theme toggle, copy buttons, sortable + filterable tables, chart tooltips. No dependencies.
 (function () {
+  // Light/dark toggle; the initial theme is set by the inline script in <head>
+  var themeToggle = document.getElementById("theme-toggle");
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      var root = document.documentElement;
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (err) {}
+    });
+  }
+
   // Copy feed URL
   document.querySelectorAll("button.copy").forEach(function (b) {
     b.addEventListener("click", function () {
