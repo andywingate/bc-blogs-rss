@@ -616,13 +616,5 @@
       <description>The Business Central MCP server is becoming more interesting. With 2026 release wave 2, Microsoft introduces: new data query tools that allow AI agents to retrieve and analyze Business Central data without requiring predefined APIs. improvements to MCP server configuration and administration.…</description>
       <source url="https://thinkaboutit.be/feed/">think about IT</source>
     </item>
-    <item>
-      <title>Como los agentes están cambiando nuestros procesos: Caso de uso Business Central</title>
-      <link>https://msdyn365bc.blogspot.com/2026/11/como-los-agentes-estan-cambiando.html</link>
-      <guid isPermaLink="false">546faea8419a63c6865391b8238cf5843c9586c9</guid>
-      <pubDate>Sat, 14 Nov 2026 07:08:00 GMT</pubDate>
-      <description>14 november 2026 Evento: https://www.communitydays.org/event/2026-11-13/ai-virtual-days-2026 Microsoft Speakers Hub en Español AI Virtual Days 2026 Tipo: Virtual I delivered the virtual session “How Agents Are Changing Our Processes: A Business Central Use Case” , focused on how AI and agentic…</description>
-      <source url="https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss">MVP Roberto Corella</source>
-    </item>
   </channel>
 </rss>
