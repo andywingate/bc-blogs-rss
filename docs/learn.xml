@@ -49,38 +49,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>PrintOnlyIfDetail property - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-printonlyifdetail-property</link>
-      <guid isPermaLink="false">e760f588f893491719c891fcd3701e288249ec40</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Specifies whether to print data in a report for the parent data item when the child data item does not generate any output.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Code data type - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/code/code-data-type</link>
-      <guid isPermaLink="false">c6a21267125697493d26dd986d13fbc18f723543</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Denotes a special type of string that is converted to uppercase and removes any trailing or leading spaces.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>System.Round(Decimal [, Decimal] [, Text]) Method - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-round-method</link>
-      <guid isPermaLink="false">a94357251e25d2fe0ffc2048fd3277a0e6fe95a4</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Rounds the value of a numeric variable.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>WordMergeDataItem property - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-wordmergedataitem-property</link>
-      <guid isPermaLink="false">8f8611c6e682c7ba414708826b6f9b691bae3520</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Specifies the root-level DataItem that is used to generate separate reports for multiple records.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Field calculation methods - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-calcfields-calcsums-fielderror-fieldname-init-testfield-and-validate-methods</link>
       <guid isPermaLink="false">69e717bad4a8252419653a566f0d019914800b60</guid>
@@ -94,14 +62,6 @@
       <guid isPermaLink="false">47f6e0de460512cc18b335ac19c2bef182215abf</guid>
       <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
       <description>Learn how to upload media, such as an image, to the database for displaying with records in the client.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>FieldRef.Value([Any]) Method - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-value-method</link>
-      <guid isPermaLink="false">34d408d611dd2c7e90e1be1d4d9f3f50607e3c3d</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Sets or gets the value of the field that is currently selected.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -729,6 +689,14 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Managing Updates in the Admin Center - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-update-management</link>
+      <guid isPermaLink="false">e8743572557ac59672b8345d21b41472f53376aa</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Use the Business Central administration center to manage environment updates, including setting update windows and update dates.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Business Central On-Premises to Online Migration Overview - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises</link>
       <guid isPermaLink="false">e0409d81f60c03c4d1139b837845dd30d51e93d2</guid>
@@ -761,6 +729,14 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Optional Features Now Mandatory - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/feature-management-mandatory-features</link>
+      <guid isPermaLink="false">b905c00be26988606a83d5b6e6a5dcf9982725e9</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn about the features that were optional but are now mandatory.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Connect to Microsoft Dataverse - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-how-to-set-up-a-dynamics-crm-connection</link>
       <guid isPermaLink="false">b87ccda6f85609e9eec4670399147e42205bbfc1</guid>
@@ -782,6 +758,14 @@
       <guid isPermaLink="false">85094ef881721ab026ababbcdade630d26c11ad3</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Get an overview of new and changed capabilities in the 28.5 update of Business Central online, which is part of 2026 release wave 1</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Turn Business Central Environment Telemetry On or Off - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/telemetry-enable-application-insights</link>
+      <guid isPermaLink="false">83e1428718b241bfbab209a7a5440f934016d5f7</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Connect Business Central online or on-premises environments to Azure Application Insights to collect telemetry and troubleshoot issues.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -825,6 +809,14 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Dynamics GP Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview</link>
+      <guid isPermaLink="false">1a2773c1d005ff2673eaa4a9a3b09c64b3fe774f</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Understand how Dynamics GP cloud migration works, from assessment and setup through data replication, transformation, validation, and going live online.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Suggest substitute items with Copilot - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/suggest-item-substitutions-copilot</link>
       <guid isPermaLink="false">18314fdac1c3874754fea3a6e6bbefbebe13085b</guid>
@@ -838,6 +830,14 @@
       <guid isPermaLink="false">1686c7a668de1417c60f46eadbc7901eac259e31</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
       <description>Get an overview of new and changed capabilities in the 22.5 update of Business Central online, which is part of 2023 release wave 1.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Dynamics GP Data Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-dynamics-gp</link>
+      <guid isPermaLink="false">0a7c1baa812acc42950192f229add8228d75811c</guid>
+      <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
+      <description>Learn which Dynamics GP master records, outstanding transactions, and historical data you can migrate to Business Central online and how to select them.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
