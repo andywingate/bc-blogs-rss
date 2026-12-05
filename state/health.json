@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 9,
+  "consecutive_failures": 10,
   "item_count": 20,
-  "last_attempt": "2026-12-05T05:47:56Z",
+  "last_attempt": "2026-12-05T05:57:38Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-05T05:47:56Z",
+  "last_error_at": "2026-12-05T05:57:38Z",
   "last_status": "403",
   "last_success": "2026-12-05",
   "name": "JAVIER ARMESTO",
@@ -1285,7 +1285,7 @@
   "last_status": "ok",
   "last_success": "2026-12-05",
   "name": "Steve Endow",
-  "newest_item": "2026-12-04",
+  "newest_item": "2026-12-05",
   "site": "https://www.youtube.com/channel/UCsP1S8tZ1qZX8PJTubGIDVQ"
  },
  "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g": {
