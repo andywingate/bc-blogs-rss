@@ -616,13 +616,5 @@
       <description>🌍 Amount Conversion to Favorite Currencies in Business Central (English version) 🌍 Conversión de importes a divisas favoritas en Business Central Seguro te ha pasado: estás en un pedido, un diario o un movimiento de cliente y quieres saber de manera rápida cuánto es ese importe en otras divisas,…</description>
       <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
     </item>
-    <item>
-      <title>Business Central 29: What’s New in the MCP Server?</title>
-      <link>https://thinkaboutit.be/2026/11/business-central-29-whats-new-in-the-mcp-server/</link>
-      <guid isPermaLink="false">2801fc665391b4df22afedb965b0dc93ad13b21a</guid>
-      <pubDate>Sat, 14 Nov 2026 13:41:26 GMT</pubDate>
-      <description>The Business Central MCP server is becoming more interesting. With 2026 release wave 2, Microsoft introduces: new data query tools that allow AI agents to retrieve and analyze Business Central data without requiring predefined APIs. improvements to MCP server configuration and administration.…</description>
-      <source url="https://thinkaboutit.be/feed/">think about IT</source>
-    </item>
   </channel>
 </rss>
