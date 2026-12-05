@@ -368,9 +368,11 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
                 f'<td data-sort="{e(newest_item)}">{e(fmt_date(newest_item) if newest_item else "—")}</td>'
                 f'<td class="num" data-sort="{per_src_30[src["url"]]}">{per_src_30[src["url"]]}</td>'
                 f'<td class="num" data-sort="{per_src_total[src["url"]]}">{per_src_total[src["url"]]}</td>'
-                f'<td><a class="feedlink" href="{e(safe_url(src["url"]))}" aria-label="RSS feed for {e(src["name"])}">RSS</a>'
-                f'<a class="pauselink" href="{e(pause_issue_url(src, label, detail))}" target="_blank" rel="noopener" '
-                f'title="Draft a Pause a feed issue for {e(src["name"])} (new tab)">Pause</a></td>'
+                f'<td><a class="feedlink" href="{e(safe_url(src["url"]))}" target="_blank" rel="noopener" aria-label="RSS feed for {e(src["name"])} (new tab)">RSS</a></td>'
+                f'<td><a class="pauselink" href="{e(pause_issue_url(src, label, detail))}" target="_blank" rel="noopener" '
+                f'aria-label="Pause {e(src["name"])} (drafts an issue in a new tab)" '
+                f'title="Draft a Pause a feed issue for {e(src["name"])} (new tab)">'
+                f'<svg viewBox="0 0 10 12" width="9" height="11" aria-hidden="true"><rect x="1" y="1" width="3" height="10" rx="1"/><rect x="6" y="1" width="3" height="10" rx="1"/></svg></a></td>'
                 f'</tr>')
         status_counts = Counter(source_status(src, health.get(src["url"]), threshold, today)[0] for src in active)
         dis_rows = "".join(f'<li><span class="name">{e(d["name"])}</span> <span class="sub">{e(d.get("note", ""))}</span></li>'
@@ -412,6 +414,7 @@ def build(config: dict, summary: dict, published: dict, health: dict, history: l
       <th data-type="num" class="num"><button type="button" title="Posts dated in the last 30 days">Last 30 days</button></th>
       <th data-type="num" class="num"><button type="button" title="Every post from this source in the history log. History before {e(fmt_date(logging_from))} comes from the WhatsApp group and the posts still in each feed that day, so older posts may be missing, and posts recovered from WhatsApp are only credited to a source when the link shows which one.">Total logged</button></th>
       <th>Feed</th>
+      <th>Pause</th>
     </tr></thead>
     <tbody>{''.join(rows)}</tbody>
   </table>
