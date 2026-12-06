@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:21:32 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.</title>
+      <link>https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/</link>
+      <guid isPermaLink="false">807099e611ed0243a62417649ceb7d4549e5f977</guid>
+      <pubDate>Sun, 06 Dec 2026 15:21:32 GMT</pubDate>
+      <description>This post comes after a talk on this subject I had for AI Lab. Most agents wait for you to … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits</title>
       <link>https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html</link>
