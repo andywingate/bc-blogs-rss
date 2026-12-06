@@ -733,6 +733,11 @@
    "how": "chat-export",
    "id": null
   },
+  "bca28e82111de38e2f5c756ee0323d4141797ed9": {
+   "at": "2026-12-06T17:58:08Z",
+   "how": "sent",
+   "id": "1ad3e5a2-4bd9-42cb-93ca-537a209157ba"
+  },
   "bcc72e3053a920aa7de84b187fe92aa7f9edec3e": {
    "at": "2026-11-29T19:31:51Z",
    "how": "summary",

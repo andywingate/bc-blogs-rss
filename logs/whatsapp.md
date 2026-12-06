@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 205 of 205 (205 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 206 of 206 (206 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-06 17:58 | live | blogs | D365 Business Central | ✅ sent | [Copilot Studio \| The Grant Moves to the Server](http://www.theworkbench.blog/2026/12/copilot-studio-grant-moves-to-server.html) | [The Dynamics GP Blogster](https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss) | `1ad3e5a2-4bd9-42cb-93ca-537a209157ba` |
 | 2026-12-06 15:23 | live | blogs | D365 Business Central | ✅ sent | [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/) | [Stefano Demiliani](https://demiliani.com/feed/) | `01d13079-1bba-4e8e-a19e-0923e517fdfb` |
 | 2026-12-06 11:33 | live | blogs | D365 Business Central | ✅ sent | [BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits](https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html) | [Wingate365](https://blog.wingate365.com/index.xml) | `0d5e7ad5-0a1b-4f35-812f-c93ca1dbdc49` |
 | 2026-12-05 11:51 | live | learn | MS Learn Updates | ✅ sent | [PrintOnlyIfDetail property - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-printonlyifdetail-property) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `e03bc737-0f70-4a16-8268-f58ede3a5f4f` |
