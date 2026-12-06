@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 10:37:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>BC Community 2026 Wrapped - Blogs, Videos, Learn and Commits</title>
+      <link>https://blog.wingate365.com/2026/12/bc-community-2026-wrapped-blogs-videos-learn-and-commits.html</link>
+      <guid isPermaLink="false">88cccade16e161e1d380e001f4ef2861a520f0de</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Another year has flown by and it’s time to look again at a few different interesting breakdowns of the BC Community feeds to see what they tell us - BC WhatsApp Community . Last year’s analysis was community blogs and videos only. This year we can look back at Learn updates and the commit activity…</description>
+      <source url="https://blog.wingate365.com/index.xml">Wingate365</source>
+    </item>
     <item>
       <title>System integration and the limits of technical success</title>
       <link>https://www.linkedin.com/pulse/system-integration-limits-technical-success-alfredo-iorio-a9sqe</link>
