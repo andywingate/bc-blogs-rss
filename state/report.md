@@ -4,7 +4,7 @@ Fetched 129 sources in 8.1s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 77 | 120/121 |
+| blogs | 77 | 121/121 |
 | learn | 181 | 2/2 |
 | github | 30 | 6/6 |
 
@@ -13,4 +13,3 @@ Fetched 129 sources in 8.1s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 6 | HTTP 403 | 2026-12-06 |
