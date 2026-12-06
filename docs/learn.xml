@@ -729,11 +729,11 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Business Central On-Premises to Online Migration Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-business-central-on-premises</link>
-      <guid isPermaLink="false">e0409d81f60c03c4d1139b837845dd30d51e93d2</guid>
+      <title>Managing Updates in the Admin Center - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/tenant-admin-center-update-management</link>
+      <guid isPermaLink="false">e8743572557ac59672b8345d21b41472f53376aa</guid>
       <pubDate>Wed, 18 Nov 2026 13:04:00 GMT</pubDate>
-      <description>This article provides an overview of how the migration works from Business Central on-premises and the necessary tasks for completing the migration.</description>
+      <description>Use the Business Central administration center to manage environment updates, including setting update windows and update dates.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
