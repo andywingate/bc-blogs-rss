@@ -397,12 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 6,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-06T03:40:06Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-06T03:40:06Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-06",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -598,11 +597,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x75a908e0a180",
-  "last_error_at": "2026-12-06T00:36:22Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-06T03:49:40Z",
+  "last_error": "HTTP 415",
+  "last_error_at": "2026-12-06T03:49:40Z",
+  "last_status": "415",
   "last_success": "2026-12-06",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-10-21",
@@ -1014,11 +1014,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x71f439f0f0e0>, 'Co",
-  "last_error_at": "2026-12-04T23:12:10Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-06T03:49:40Z",
+  "last_error": "HTTP 415",
+  "last_error_at": "2026-12-06T03:49:40Z",
+  "last_status": "415",
   "last_success": "2026-12-06",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
