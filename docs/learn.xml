@@ -1385,11 +1385,19 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Process returns or cancellations - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-process-purchase-returns-cancellations</link>
-      <guid isPermaLink="false">b63a952f10be7656ada0bdfdbc671735088723f2</guid>
+      <title>Invoice sales - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-invoice-sales</link>
+      <guid isPermaLink="false">f62347275b8d6ff0b336206becb77896e9ca6e02</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Explains how to create and post a purchase credit memo when you want to return items to a vendor or cancel purchased services.</description>
+      <description>Learn how to create a sales invoice or sales order to record a sale to a customer.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Record purchases with purchase invoices - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchases</link>
+      <guid isPermaLink="false">b080d2f89f95fad605f0f4edc0d7c42954ef57f2</guid>
+      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
+      <description>Describes how to purchase inventory, noninventory items, or resources by creating and posting purchase invoices or orders.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
@@ -1406,14 +1414,6 @@
       <guid isPermaLink="false">7eae2a78a0a3a1c6e2c542bd6a3e01b587d30548</guid>
       <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
       <description>Outlines tasks to manage your purchasing or procurement processes, including how purchase invoices and purchase orders work.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Correct or cancel a posted sales invoice - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-correct-cancel-sales-invoice</link>
-      <guid isPermaLink="false">7a88698786b1bb2e61eb6e82da79a8581d885c45</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>This article describes how to correct, undo, or cancel a posted sales invoice and apply a sales credit memo.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
