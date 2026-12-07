@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 08:27:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:01:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>What happens if you install all the apps in Business Central?</title>
+      <link>https://www.hougaard.com/what-happens-if-you-install-all-the-apps-in-business-central/</link>
+      <guid isPermaLink="false">e4a77a5239b6ef73229f9529cbef0a9704a66984</guid>
+      <pubDate>Mon, 07 Dec 2026 11:01:00 GMT</pubDate>
+      <description>Do you know the little voice in the back of your head, that asks weird questions? This weekend my little voice asked “What happens if you install all the apps in Business Central”? I decided to try an the question, so I built a auto-app-installer that just kept installing apps. How this turned out…</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.</title>
       <link>https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/</link>
@@ -631,14 +639,6 @@
       <pubDate>Mon, 16 Nov 2026 11:35:03 GMT</pubDate>
       <description>The documentation always reads cleaner than the first time you click through it. I set up Business Central mirroring to Fabric end to end on a 29.1 sandbox, screenshotted every step, and found three places where the screens and the docs do not quite agree. The post Business Central Mirroring to…</description>
       <source url="https://www.tharangac.com/feed">TharangaC</source>
-    </item>
-    <item>
-      <title>Going Stargazing with the Business Central Observatory</title>
-      <link>https://www.hougaard.com/going-stargazing-with-the-business-central-observatory/</link>
-      <guid isPermaLink="false">34513fb57f3ba88a888849744fb50939ac6770c8</guid>
-      <pubDate>Mon, 16 Nov 2026 11:01:00 GMT</pubDate>
-      <description>Eric “Waldo” Wauters has created a new, interesting MCP service called the BC Observatory. In this video, I go stargazing at the observatory. Join me:</description>
-      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
   </channel>
 </rss>
