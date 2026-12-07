@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 15:21:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:31:20 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central Blog Series: Word Add-in</title>
+      <link>https://yzhums.com/77067/</link>
+      <guid isPermaLink="false">5cbc5a425c77d83269e6081cdd57a45dbafdbf7d</guid>
+      <pubDate>Mon, 07 Dec 2026 00:31:20 GMT</pubDate>
+      <description>Articles in this series: Use improved features for report documents (New Word add-in……) Use improved features for report documents (New Word add-in……) Access report and request metadata in Word layouts Access report and request metadata in Word layouts Add data fields to report layouts using Word…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.</title>
       <link>https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/</link>
@@ -511,14 +519,6 @@
       <pubDate>Thu, 19 Nov 2026 12:31:43 GMT</pubDate>
       <description>Who's had their hand in the cookie jar? Track every expense claim in Microsoft Dynamics 365 Business Central, no AI agent needed. Smarter Cookie Series: Finance 10 Recipe card summary: an ordinary expense and a per diem trip, from entry to expense report to posting, without the Expense Agent.…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to hide the header and footer on a worksheet page to display more lines</title>
-      <link>https://yzhums.com/74858/</link>
-      <guid isPermaLink="false">6ae7c9e80e2c2752f25a0f03654dc343b7e104e9</guid>
-      <pubDate>Thu, 19 Nov 2026 01:37:34 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to hide the header and footer on a Worksheet page to show more content.A Worksheet page lets users view and manage entries in tabular or matrix form. Use it when custom filters or default field values provide…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>D365 Business Central Smarter Cookie: The Full Recipe for Expenses. Who Needs AI?</title>
