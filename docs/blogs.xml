@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:38:54 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)</title>
+      <link>https://yzhums.com/77813/</link>
+      <guid isPermaLink="false">e2955f5e4a04cb9eac42c291f74de1e6ec748cf3</guid>
+      <pubDate>Mon, 07 Dec 2026 23:38:54 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share a small update to the Business Central Admin Center, new filtering options in the Admin Center (Environments) As you might know, we can manage our Business Central environments from the Business Central Admin Center, such as creating new environments,…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>What happens if you install all the apps in Business Central?</title>
       <link>https://www.hougaard.com/what-happens-if-you-install-all-the-apps-in-business-central/</link>
@@ -527,14 +535,6 @@
       <pubDate>Fri, 20 Nov 2026 10:47:43 GMT</pubDate>
       <description>After more than 20 years working with Microsoft Dynamics NAV and Business Central, I’m watching AI change how we develop solutions, investigate issues, prepare documentation, and support customers. What does that mean for the people doing this work? I recently joined The Future of Work podcast to di</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to easily check users and their licenses (User Details)</title>
-      <link>https://yzhums.com/77046/</link>
-      <guid isPermaLink="false">619dce97ceb097b93d3e0737dce8082539af2d0e</guid>
-      <pubDate>Fri, 20 Nov 2026 01:31:41 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to easily check users and their assigned licenses. A few years ago, I discussed how to view all licensed users in Business Central. More details: Dynamics 365 Business Central: How to view all licensed users…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>D365 Business Central Smarter Cookie: Hand in the Cookie Jar? Track Expense Claims with No Agent</title>
