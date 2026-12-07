@@ -608,13 +608,5 @@
       <description>I tried Edit with Copilot in Business Central: it set up a price group, customer, item and prices from an Excel agreement, then saved the process as a skill.</description>
       <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
     </item>
-    <item>
-      <title>Fewer tools, better agents: curating the Dynamics 365 Business Central MCP catalog.</title>
-      <link>https://demiliani.com/2026/11/16/fewer-tools-better-agents-curating-the-dynamics-365-business-central-mcp-catalog/</link>
-      <guid isPermaLink="false">99b65e2f0af4d5183f20c1380f52aa292e440e92</guid>
-      <pubDate>Mon, 16 Nov 2026 13:52:57 GMT</pubDate>
-      <description>Model Context Protocol (MCP) makes it easy to turn REST APIs into tools that AI clients can discover, and that … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
   </channel>
 </rss>
