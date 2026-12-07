@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 208 of 208 (208 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 210 of 210 (210 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 08:35 | live | blogs | D365 Business Central | ✅ sent | [Copilots & Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.](https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/) | [Stefano Demiliani](https://demiliani.com/feed/) | `63a8e9ca-6a2e-4fe9-b6d8-907da039d086` |
+| 2026-12-07 08:35 | live | github | Recent Commits | ✅ sent | [Fix non-ASCII characters in generated release notes (#2460)](https://github.com/microsoft/AL-Go/commit/469888851d8aed0c8bf0c93dac9c7f40cf52d07a) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `192ff407-19a4-49bc-99a3-cc0bb41fdd0a` |
 | 2026-12-07 04:43 | live | blogs | D365 Business Central | ✅ sent | [Copilot Stopped Suggesting Item Substitutions. What Should Operations Change?](https://www.linkedin.com/pulse/copilot-stopped-suggesting-item-substitutions-what-should-saallvi-q0s9f) | [BCAIHUB (LinkedIn)](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `505a234d-2203-4886-9d1b-cad76e58f12d` |
 | 2026-12-07 00:37 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central Blog Series: Word Add-in](https://yzhums.com/77067/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `520d0b87-55ed-4e8f-b8a2-e5d6e421da0a` |
 | 2026-12-06 17:58 | live | blogs | D365 Business Central | ✅ sent | [Copilot Studio \| The Grant Moves to the Server](http://www.theworkbench.blog/2026/12/copilot-studio-grant-moves-to-server.html) | [The Dynamics GP Blogster](https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss) | `1ad3e5a2-4bd9-42cb-93ca-537a209157ba` |

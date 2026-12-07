@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 04:36:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:27:07 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.</title>
+      <link>https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/</link>
+      <guid isPermaLink="false">b453a2d1c8efd00bf02a3bfdad9bba7c78e07a79</guid>
+      <pubDate>Mon, 07 Dec 2026 08:27:07 GMT</pubDate>
+      <description>From large language models and Copilot Studio to production AI agents in Business Central. 🎪 The CronusConf Chronicles, part 1 … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>Copilot Stopped Suggesting Item Substitutions. What Should Operations Change?</title>
       <link>https://www.linkedin.com/pulse/copilot-stopped-suggesting-item-substitutions-what-should-saallvi-q0s9f</link>
