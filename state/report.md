@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 129 sources in 6.8s.
+Fetched 129 sources in 8.1s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -13,4 +13,4 @@ Fetched 129 sources in 6.8s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 35 | HTTP 403 | 2026-12-07 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 36 | HTTP 403 | 2026-12-07 |
