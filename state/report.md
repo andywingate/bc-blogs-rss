@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 8.7s.
+Fetched 129 sources in 8.0s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 74 | 119/121 |
+| blogs | 74 | 120/121 |
 | learn | 182 | 2/2 |
 | github | 32 | 6/6 |
 
@@ -13,5 +13,4 @@ Fetched 129 sources in 8.7s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 4 | HTTP 403 | 2026-12-07 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | HTTP 503 | 2026-12-07 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 5 | HTTP 403 | 2026-12-07 |
