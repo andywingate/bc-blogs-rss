@@ -616,21 +616,5 @@
       <description>Model Context Protocol (MCP) makes it easy to turn REST APIs into tools that AI clients can discover, and that … More</description>
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
     </item>
-    <item>
-      <title>Business Central Mirroring to Microsoft Fabric: Power BI, Monitoring and Running It Well</title>
-      <link>https://tharangac.com/2026/11/business-central-mirroring-to-microsoft-fabric-power-bi-monitoring-and-running-it-well.html</link>
-      <guid isPermaLink="false">2feadc899afd8e1782b3f6a51134e185c4c2044c</guid>
-      <pubDate>Mon, 16 Nov 2026 12:11:13 GMT</pubDate>
-      <description>Getting Business Central data into a lake used to be the hard part. Now the hard part is knowing it is still arriving. That shift sounds small. It changes what the job looks like. This is the second of two posts on the native Business Central integration with Microsoft Fabric in 2026 release wave…</description>
-      <source url="https://www.tharangac.com/feed">TharangaC</source>
-    </item>
-    <item>
-      <title>Business Central Mirroring to Microsoft Fabric – How It Actually Works</title>
-      <link>https://tharangac.com/2026/11/business-central-mirroring-to-microsoft-fabric-how-it-actually-works.html</link>
-      <guid isPermaLink="false">fa02c24ade95bc1b47057d44290b4071ac6780d6</guid>
-      <pubDate>Mon, 16 Nov 2026 12:08:48 GMT</pubDate>
-      <description>How many different ways have you moved Business Central data into a data lake over the last five years? Be honest about the ones you would rather never maintain again. I have seen most of them. Power BI reports pulling straight from API pages. Azure Data Factory pipelines calling OData endpoints…</description>
-      <source url="https://www.tharangac.com/feed">TharangaC</source>
-    </item>
   </channel>
 </rss>
