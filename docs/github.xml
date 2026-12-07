@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 08:25:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:35:55 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Recognize Application Test Library dependencies (#2485)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/beb7028d7cc724338625d8889e38f9f2980ba58f</link>
+      <guid isPermaLink="false">61b3fdc294d04d7eae59f395fbfcdad5b2c84cf2</guid>
+      <pubDate>Mon, 07 Dec 2026 13:35:55 GMT</pubDate>
+      <description>Recognize Application Test Library dependencies (#2485) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `f0f19cd53f5d65b39047c85fa81d859f0991eb49` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence |…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Fix non-ASCII characters in generated release notes (#2460)</title>
       <link>https://github.com/microsoft/AL-Go/commit/469888851d8aed0c8bf0c93dac9c7f40cf52d07a</link>
