@@ -600,13 +600,5 @@
       <description>A controller is reviewing a fixed asset journal before month-end. The amounts match the supporting worksheet, but one line uses the wrong depreciation book.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
     </item>
-    <item>
-      <title>From an Excel file to Business Central with Copilot, then to a reusable skill</title>
-      <link>https://techspheredynamics.com/2026/11/16/copilot-business-central-excel-to-skill/</link>
-      <guid isPermaLink="false">3a4d054b6f77c74266d88dadf54fbfbec39fb3ce</guid>
-      <pubDate>Mon, 16 Nov 2026 15:01:00 GMT</pubDate>
-      <description>I tried Edit with Copilot in Business Central: it set up a price group, customer, item and prices from an Excel agreement, then saved the process as a skill.</description>
-      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
-    </item>
   </channel>
 </rss>
