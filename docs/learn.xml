@@ -6,8 +6,32 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 13:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Business Process Planning Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/business-processes</link>
+      <guid isPermaLink="false">a32a206f78475fa94a65ec220f5bed3307467519</guid>
+      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Implementation Lifecycle Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview</link>
+      <guid isPermaLink="false">3cc793ad15322a3c4d4b7b281aae0a32c7d6221e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Implementation and Migration Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance</link>
+      <guid isPermaLink="false">260b75a9e45999b465fef84057e585c0344e55ed</guid>
+      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Migrating from .NET Framework to .NET Standard - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-migrate-from-dotnet-framework-to-dotnet-standard</link>
@@ -1438,78 +1462,6 @@
       <guid isPermaLink="false">06f67d503edf0dd53374f8629c715f0548c7abc1</guid>
       <pubDate>Tue, 17 Nov 2026 13:03:00 GMT</pubDate>
       <description>Get an overview of registered service items, grouped by customer, including serial numbers, variant codes, and the number of active contracts.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Process returns or cancellations - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-process-purchase-returns-cancellations</link>
-      <guid isPermaLink="false">b63a952f10be7656ada0bdfdbc671735088723f2</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Explains how to create and post a purchase credit memo when you want to return items to a vendor or cancel purchased services.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Record purchases with purchase invoices - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-how-record-purchases</link>
-      <guid isPermaLink="false">b080d2f89f95fad605f0f4edc0d7c42954ef57f2</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to purchase inventory, noninventory items, or resources by creating and posting purchase invoices or orders.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Create a customer sales order and sell products - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-sell-products</link>
-      <guid isPermaLink="false">a9f536dfc67bde8280db16612f24a6c8b6baa95c</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to create a sales order to record your agreement with a customer to sell or trade products under specific terms.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Overview of tasks to manage to purchase - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/purchasing-manage-purchasing</link>
-      <guid isPermaLink="false">7eae2a78a0a3a1c6e2c542bd6a3e01b587d30548</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Outlines tasks to manage your purchasing or procurement processes, including how purchase invoices and purchase orders work.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Sales Order Agent overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent</link>
-      <guid isPermaLink="false">794f756d198a0fa54b7c8d26667b56ce13bde5cc</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Learn about the sales order Copilot agent in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Set up Sales Order Agent - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup</link>
-      <guid isPermaLink="false">6c3bb05f165ecf45801f7358d7d724510746ddaf</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Set up Sales Order Agent in Business Central to process sales orders from customer emails. Learn how to activate and configure the agent.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Register new customers by creating a Customer Card - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-register-new-customers</link>
-      <guid isPermaLink="false">680ef31394495153ae2e353299e96765f1190ca1</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Describes how to create a customer card to register information about each new customer or client you sell to.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Overview of tasks to manage sales - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/sales-manage-sales</link>
-      <guid isPermaLink="false">4ef9ffa75c023f3501a26d9d15e87a122c298cef</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Read all about how to use Business Central's services to manage your customers' sales activities with sales invoices, orders, quotes, and more.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Reconcile customer payments with the cash receipt journal or from customer ledger entries - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually</link>
-      <guid isPermaLink="false">3a87df04caef31b26a01cb0d329d543f1de74fdd</guid>
-      <pubDate>Mon, 16 Nov 2026 19:04:00 GMT</pubDate>
-      <description>Apply customer cash receipts or refunds to one or more open customer ledger entries.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
   </channel>
