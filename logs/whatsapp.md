@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 207 of 207 (207 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 208 of 208 (208 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 04:43 | live | blogs | D365 Business Central | ✅ sent | [Copilot Stopped Suggesting Item Substitutions. What Should Operations Change?](https://www.linkedin.com/pulse/copilot-stopped-suggesting-item-substitutions-what-should-saallvi-q0s9f) | [BCAIHUB (LinkedIn)](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `505a234d-2203-4886-9d1b-cad76e58f12d` |
 | 2026-12-07 00:37 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central Blog Series: Word Add-in](https://yzhums.com/77067/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `520d0b87-55ed-4e8f-b8a2-e5d6e421da0a` |
 | 2026-12-06 17:58 | live | blogs | D365 Business Central | ✅ sent | [Copilot Studio \| The Grant Moves to the Server](http://www.theworkbench.blog/2026/12/copilot-studio-grant-moves-to-server.html) | [The Dynamics GP Blogster](https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss) | `1ad3e5a2-4bd9-42cb-93ca-537a209157ba` |
 | 2026-12-06 15:23 | live | blogs | D365 Business Central | ✅ sent | [Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.](https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/) | [Stefano Demiliani](https://demiliani.com/feed/) | `01d13079-1bba-4e8e-a19e-0923e517fdfb` |

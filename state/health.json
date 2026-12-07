@@ -397,11 +397,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 10,
+  "consecutive_failures": 11,
   "item_count": 20,
-  "last_attempt": "2026-12-07T04:33:18Z",
+  "last_attempt": "2026-12-07T04:43:39Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-07T04:33:18Z",
+  "last_error_at": "2026-12-07T04:43:39Z",
   "last_status": "403",
   "last_success": "2026-12-07",
   "name": "JAVIER ARMESTO",
@@ -442,12 +442,11 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-07T04:33:18Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-07T04:33:18Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-07",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",
@@ -735,7 +734,7 @@
   "last_status": "ok",
   "last_success": "2026-12-07",
   "name": "BCAIHUB (LinkedIn)",
-  "newest_item": "2026-12-02",
+  "newest_item": "2026-12-07",
   "site": "https://www.linkedin.com/newsletters/bc-ai-hub-7310211213844484096/"
  },
  "https://rss.app/feeds/FnC9psqfEc31R3a6.xml": {

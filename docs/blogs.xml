@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 00:31:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:36:02 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilot Stopped Suggesting Item Substitutions. What Should Operations Change?</title>
+      <link>https://www.linkedin.com/pulse/copilot-stopped-suggesting-item-substitutions-what-should-saallvi-q0s9f</link>
+      <guid isPermaLink="false">db7b307bc310be7ad62b14334aebb71eb3ac7ed7</guid>
+      <pubDate>Mon, 07 Dec 2026 04:36:02 GMT</pubDate>
+      <description>A user opens the Item Substitution Entry page expecting Business Central to recommend alternatives with Copilot. The action is no longer there.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central Blog Series: Word Add-in</title>
       <link>https://yzhums.com/77067/</link>
