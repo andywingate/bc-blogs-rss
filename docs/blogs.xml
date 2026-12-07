@@ -632,13 +632,5 @@
       <description>Eric “Waldo” Wauters has created a new, interesting MCP service called the BC Observatory. In this video, I go stargazing at the observatory. Join me:</description>
       <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
-    <item>
-      <title>Manage Per-Tenant Extensions in Business Central Admin Center: Install, Schedule, Update &amp; Uninstall</title>
-      <link>https://www.youtube.com/watch?v=lCgOkVp9_dU</link>
-      <guid isPermaLink="false">82ce1aa96924ab05a0d88a3fce84b3ea9daf9fd4</guid>
-      <pubDate>Mon, 16 Nov 2026 05:00:10 GMT</pubDate>
-      <description>Uploading per-tenant extensions (PTEs) is moving from the in-client Extension Management page to the Business Central Admin Center. Microsoft expects to remove the old upload path in 2027 release wave 1. In this video I take a simple Customer Loyalty extension through its whole lifecycle in the…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
-    </item>
   </channel>
 </rss>
