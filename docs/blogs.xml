@@ -632,13 +632,5 @@
       <description>How many different ways have you moved Business Central data into a data lake over the last five years? Be honest about the ones you would rather never maintain again. I have seen most of them. Power BI reports pulling straight from API pages. Azure Data Factory pipelines calling OData endpoints…</description>
       <source url="https://www.tharangac.com/feed">TharangaC</source>
     </item>
-    <item>
-      <title>Business Central Mirroring to Fabric: The Real Setup, Screen by Screen</title>
-      <link>https://tharangac.com/2026/11/business-central-mirroring-to-fabric-the-real-setup-screen-by-screen.html</link>
-      <guid isPermaLink="false">07cddbb808a22cf85e878d0430ae29b5f0354e7d</guid>
-      <pubDate>Mon, 16 Nov 2026 11:35:03 GMT</pubDate>
-      <description>The documentation always reads cleaner than the first time you click through it. I set up Business Central mirroring to Fabric end to end on a 29.1 sandbox, screenshotted every step, and found three places where the screens and the docs do not quite agree. The post Business Central Mirroring to…</description>
-      <source url="https://www.tharangac.com/feed">TharangaC</source>
-    </item>
   </channel>
 </rss>
