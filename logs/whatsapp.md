@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 240 of 240 (240 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 241 of 241 (241 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 13:28 | live | blogs | D365 Business Central | ✅ sent | [Copilot Studio \| The Switch That Breaks Environment Copy](http://www.theworkbench.blog/2026/12/copilot-studio-switch-that-breaks.html) | [The Dynamics GP Blogster](https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss) | `98a4b8de-06c1-415e-b2c4-38def43e1622` |
 | 2026-12-08 10:14 | live | github | Recent Commits | ✅ sent | [docs: add community integrations listing policy (#305)](https://github.com/microsoft/BCQuality/commit/0202fb122344e45b54742eb845bbb8503758e490) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0e656c90-e592-426d-980e-c54e63805250` |
 | 2026-12-08 09:29 | live | github | Recent Commits | ✅ sent | [docs: link community Azure DevOps runners from the integration refere…](https://github.com/microsoft/BCQuality/commit/69ca25f5fde70cb5aa0998fb784eeec6d1b63216) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `66737a97-816d-47d6-8a69-59cf740d750e` |
 | 2026-12-08 05:48 | live | blogs | D365 Business Central | ✅ sent | [Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super](https://www.youtube.com/shorts/8624QSsJXWA) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `957244c8-8b87-4704-bc6f-6ca827b2ffad` |
