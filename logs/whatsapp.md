@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 250 of 250 (250 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 251 of 251 (251 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 15:57 | live | github | Recent Commits | ✅ sent | [Restore filename labels for inherent-permissions samples (#311)](https://github.com/microsoft/BCQuality/commit/42c14dbbc3d09fed5bd174e79d92660ba738cb97) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `3d3441af-5eda-4363-b1bc-69a06cec0a51` |
 | 2026-12-08 15:38 | live | github | Recent Commits | ✅ sent | [Correct inherent permissions least-privilege guidance (#310)](https://github.com/microsoft/BCQuality/commit/4a4d43f4f230617182de30977cbbbaa28a806049) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0c7fcdb7-8e6c-415d-8232-e11736e124e3` |
 | 2026-12-08 15:38 | live | github | Recent Commits | ✅ sent | [Recognize schemas/ as a known top-level folder in the new-top-level f…](https://github.com/microsoft/BCQuality/commit/8c11ee0a052921e8bb62e5a35680a45f88b24d32) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `4a235529-77a9-46a5-949b-c5acc190633c` |
 | 2026-12-08 15:13 | live | blogs | D365 Business Central | ✅ sent | [1099s in Business Central: Getting 2026 Year-End Right](https://cynthiapriebe.com/1099s-in-business-central-getting-2026-year-end-right/?utm_source=rss&utm_medium=rss&utm_campaign=1099s-in-business-central-getting-2026-year-end-right) | [Sharing The Righter Way Cynthiapriebe.com](https://cynthiapriebe.com/feed/) | `5db51215-65fe-47d9-9042-60dfd84ff961` |

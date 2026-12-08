@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:52:50 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Restore filename labels for inherent-permissions samples (#311)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/42c14dbbc3d09fed5bd174e79d92660ba738cb97</link>
+      <guid isPermaLink="false">3ad897e72c0003c0cb8ef4a99280a6897b2ad260</guid>
+      <pubDate>Tue, 08 Dec 2026 15:52:50 GMT</pubDate>
+      <description>Restore filename labels for inherent-permissions samples (#311) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Correct inherent permissions least-privilege guidance (#310)</title>
       <link>https://github.com/microsoft/BCQuality/commit/4a4d43f4f230617182de30977cbbbaa28a806049</link>
@@ -302,14 +310,6 @@
       <guid isPermaLink="false">d4495e75a0166a895169f54e9f81ae119315b7c1</guid>
       <pubDate>Thu, 19 Nov 2026 12:17:57 GMT</pubDate>
       <description>knowledge(testing): ExpectedError must identify the intended error; substring matching and code-only checks (#280) Co-authored-by: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>fix: align READ domain examples and the event parameter addition arti…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/f771f2b908dd1088dc3fc998e63349969ce95e9b</link>
-      <guid isPermaLink="false">326c9c1e5376823fde35ba6bcfa5d88d57731143</guid>
-      <pubDate>Thu, 19 Nov 2026 12:17:50 GMT</pubDate>
-      <description>fix: align READ domain examples and the event parameter addition article (#281) - skills/read.md: the `domain` field listed values that no knowledge folder uses (ux, api, pipelines, supply-chain, manufacturing, jobs). List domains that exist and state that a file's domain is its…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
