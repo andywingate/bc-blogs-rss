@@ -402,12 +402,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -487,12 +486,11 @@
   "site": "https://learnbeyondbc.com"
  },
  "https://lubenheimer.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='lubenheimer.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='lubenheimer.com', port=443): Failed to establish a new",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "Lubenheimer",
   "newest_item": "2026-11-10",
@@ -519,12 +517,11 @@
   "site": "https://maique00.wixsite.com/blog/blog"
  },
  "https://mariolongo.com/index.php/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='mariolongo.com', port=443): Max retries exceeded with url: /index.php/feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mariolongo.com', port=443): Failed to establi",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "ML blog",
   "newest_item": "2026-02-25",
@@ -605,12 +602,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-10-21",
@@ -949,12 +945,11 @@
   "site": "https://visicnblog.wordpress.com"
  },
  "https://vld-bc.com/rss.xml": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 56,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='vld-bc.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='vld-bc.com', port=443) at 0x7130c84a6390>, 'Connection t",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "Navision & Dynamics 365 Business Central",
   "newest_item": "2026-11-03",
@@ -1027,12 +1022,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
@@ -1184,12 +1178,11 @@
   "site": "https://www.thedynamicsmindset.com/"
  },
  "https://www.wanamics.fr/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-08T23:13:19Z",
   "last_error": "HTTP 503",
   "last_error_at": "2026-12-08T23:13:19Z",
-  "last_status": "503",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "Wanamics",
   "newest_item": "2026-03-10",
