@@ -608,13 +608,5 @@
       <description>I pointed an MCP client at Microsoft's new Copilot Studio MCP server and asked it what tools it had. It answered with nine, and not one of the nine appears in the documentation. That is not a bug, and by the end of this you will see why it is close to unavoidable. It is also the first thing that…</description>
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
-    <item>
-      <title>YAMPI (Dynamics 365 Business Central Admin MCP Server) version 2.0.x: a ground-up refresh.</title>
-      <link>https://demiliani.com/2026/11/17/yampi-dynamics-365-business-central-admin-mcp-server-version-2-0-x-a-ground-up-refresh/</link>
-      <guid isPermaLink="false">801a2d9d1bd7bee6f54ec474e086c07b3c27d80e</guid>
-      <pubDate>Tue, 17 Nov 2026 11:35:36 GMT</pubDate>
-      <description>YAMPI (the open source D365 Business Central Admin MCP Server I’ve released last year at Directions EMEA) lets AI assistants … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
   </channel>
 </rss>
