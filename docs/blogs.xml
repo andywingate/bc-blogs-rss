@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 04:51:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:48:10 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super</title>
+      <link>https://www.youtube.com/shorts/8624QSsJXWA</link>
+      <guid isPermaLink="false">5d6c55d15c03bb17f4197ea2374eeb50c3f0e215</guid>
+      <pubDate>Tue, 08 Dec 2026 05:48:10 GMT</pubDate>
+      <description>Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super specific in the information #Microsoft #Copilot#BusinessCentral #D365 #PowerPlatformPartner</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
+    </item>
     <item>
       <title>BC Financial Reports in action: a real IFRS 18 use case from D365PPUG London</title>
       <link>https://bcforfinance.com/post/bc-financial-reports-in-action-a-real-ifrs-18-use-case-from-d365ppug-london</link>
