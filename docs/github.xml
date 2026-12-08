@@ -264,13 +264,5 @@
       <description>knowledge(error-handling): a bare [TryFunction] call propagates its error (#211) * knowledge(error-handling): a bare [TryFunction] call propagates its error The review agent repeatedly flagged bare calls to [TryFunction] procedures (e.g. the System Application "Xml Validation" Try* APIs) as…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/187a3f0e03d9d42eb7dc163fcee15e34879d0459</link>
-      <guid isPermaLink="false">12e7638cdd8206decd4e9ba3049926ef902385c9</guid>
-      <pubDate>Tue, 17 Nov 2026 09:54:06 GMT</pubDate>
-      <description>Bump @github/copilot from 1.0.104 to 1.0.105 in /Actions (#2447) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.104 to 1.0.105. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
