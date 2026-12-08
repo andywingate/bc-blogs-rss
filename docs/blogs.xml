@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:12:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>1099s in Business Central: Getting 2026 Year-End Right</title>
+      <link>https://cynthiapriebe.com/1099s-in-business-central-getting-2026-year-end-right/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=1099s-in-business-central-getting-2026-year-end-right</link>
+      <guid isPermaLink="false">23e47ea0750e8602c4c41682ddc2ad77711ac554</guid>
+      <pubDate>Tue, 08 Dec 2026 15:12:00 GMT</pubDate>
+      <description>If you only work with 1099s once a year, bookmark this one. Here’s what’s different for the 2026 forms you’ll send in January 2027, in plain language: The update matters to everyone, not just those paying tips. Microsoft has confirmed that its tax year 2026 regulatory update is coming in version…</description>
+      <source url="https://cynthiapriebe.com/feed/">Sharing The Righter Way Cynthiapriebe.com</source>
+    </item>
     <item>
       <title>Copilot Studio | The Switch That Breaks Environment Copy</title>
       <link>http://www.theworkbench.blog/2026/12/copilot-studio-switch-that-breaks.html</link>
