@@ -600,13 +600,5 @@
       <description>Kim’s Korner · Hiding in Plain Sight, Article 5 of 7 | By Kim Dallefeld, Microsoft MVP A support ticket arrives. The credit limit column is too far to the right on the customer list, and could someone please move it. The ticket gets logged, prioritized, assigned, scheduled into a sprint, tested in…</description>
       <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
     </item>
-    <item>
-      <title>Copilot Studio | Five Tools, Fifty-One Actions</title>
-      <link>http://www.theworkbench.blog/2026/11/copilot-studio-five-tools-fifty-one.html</link>
-      <guid isPermaLink="false">22f86552a3192acd80ceaa1cada169731261d00a</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 GMT</pubDate>
-      <description>I pointed an MCP client at Microsoft's new Copilot Studio MCP server and asked it what tools it had. It answered with nine, and not one of the nine appears in the documentation. That is not a bug, and by the end of this you will see why it is close to unavoidable. It is also the first thing that…</description>
-      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
-    </item>
   </channel>
 </rss>
