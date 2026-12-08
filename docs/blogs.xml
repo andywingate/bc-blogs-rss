@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 03:48:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:51:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>BC Financial Reports in action: a real IFRS 18 use case from D365PPUG London</title>
+      <link>https://bcforfinance.com/post/bc-financial-reports-in-action-a-real-ifrs-18-use-case-from-d365ppug-london</link>
+      <guid isPermaLink="false">f7a72fd5fdb2578fcec0822505b6777ebab0bf6e</guid>
+      <pubDate>Tue, 08 Dec 2026 04:51:00 GMT</pubDate>
+      <description>At D365PPUG London on 7 December, I showed a Business Central audience a real use case for BC Financial Reports: one company's IFRS 18 statements, built and run live in standard BC. No extensions, no spreadsheets.</description>
+      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
+    </item>
     <item>
       <title>Before Your AL Extension Calls AI, Check the Copilot Quota</title>
       <link>https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof</link>
