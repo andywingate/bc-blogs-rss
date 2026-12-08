@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 248 of 248 (248 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 250 of 250 (250 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 15:38 | live | github | Recent Commits | ✅ sent | [Correct inherent permissions least-privilege guidance (#310)](https://github.com/microsoft/BCQuality/commit/4a4d43f4f230617182de30977cbbbaa28a806049) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0c7fcdb7-8e6c-415d-8232-e11736e124e3` |
+| 2026-12-08 15:38 | live | github | Recent Commits | ✅ sent | [Recognize schemas/ as a known top-level folder in the new-top-level f…](https://github.com/microsoft/BCQuality/commit/8c11ee0a052921e8bb62e5a35680a45f88b24d32) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `4a235529-77a9-46a5-949b-c5acc190633c` |
 | 2026-12-08 15:13 | live | blogs | D365 Business Central | ✅ sent | [1099s in Business Central: Getting 2026 Year-End Right](https://cynthiapriebe.com/1099s-in-business-central-getting-2026-year-end-right/?utm_source=rss&utm_medium=rss&utm_campaign=1099s-in-business-central-getting-2026-year-end-right) | [Sharing The Righter Way Cynthiapriebe.com](https://cynthiapriebe.com/feed/) | `5db51215-65fe-47d9-9042-60dfd84ff961` |
 | 2026-12-08 14:58 | live | github | Recent Commits | ✅ sent | [Add AL review guidance for sales, purchasing, and pricing (#296)](https://github.com/microsoft/BCQuality/commit/ceaf9ff627da9c5a97b28947983df9c5033ecf1a) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `c9bb932f-dba1-4e41-b456-07f4af23fdcf` |
 | 2026-12-08 14:39 | live | github | Recent Commits | ✅ sent | [Add Business Central guidance for inventory-warehouse (#295)](https://github.com/microsoft/BCQuality/commit/b83b09ddaa2abcc28538b0946585d840f9e07e3d) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `35214b3d-7c4d-4968-949b-6eca795f3ae6` |

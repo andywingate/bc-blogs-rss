@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 14:50:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:30:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Correct inherent permissions least-privilege guidance (#310)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/4a4d43f4f230617182de30977cbbbaa28a806049</link>
+      <guid isPermaLink="false">b311ff1e099144da8562157aed893dccdde7a6e4</guid>
+      <pubDate>Tue, 08 Dec 2026 15:30:00 GMT</pubDate>
+      <description>Correct inherent permissions least-privilege guidance (#310) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Recognize schemas/ as a known top-level folder in the new-top-level f…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/8c11ee0a052921e8bb62e5a35680a45f88b24d32</link>
+      <guid isPermaLink="false">3a12673156decccfa8a6820f3609683f21081b3f</guid>
+      <pubDate>Tue, 08 Dec 2026 15:29:18 GMT</pubDate>
+      <description>Recognize schemas/ as a known top-level folder in the new-top-level flag (#309) schemas/ was added in #182 but never added to the new-top-level guard, so the flag message omitted it from the known-root list and the workflow's ALLOWED_DIRS would flag new files under schemas/. Co-authored-by: Claude…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Add AL review guidance for sales, purchasing, and pricing (#296)</title>
       <link>https://github.com/microsoft/BCQuality/commit/ceaf9ff627da9c5a97b28947983df9c5033ecf1a</link>
@@ -303,14 +319,6 @@
       <pubDate>Thu, 19 Nov 2026 11:46:20 GMT</pubDate>
       <description>Implement retry logic for GitHub App token requests to handle transient errors (#2444) ### ❔What, Why &amp; How `GetGitHubAppAuthToken` in `Actions/Github-Helper.psm1` exchanges a GitHub App JWT for an installation token with two requests that were not retried: `GET /repos/{owner}/{repo}/installation`…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
-    <item>
-      <title>knowledge(performance): Get behind a key-is-set check in and-conditio…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/398bece9cc0c50ef1e061fa53b3c907bbd6d9479</link>
-      <guid isPermaLink="false">193d623cb0e55d35f936d31a215e78ae5cb96f94</guid>
-      <pubDate>Wed, 18 Nov 2026 09:17:45 GMT</pubDate>
-      <description>knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call (#275) * knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call Extend the no-short-circuit rule with the case where Rec.Get is the dependent operand behind a Key &lt;&gt; 0 / ''…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
 </rss>
