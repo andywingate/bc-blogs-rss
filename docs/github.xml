@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 14:37:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:50:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Add AL review guidance for sales, purchasing, and pricing (#296)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/ceaf9ff627da9c5a97b28947983df9c5033ecf1a</link>
+      <guid isPermaLink="false">71f1565914db493c170faab1800b41e1ecd85d2e</guid>
+      <pubDate>Tue, 08 Dec 2026 14:50:44 GMT</pubDate>
+      <description>Add AL review guidance for sales, purchasing, and pricing (#296) * Add Business Central guidance for sales-purchase-pricing Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Make pricing and prepayment examples self-contained Co-authored-by: Copilot…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Add Business Central guidance for inventory-warehouse (#295)</title>
       <link>https://github.com/microsoft/BCQuality/commit/b83b09ddaa2abcc28538b0946585d840f9e07e3d</link>
