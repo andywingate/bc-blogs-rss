@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 7.7s.
+Fetched 129 sources in 7.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 74 | 119/121 |
+| blogs | 73 | 119/121 |
 | learn | 182 | 2/2 |
 | github | 32 | 6/6 |
 
@@ -13,5 +13,5 @@ Fetched 129 sources in 7.7s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [Business Central explained](https://bc365.co/feed/) | 8 | not a feed (SAXParseException) | 2026-12-08 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 4 | HTTP 403 | 2026-12-08 |
+| [Business Central explained](https://bc365.co/feed/) | 9 | not a feed (SAXParseException) | 2026-12-08 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 5 | HTTP 403 | 2026-12-08 |

@@ -592,13 +592,5 @@
       <description>YAMPI (the open source D365 Business Central Admin MCP Server I’ve released last year at Directions EMEA) lets AI assistants … More</description>
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
     </item>
-    <item>
-      <title>Business Central 29.1 Adds Fixed Asset Journal Approvals. What Should Finance Review?</title>
-      <link>https://www.linkedin.com/pulse/business-central-291-adds-fixed-asset-journal-what-should-saallvi-a2t5f</link>
-      <guid isPermaLink="false">3cef3592fad79feee909c69e4013f547b83d0ea8</guid>
-      <pubDate>Tue, 17 Nov 2026 02:30:04 GMT</pubDate>
-      <description>A controller is reviewing a fixed asset journal before month-end. The amounts match the supporting worksheet, but one line uses the wrong depreciation book.</description>
-      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
   </channel>
 </rss>
