@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 242 of 242 (242 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 243 of 243 (243 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 14:14 | live | github | Recent Commits | ✅ sent | [Add AL guidance for data imports and document integrations (#298)](https://github.com/microsoft/BCQuality/commit/cbf371a42b77885dc7d5faa64a4d7af61fffb465) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `016f8711-bfdc-4744-9e6b-392b8720cda2` |
 | 2026-12-08 13:48 | live | github | Recent Commits | ✅ sent | [Add AL review guidance for manufacturing and projects (#297)](https://github.com/microsoft/BCQuality/commit/0c98d247b39735596765940587375bc89b2850b5) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `c73b106f-65b2-4e99-9925-30ca2efea076` |
 | 2026-12-08 13:28 | live | blogs | D365 Business Central | ✅ sent | [Copilot Studio \| The Switch That Breaks Environment Copy](http://www.theworkbench.blog/2026/12/copilot-studio-switch-that-breaks.html) | [The Dynamics GP Blogster](https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss) | `98a4b8de-06c1-415e-b2c4-38def43e1622` |
 | 2026-12-08 10:14 | live | github | Recent Commits | ✅ sent | [docs: add community integrations listing policy (#305)](https://github.com/microsoft/BCQuality/commit/0202fb122344e45b54742eb845bbb8503758e490) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0e656c90-e592-426d-980e-c54e63805250` |
