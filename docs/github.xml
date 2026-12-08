@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 10:04:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:44:16 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Add AL review guidance for manufacturing and projects (#297)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/0c98d247b39735596765940587375bc89b2850b5</link>
+      <guid isPermaLink="false">792d54d1b272c951a1e74de52a1c1badb9b3afb7</guid>
+      <pubDate>Tue, 08 Dec 2026 13:44:16 GMT</pubDate>
+      <description>Add AL review guidance for manufacturing and projects (#297) * Add Business Central guidance for manufacturing-projects Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Carry project source fields through to the job ledger Co-authored-by: Copilot…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>docs: add community integrations listing policy (#305)</title>
       <link>https://github.com/microsoft/BCQuality/commit/0202fb122344e45b54742eb845bbb8503758e490</link>

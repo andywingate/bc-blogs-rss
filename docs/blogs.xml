@@ -592,21 +592,5 @@
       <description>Editar con Copilot en Business Central: crea grupo de precios, cliente, producto y precios desde un Excel, y luego guarda el proceso como skill.</description>
       <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
     </item>
-    <item>
-      <title>First Look at AL 30.0: What's Coming in Business Central 2027 Wave 1</title>
-      <link>https://ssosic.com/development/first-look-at-al-30-0-business-central-2027-wave-1/</link>
-      <guid isPermaLink="false">ece4f0c4207d1295926aaadb847e2fe9349a91f6</guid>
-      <pubDate>Tue, 17 Nov 2026 13:47:32 GMT</pubDate>
-      <description>The first AL Language builds for Business Central 2027 release wave 1 are out, and the version jumped from 18 to 30. I ran the 30.0 compiler and language server against real code - multi-field ModifyAll, Markdown page fields, and the new formatter that will touch files you didn't change.</description>
-      <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
-    </item>
-    <item>
-      <title>Move the Column Yourself: Personalization Versus Configuration</title>
-      <link>https://kimdandnavbc.com/move-the-column-yourself-personalization-versus-configuration/</link>
-      <guid isPermaLink="false">351650c8e00f5f1143c796d657dc539b0ef04bca</guid>
-      <pubDate>Tue, 17 Nov 2026 13:45:34 GMT</pubDate>
-      <description>Kim’s Korner · Hiding in Plain Sight, Article 5 of 7 | By Kim Dallefeld, Microsoft MVP A support ticket arrives. The credit limit column is too far to the right on the customer list, and could someone please move it. The ticket gets logged, prioritized, assigned, scheduled into a sprint, tested in…</description>
-      <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
-    </item>
   </channel>
 </rss>
