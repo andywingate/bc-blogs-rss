@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 23.5s.
+Fetched 129 sources in 8.3s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 76 | 118/121 |
+| blogs | 76 | 119/121 |
 | learn | 182 | 2/2 |
 | github | 32 | 6/6 |
 
@@ -13,6 +13,5 @@ Fetched 129 sources in 23.5s.
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [Business Central explained](https://bc365.co/feed/) | 29 | not a feed (SAXParseException) | 2026-12-08 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 25 | HTTP 403 | 2026-12-08 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x75849a246900 | 2026-12-08 |
+| [Business Central explained](https://bc365.co/feed/) | 30 | not a feed (SAXParseException) | 2026-12-08 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 26 | HTTP 403 | 2026-12-08 |
