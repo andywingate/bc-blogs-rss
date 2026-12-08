@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 238 of 238 (238 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 239 of 239 (239 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 09:29 | live | github | Recent Commits | ✅ sent | [docs: link community Azure DevOps runners from the integration refere…](https://github.com/microsoft/BCQuality/commit/69ca25f5fde70cb5aa0998fb784eeec6d1b63216) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `66737a97-816d-47d6-8a69-59cf740d750e` |
 | 2026-12-08 05:48 | live | blogs | D365 Business Central | ✅ sent | [Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super](https://www.youtube.com/shorts/8624QSsJXWA) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `957244c8-8b87-4704-bc6f-6ca827b2ffad` |
 | 2026-12-08 04:58 | live | blogs | D365 Business Central | ✅ sent | [BC Financial Reports in action: a real IFRS 18 use case from D365PPUG London](https://bcforfinance.com/post/bc-financial-reports-in-action-a-real-ifrs-18-use-case-from-d365ppug-london) | [Business Central For Finance](https://bcforfinance.com/feed) | `a12a010f-4b54-45cd-a567-388d34117e13` |
 | 2026-12-08 03:59 | live | blogs | D365 Business Central | ✅ sent | [Before Your AL Extension Calls AI, Check the Copilot Quota](https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof) | [BCAIHUB (LinkedIn)](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `7184f8d8-998a-4131-8d47-31d6533aabe7` |
