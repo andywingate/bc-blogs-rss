@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 235 of 235 (235 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 236 of 236 (236 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 03:59 | live | blogs | D365 Business Central | ✅ sent | [Before Your AL Extension Calls AI, Check the Copilot Quota](https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof) | [BCAIHUB (LinkedIn)](https://rss.app/feeds/Er0fCokWibhzjMMt.xml) | `7184f8d8-998a-4131-8d47-31d6533aabe7` |
 | 2026-12-07 23:41 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)](https://yzhums.com/77813/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `eb3f501e-d63e-43f4-a073-88750611a3e4` |
 | 2026-12-07 19:39 | live | learn | MS Learn Updates | ✅ sent | [Business Central Business Process Planning Guide - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/business-processes) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `5f9f8709-1e89-46b8-8e8f-b764283591cd` |
 | 2026-12-07 19:39 | live | learn | MS Learn Updates | ✅ sent | [Business Central Implementation Lifecycle Guide - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `79b630ce-ddbe-485d-9535-5e35fe774bc8` |

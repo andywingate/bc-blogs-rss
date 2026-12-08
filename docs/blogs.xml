@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 23:38:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:48:04 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Before Your AL Extension Calls AI, Check the Copilot Quota</title>
+      <link>https://www.linkedin.com/pulse/before-your-al-extension-calls-ai-check-copilot-quota-ammolh-saallvi-qwzof</link>
+      <guid isPermaLink="false">490befaa2185fa43bc8400269975b2917c388e0e</guid>
+      <pubDate>Tue, 08 Dec 2026 03:48:04 GMT</pubDate>
+      <description>An AI action in Business Central may perform several steps before it calls the model. It might collect document lines, remove sensitive fields, assemble instructions and prepare the response page.</description>
+      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)</title>
       <link>https://yzhums.com/77813/</link>
