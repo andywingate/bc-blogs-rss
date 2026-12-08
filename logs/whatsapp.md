@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 245 of 245 (245 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 246 of 246 (246 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 14:39 | live | github | Recent Commits | ✅ sent | [Add Business Central guidance for inventory-warehouse (#295)](https://github.com/microsoft/BCQuality/commit/b83b09ddaa2abcc28538b0946585d840f9e07e3d) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `35214b3d-7c4d-4968-949b-6eca795f3ae6` |
 | 2026-12-08 14:29 | live | github | Recent Commits | ✅ sent | [Add AL guidance for Service, Subscription Billing and Shopify (#294)](https://github.com/microsoft/BCQuality/commit/4ba7b9ae46c91c32c2db5b42cac534bef9c66f4e) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `214289e1-e53f-4828-91f9-d47555c4c178` |
 | 2026-12-08 14:29 | live | github | Recent Commits | ✅ sent | [Add AL review guidance for Finance extensions (#299)](https://github.com/microsoft/BCQuality/commit/4602762aa0af56b6495576741b6a20b6b3c5db25) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `57e0e37d-f0de-430e-a51a-c38340c46381` |
 | 2026-12-08 14:14 | live | github | Recent Commits | ✅ sent | [Add AL guidance for data imports and document integrations (#298)](https://github.com/microsoft/BCQuality/commit/cbf371a42b77885dc7d5faa64a4d7af61fffb465) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `016f8711-bfdc-4744-9e6b-392b8720cda2` |
