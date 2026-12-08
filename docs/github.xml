@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 09:19:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:04:30 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>docs: add community integrations listing policy (#305)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/0202fb122344e45b54742eb845bbb8503758e490</link>
+      <guid isPermaLink="false">bfa9ddeeaa4c277a878f13cd87b5e370d631dba7</guid>
+      <pubDate>Tue, 08 Dec 2026 10:04:30 GMT</pubDate>
+      <description>docs: add community integrations listing policy (#305) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>docs: link community Azure DevOps runners from the integration refere…</title>
       <link>https://github.com/microsoft/BCQuality/commit/69ca25f5fde70cb5aa0998fb784eeec6d1b63216</link>
