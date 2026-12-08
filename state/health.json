@@ -287,11 +287,11 @@
  },
  "https://feeds.buzzsprout.com/2032825.rss": {
   "consecutive_failures": 0,
-  "item_count": 48,
+  "item_count": 49,
   "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "Window on Technology - Tobias Fenster (Podcast)",
-  "newest_item": "2026-11-23",
+  "newest_item": "2026-12-08",
   "site": "https://tobiasfenster.io"
  },
  "https://fluxxus.nl/feed/": {
@@ -402,12 +402,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-08T16:58:13Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-08T16:58:13Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-08",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -436,22 +435,23 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 5,
+  "last_attempt": "2026-12-08T17:12:41Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-08T15:13:43Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-08T17:12:41Z",
+  "last_status": "202",
   "last_success": "2026-12-08",
   "name": "Katson.com",
   "newest_item": "2026-07-17",
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 10,
-  "last_attempt": "2026-12-08T16:58:13Z",
+  "last_attempt": "2026-12-08T17:12:41Z",
   "last_error": "HTTP 502",
-  "last_error_at": "2026-12-08T16:58:13Z",
+  "last_error_at": "2026-12-08T17:12:41Z",
   "last_status": "502",
   "last_success": "2026-12-08",
   "name": "kimdandnavbc.com",
@@ -1055,11 +1055,12 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-08T17:12:41Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-08T15:13:43Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-08T17:12:41Z",
+  "last_status": "202",
   "last_success": "2026-12-08",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
