@@ -264,13 +264,5 @@
       <description>knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call (#275) * knowledge(performance): Get behind a key-is-set check in and-condition wastes a DB call Extend the no-short-circuit rule with the case where Rec.Get is the dependent operand behind a Key &lt;&gt; 0 / ''…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>knowledge(error-handling): a bare [TryFunction] call propagates its e…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/90540bb901abb89de6d075a4014389df73ab8b64</link>
-      <guid isPermaLink="false">40db17130a9f85244c00c418ab7faccfff2c4018</guid>
-      <pubDate>Tue, 17 Nov 2026 10:17:43 GMT</pubDate>
-      <description>knowledge(error-handling): a bare [TryFunction] call propagates its error (#211) * knowledge(error-handling): a bare [TryFunction] call propagates its error The review agent repeatedly flagged bare calls to [TryFunction] procedures (e.g. the System Application "Xml Validation" Try* APIs) as…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
