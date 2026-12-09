@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 10:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:10:43 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>How to Connect Business Central MCP to Claude Desktop</title>
+      <link>https://msdynamicsblogs.com/uncategorized/how-to-connect-business-central-mcp-to-claude-desktop/</link>
+      <guid isPermaLink="false">f84a8e62d8b7a6c3f9dd5d848a4e10e9e007ce60</guid>
+      <pubDate>Wed, 09 Dec 2026 14:10:43 GMT</pubDate>
+      <description>Business Central now ships with a […]</description>
+      <source url="https://msdynamicsblogs.com/feed/">MS Dynamics Blogs (Dynamics Insights)</source>
+    </item>
     <item>
       <title>Extension Management Gets Two Practical Upgrades in Business Central</title>
       <link>http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html</link>
