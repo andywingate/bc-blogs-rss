@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 07:17:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ALDC: from assisted agents to an agent factory</title>
+      <link>https://techspheredynamics.com/2026/12/09/aldc-from-assisted-agents-to-an-agent-factory/</link>
+      <guid isPermaLink="false">54f1126aa3d15a0793c3cbff56895ab69245ece2</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <description>For a long time, working with agents in AL has meant having a person next to every step: to launch them, to validate what they did, and to review the result. With ALDC on Claude Code I wanted to take another step: from a set of assisted agents to an agent factory. A factory that […]</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)</title>
       <link>https://yzhums.com/77838/</link>
