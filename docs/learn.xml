@@ -9,30 +9,6 @@
     <lastBuildDate>Wed, 09 Dec 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
     <item>
-      <title>Business Central Online Data Migration Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data</link>
-      <guid isPermaLink="false">c66ab3ae23cd250e8f5e912b4a05ae7b8e0e639a</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central Implementation Lifecycle Guide - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview</link>
-      <guid isPermaLink="false">bea09834ae2683c4a04c7e7035f28337f2086981</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central Implementation and Migration Guide - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance</link>
-      <guid isPermaLink="false">5e1ece72ff4e8c5ad7e08a73a4d4f230b7c4e72a</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Reconcile bank accounts - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately</link>
       <guid isPermaLink="false">1c6afab4c3d7c21d6b042a68fd1a61f40a14f6aa</guid>
@@ -142,6 +118,22 @@
       <guid isPermaLink="false">a32a206f78475fa94a65ec220f5bed3307467519</guid>
       <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
       <description>Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Implementation Lifecycle Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview</link>
+      <guid isPermaLink="false">3cc793ad15322a3c4d4b7b281aae0a32c7d6221e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Plan a Business Central implementation or migration, define project responsibilities, test your processes, and prepare your users and support team for go-live.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Implementation and Migration Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance</link>
+      <guid isPermaLink="false">260b75a9e45999b465fef84057e585c0344e55ed</guid>
+      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -761,6 +753,14 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>Manage and Submit Business Central Offers FAQ - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-offer</link>
+      <guid isPermaLink="false">35e662a737c575276c6cf3af3f473da2a864666d</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to submit and publish Business Central offers in Partner Center, update Marketplace listings, and monitor technical validation results.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Business Central Technical Validation FAQ - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-faq</link>
       <guid isPermaLink="false">28f1ebdc880dfd93791540a2a34c799597f9bc22</guid>
@@ -806,6 +806,14 @@
       <guid isPermaLink="false">0b9fcca91be423cfd903d367c62c1ac4e5f6cf06</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Associate an existing Microsoft account with user account to achieve single sign-on between the Web client and Microsoft 365.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Monitoring Long-Running SQL Queries in the Event Log - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/monitor-long-running-sql-queries-event-log</link>
+      <guid isPermaLink="false">00f9a47e00e39d45dfb1d65a58dac5d72a17c903</guid>
+      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
+      <description>Monitor long-running SQL queries from Business Central Server in the Windows event log and Application Insights to investigate slow database operations.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
