@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 08:58:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:16:07 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Prepare BCQuality v1.11 content release (#313)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/39daa488c3eb2bb5ecf90df519a3768d8abe69ec</link>
+      <guid isPermaLink="false">dd955133aecbb041ff69684be9987d057d7ffc5f</guid>
+      <pubDate>Wed, 09 Dec 2026 09:16:07 GMT</pubDate>
+      <description>Prepare BCQuality v1.11 content release (#313) Align shipped coverage and routing, reconcile contributor credits, and document the pre-bump release checklist before setting both plugin manifests to 1.11.0. Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by:…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Bump @github/copilot from 1.0.114 to 1.0.118 in /Actions (#2494)</title>
       <link>https://github.com/microsoft/AL-Go/commit/9ae7779e42a702739c1f6469d434dbe5c8e55d92</link>
@@ -334,14 +342,6 @@
       <guid isPermaLink="false">57e27da96b1807fe72d1689407f72b1eff45e373</guid>
       <pubDate>Thu, 19 Nov 2026 12:39:04 GMT</pubDate>
       <description>Minor consistency fixes: bc-version format, CI permissions, community skill retrieval (#276) * Minor consistency fixes: bc-version format, CI permissions, community skill retrieval - Write bc-version as an unquoted open range in two performance articles ([16..], [23..]), matching every other…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>knowledge(testing): ExpectedError must identify the intended error; s…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/b4613eafba00ad35994ef1e7cba1b8b5839a1ed1</link>
-      <guid isPermaLink="false">d4495e75a0166a895169f54e9f81ae119315b7c1</guid>
-      <pubDate>Thu, 19 Nov 2026 12:17:57 GMT</pubDate>
-      <description>knowledge(testing): ExpectedError must identify the intended error; substring matching and code-only checks (#280) Co-authored-by: Claude Opus 5.5 &lt;noreply@anthropic.com&gt;</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
