@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 12:02:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:13:52 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Improve file handling in Update AL-Go System Files (#2273)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/540b9d005fc61ad35db5640110fa051dbe9d8143</link>
+      <guid isPermaLink="false">f670c1fdd3f25cf35b31687f94c9944bbfc6e583</guid>
+      <pubDate>Wed, 09 Dec 2026 13:13:52 GMT</pubDate>
+      <description>Improve file handling in Update AL-Go System Files (#2273) ### What, Why &amp; How Custom-template `customALGoFiles` settings previously took effect in consumer repositories only after a later update. Also, files present in the original AL-Go template but absent from the custom template were not…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Update signing tool and log its exit code (#2492)</title>
       <link>https://github.com/microsoft/AL-Go/commit/23ab9ca7d1a7c799e86001b084321e2c01b49d74</link>
