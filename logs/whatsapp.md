@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 256 of 256 (256 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 258 of 258 (258 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 08:43 | live | github | Recent Commits | ✅ sent | [Bump the external-dependencies group across 3 directories with 3 upda…](https://github.com/microsoft/AL-Go/commit/76f6226a31d1fcc2893b217d150320d8300495b6) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `0658d87e-d2ee-4a5f-843b-33fcb71f8faf` |
+| 2026-12-09 08:43 | live | github | Recent Commits | ✅ sent | [Isolate build resources and cleanup on shared Docker hosts (#2483)](https://github.com/microsoft/AL-Go/commit/1d518d97b613d54359b0f78ad75e8608931d5d83) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `39c8d55b-f0b3-4ecb-832f-116f34c0d8c6` |
 | 2026-12-09 08:04 | live | blogs | D365 Business Central | ✅ sent | [ALDC: from assisted agents to an agent factory](https://techspheredynamics.com/2026/12/09/aldc-from-assisted-agents-to-an-agent-factory/) | [Tech Sphere Dynamics](https://techspheredynamics.com/feed/) | `c5ea2ab9-0b44-4753-b0ba-97a5a811e7f2` |
 | 2026-12-09 07:24 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](https://yzhums.com/77838/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `87ac4510-d5fd-4540-ae88-f8824244b081` |
 | 2026-12-09 06:52 | live | github | Recent Commits | ✅ sent | [Fix pre-commit workflow action pinning compliance (#2496)](https://github.com/microsoft/AL-Go/commit/bcd3f85fa09b80102380ff4fa0948cf48f38a8aa) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `9de702c1-b4b6-4f11-b9e2-978a4a09a5c9` |

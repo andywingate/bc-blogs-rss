@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 06:36:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:39:36 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bump the external-dependencies group across 3 directories with 3 upda…</title>
+      <link>https://github.com/microsoft/AL-Go/commit/76f6226a31d1fcc2893b217d150320d8300495b6</link>
+      <guid isPermaLink="false">a0401d16cf36c19b9e16ad4b80013d731e1c8ec0</guid>
+      <pubDate>Wed, 09 Dec 2026 08:39:36 GMT</pubDate>
+      <description>Bump the external-dependencies group across 3 directories with 3 updates (#2499) Bumps the external-dependencies group with 3 updates in the /.github/workflows directory: [actions/setup-node](https://github.com/actions/setup-node),…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Isolate build resources and cleanup on shared Docker hosts (#2483)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/1d518d97b613d54359b0f78ad75e8608931d5d83</link>
+      <guid isPermaLink="false">cdcef76079d28564972aefbd772ef2d8bbd1aca0</guid>
+      <pubDate>Wed, 09 Dec 2026 08:29:17 GMT</pubDate>
+      <description>Isolate build resources and cleanup on shared Docker hosts (#2483) ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Give each build job a unique GUID-based container/compiler-folder name, persisted across its steps, so parallel build modes no…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Fix pre-commit workflow action pinning compliance (#2496)</title>
       <link>https://github.com/microsoft/AL-Go/commit/bcd3f85fa09b80102380ff4fa0948cf48f38a8aa</link>
