@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 277 of 277 (277 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 278 of 278 (278 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 13:57 | live | github | Recent Commits | ✅ sent | [Add missing settings to JSON schema (#2451)](https://github.com/microsoft/AL-Go/commit/da51dc4cc0dfc1b0eea35ab154cfb29196022220) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `ed95489b-d365-4baf-b2ee-abcbf340db90` |
 | 2026-12-09 13:44 | live | learn | MS Learn Updates | ✅ sent | [Page Background Tasks in Business Central - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `e1b3250f-1320-44ac-808f-8cc12665cda2` |
 | 2026-12-09 13:44 | live | learn | MS Learn Updates | ✅ sent | [Subscribing to events - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-subscribing-to-events) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `fbe62cc9-ea70-41eb-8522-734b054321f9` |
 | 2026-12-09 13:33 | live | learn | MS Learn Updates | ✅ sent | [Using Queries Instead of Record Variables - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `276934da-e7d3-4ced-84c6-59820ae64fb5` |

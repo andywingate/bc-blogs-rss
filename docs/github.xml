@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 13:28:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:53:57 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Add missing settings to JSON schema (#2451)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/da51dc4cc0dfc1b0eea35ab154cfb29196022220</link>
+      <guid isPermaLink="false">9a56f1b75fd1c2cf1c50c0b6d87792feb156ab18</guid>
+      <pubDate>Wed, 09 Dec 2026 13:53:57 GMT</pubDate>
+      <description>Add missing settings to JSON schema (#2451) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Several supported settings were documented but absent from the JSON schema. Add definitions for the analyzer flags, CI/CD branch filters,…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Add top-level token permissions to issue workflows (#2446)</title>
       <link>https://github.com/microsoft/AL-Go/commit/e424a39f3015870f95841f0ef708ece68f7a11c1</link>
@@ -375,14 +383,6 @@
       <pubDate>Thu, 19 Nov 2026 12:39:04 GMT</pubDate>
       <description>Minor consistency fixes: bc-version format, CI permissions, community skill retrieval (#276) * Minor consistency fixes: bc-version format, CI permissions, community skill retrieval - Write bc-version as an unquoted open range in two performance articles ([16..], [23..]), matching every other…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Implement retry logic for GitHub App token requests to handle transie…</title>
-      <link>https://github.com/microsoft/AL-Go/commit/403f36ab563291207687c513c8dedd93f683f8ce</link>
-      <guid isPermaLink="false">117e79f70640e04047dd1e0bfcc14a9f95c25c67</guid>
-      <pubDate>Thu, 19 Nov 2026 11:46:20 GMT</pubDate>
-      <description>Implement retry logic for GitHub App token requests to handle transient errors (#2444) ### ❔What, Why &amp; How `GetGitHubAppAuthToken` in `Actions/Github-Helper.psm1` exchanges a GitHub App JWT for an installation token with two requests that were not retried: `GET /repos/{owner}/{repo}/installation`…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
   </channel>
 </rss>
