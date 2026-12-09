@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 128 sources in 19.1s.
+Fetched 128 sources in 13.2s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -14,8 +14,8 @@ Fetched 128 sources in 19.1s.
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [Business Central explained](https://bc365.co/feed/) | 49 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
-| [Katson.com](https://katson.com/feed/) | 1 | not a feed (SAXParseException) | 2026-12-09 |
-| [Discover Microsoft Business Central](https://www.bertverbeek.nl/feed/) | 1 | ConnectionError: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='www.bertverbeek.nl', port=443): Failed to establish | 2026-12-09 |
-| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 1 | not a feed (SAXParseException) | 2026-12-09 |
+| [Katson.com](https://katson.com/feed/) | 2 | not a feed (SAXParseException) | 2026-12-09 |
+| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 2 | not a feed (SAXParseException) | 2026-12-09 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 1 | HTTP 403 | 2026-12-09 |
 
 1 source(s) auto-skipped this run (retry every 24h).
