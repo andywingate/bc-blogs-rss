@@ -404,11 +404,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-09T21:51:33Z",
+  "last_attempt": "2026-12-09T22:00:54Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-09T21:51:33Z",
+  "last_error_at": "2026-12-09T22:00:54Z",
   "last_status": "403",
   "last_success": "2026-12-09",
   "name": "JAVIER ARMESTO",
@@ -854,9 +854,12 @@
   "site": "https://stefanmaron.com/posts/"
  },
  "https://suraj-nav.blogspot.com/feeds/posts/default": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 19,
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T22:00:54Z",
+  "last_error": "HTTP 429",
+  "last_error_at": "2026-12-09T22:00:54Z",
+  "last_status": "429",
   "last_success": "2026-12-09",
   "name": "Suraj Patel - Microsoft Dynamics NAV | Business Central",
   "newest_item": "2021-06-07",
