@@ -404,11 +404,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-09T11:31:54Z",
+  "last_attempt": "2026-12-09T11:41:44Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-09T11:31:54Z",
+  "last_error_at": "2026-12-09T11:41:44Z",
   "last_status": "403",
   "last_success": "2026-12-09",
   "name": "JAVIER ARMESTO",
@@ -449,12 +449,11 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-09T11:31:54Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-09T11:31:54Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-01",
@@ -575,7 +574,7 @@
   "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Mohana's D365 Business Central & NAV Blog",
-  "newest_item": "2026-11-27",
+  "newest_item": "2026-12-09",
   "site": "http://mohana-dynamicsnav.blogspot.com/"
  },
  "https://moxie4nav.wordpress.com/feed/": {

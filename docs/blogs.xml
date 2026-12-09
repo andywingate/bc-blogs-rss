@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:00:18 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Extension Management Gets Two Practical Upgrades in Business Central</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html</link>
+      <guid isPermaLink="false">e9238ae17bc6ce6c861223cc81d346e56356fd51</guid>
+      <pubDate>Wed, 09 Dec 2026 10:00:18 GMT</pubDate>
+      <description>Microsoft has shipped two changes to extension management in Business Central online. Both are live in production globally, and both came out of partner and customer feedback. The first shortens the wait when you are stuck behind a product bug. Application hotfixes now appear as an available app…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
     <item>
       <title>ALDC: from assisted agents to an agent factory</title>
       <link>https://techspheredynamics.com/2026/12/09/aldc-from-assisted-agents-to-an-agent-factory/</link>
