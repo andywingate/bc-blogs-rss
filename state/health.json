@@ -404,12 +404,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-09T21:30:10Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-09T21:30:10Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -569,9 +568,12 @@
   "site": "https://mmilince.com"
  },
  "https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 25,
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T21:41:11Z",
+  "last_error": "HTTP 429",
+  "last_error_at": "2026-12-09T21:41:11Z",
+  "last_status": "429",
   "last_success": "2026-12-09",
   "name": "Mohana's D365 Business Central & NAV Blog",
   "newest_item": "2026-12-09",
@@ -587,9 +589,12 @@
   "site": "https://moxie4nav.wordpress.com"
  },
  "https://mrinmax.blogspot.com/feeds/posts/default": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 11,
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T21:41:11Z",
+  "last_error": "HTTP 429",
+  "last_error_at": "2026-12-09T21:41:11Z",
+  "last_status": "429",
   "last_success": "2026-12-09",
   "name": "Mrinal Singha's Dynamics NAV Tip & Tricks Blog",
   "newest_item": "2023-03-15",
@@ -669,9 +674,12 @@
   "site": "https://navfreak.com"
  },
  "https://navnilesh.blogspot.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 25,
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T21:41:11Z",
+  "last_error": "HTTP 429",
+  "last_error_at": "2026-12-09T21:41:11Z",
+  "last_status": "429",
   "last_success": "2026-12-09",
   "name": "Nilesh Gajjar - Business Central & NAV",
   "newest_item": "2024-06-22",
@@ -1087,9 +1095,12 @@
   "site": "https://www.keytogoodcode.com/blog"
  },
  "https://www.kristenhosman.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 25,
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T21:41:11Z",
+  "last_error": "HTTP 429",
+  "last_error_at": "2026-12-09T21:41:11Z",
+  "last_status": "429",
   "last_success": "2026-12-09",
   "name": "Kristen Hosman’s Dynamics 365 Business Central Blog",
   "newest_item": "2026-10-26",
