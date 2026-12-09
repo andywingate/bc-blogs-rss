@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 254 of 254 (254 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 255 of 255 (255 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 07:24 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)](https://yzhums.com/77838/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `87ac4510-d5fd-4540-ae88-f8824244b081` |
 | 2026-12-09 06:52 | live | github | Recent Commits | ✅ sent | [Fix pre-commit workflow action pinning compliance (#2496)](https://github.com/microsoft/AL-Go/commit/bcd3f85fa09b80102380ff4fa0948cf48f38a8aa) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `9de702c1-b4b6-4f11-b9e2-978a4a09a5c9` |
 | 2026-12-09 00:33 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?](https://yzhums.com/77601/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `c382b040-d1b0-4278-8316-ede69bef265c` |
 | 2026-12-08 17:12 | live | blogs | D365 Business Central | ✅ sent | [Michael Irwin - What's new with Docker](https://www.buzzsprout.com/2032825/episodes/20241994-michael-irwin-what-s-new-with-docker) | [Window on Technology - Tobias Fenster (Podcast)](https://feeds.buzzsprout.com/2032825.rss) | `32d69901-c97d-4a29-a56a-ec3a36994c9d` |
