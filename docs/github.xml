@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 09:16:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:45:03 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Update default BCQuality content to v1.11 (#2500)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/fb2ab1718b1918283f68dd551bd2087b504be27b</link>
+      <guid isPermaLink="false">677a1b290425b51e0ac956d098f0f5c5a42f25be</guid>
+      <pubDate>Wed, 09 Dec 2026 10:45:03 GMT</pubDate>
+      <description>Update default BCQuality content to v1.11 (#2500) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Bump the centralized `BCQuality.version` default from `1.7` to `1.11`, so AL-Go uses the fixed [BCQuality `v1.11`…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Prepare BCQuality v1.11 content release (#313)</title>
       <link>https://github.com/microsoft/BCQuality/commit/39daa488c3eb2bb5ecf90df519a3768d8abe69ec</link>
