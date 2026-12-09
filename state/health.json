@@ -308,12 +308,11 @@
   "site": "https://fluxxus.nl"
  },
  "https://fredborg.org/?feed=rss2": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "HTTP 454",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "454",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Fredborg",
   "newest_item": "2026-06-21",
@@ -438,11 +437,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 5,
-  "last_attempt": "2026-12-09T09:52:42Z",
+  "last_attempt": "2026-12-09T10:04:05Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-09T09:52:42Z",
+  "last_error_at": "2026-12-09T10:04:05Z",
   "last_status": "202",
   "last_success": "2026-12-09",
   "name": "Katson.com",
@@ -490,12 +489,11 @@
   "site": "https://learnbeyondbc.com"
  },
  "https://lubenheimer.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='lubenheimer.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='lubenheimer.com', port=443): Failed to establish a new",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Lubenheimer",
   "newest_item": "2026-11-10",
@@ -522,12 +520,11 @@
   "site": "https://maique00.wixsite.com/blog/blog"
  },
  "https://mariolongo.com/index.php/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='mariolongo.com', port=443): Max retries exceeded with url: /index.php/feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mariolongo.com', port=443): Failed to establi",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "ML blog",
   "newest_item": "2026-02-25",
@@ -608,12 +605,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-10-21",
@@ -952,12 +948,11 @@
   "site": "https://visicnblog.wordpress.com"
  },
  "https://vld-bc.com/rss.xml": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 56,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='vld-bc.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='vld-bc.com', port=443) at 0x7c1f146192b0>, 'Connection t",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Navision & Dynamics 365 Business Central",
   "newest_item": "2026-11-03",
@@ -1030,12 +1025,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
@@ -1062,11 +1056,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 10,
-  "last_attempt": "2026-12-09T09:52:42Z",
+  "last_attempt": "2026-12-09T10:04:05Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-09T09:52:42Z",
+  "last_error_at": "2026-12-09T10:04:05Z",
   "last_status": "202",
   "last_success": "2026-12-09",
   "name": "Kauffmann @ Dynamics 365 Business Central",
@@ -1112,12 +1106,11 @@
   "site": "https://www.microsoft.com/en-us/dynamics-365/blog/product/dynamics-365-business-central/"
  },
  "https://www.olofsimren.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 95,
-  "last_attempt": "2026-12-09T09:52:42Z",
   "last_error": "HTTP 523",
   "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "523",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Olof Simren – Microsoft Dynamics NAV & 365 Business Central Blog",
   "newest_item": "2026-11-05",
