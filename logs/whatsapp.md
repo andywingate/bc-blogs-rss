@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 262 of 262 (262 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 263 of 263 (263 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 12:24 | live | github | Recent Commits | ✅ sent | [Update signing tool and log its exit code (#2492)](https://github.com/microsoft/AL-Go/commit/23ab9ca7d1a7c799e86001b084321e2c01b49d74) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `695c4f81-77c2-41ed-b679-2de8e2ad3190` |
 | 2026-12-09 11:41 | live | blogs | D365 Business Central | ✅ sent | [Extension Management Gets Two Practical Upgrades in Business Central](http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html) | [Mohana's D365 Business Central & NAV Blog](https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss) | `a3ba2085-2287-4268-ac31-8bd6735c5204` |
 | 2026-12-09 10:48 | live | github | Recent Commits | ✅ sent | [Update default BCQuality content to v1.11 (#2500)](https://github.com/microsoft/AL-Go/commit/fb2ab1718b1918283f68dd551bd2087b504be27b) | [Recent Commits to AL-Go:main](https://github.com/microsoft/AL-Go/commits/main.atom) | `d8bcbcc6-e297-4068-a066-73dde87479f6` |
 | 2026-12-09 09:24 | live | github | Recent Commits | ✅ sent | [Prepare BCQuality v1.11 content release (#313)](https://github.com/microsoft/BCQuality/commit/39daa488c3eb2bb5ecf90df519a3768d8abe69ec) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `23b0cced-e308-47bc-b27e-ae96a7e41be3` |
