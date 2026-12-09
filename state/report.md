@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 128 sources in 22.2s.
+Fetched 128 sources in 8.7s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -14,7 +14,7 @@ Fetched 128 sources in 22.2s.
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [Business Central explained](https://bc365.co/feed/) | 49 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 9 | HTTP 403 | 2026-12-09 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x74965c4af950 | 2026-12-09 |
+| [Katson.com](https://katson.com/feed/) | 1 | not a feed (SAXParseException) | 2026-12-09 |
+| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 1 | not a feed (SAXParseException) | 2026-12-09 |
 
 1 source(s) auto-skipped this run (retry every 24h).
