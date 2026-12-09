@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 17:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:03:14 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: What does “Mark Cr. Memos as Corrections” in General Ledger Setup do?</title>
+      <link>https://yzhums.com/77601/</link>
+      <guid isPermaLink="false">6fc8b94f3885f8957ab6a97445137c21d0f4a837</guid>
+      <pubDate>Wed, 09 Dec 2026 00:03:14 GMT</pubDate>
+      <description>Hi, Readers. Today I would like to share another mini tip about Business Central. There is a setting called Mark Cr. Memos as Corrections on the General Ledger Setup page. Perhaps many people have seen this setting before, but what exactly happens when we enable it? Let’s see more details. As the…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Michael Irwin - What's new with Docker</title>
       <link>https://www.buzzsprout.com/2032825/episodes/20241994-michael-irwin-what-s-new-with-docker</link>
@@ -479,14 +487,6 @@
       <pubDate>Tue, 24 Nov 2026 08:24:40 GMT</pubDate>
       <description>With Business Central 2026 release wave 2, the Page Scripting tool moves out of preview and becomes generally available (GA). Besides improvements to localization, accessibility, and usability, Microsoft introduces two new capabilities that make page scripts more useful for user acceptance…</description>
       <source url="https://thinkaboutit.be/feed/">think about IT</source>
-    </item>
-    <item>
-      <title>Business Central 2026 release wave 2 (BC29): New API Overview page to view all available APIs (Discover APIs with the API Overview page)</title>
-      <link>https://yzhums.com/77607/</link>
-      <guid isPermaLink="false">3e2a226368242a415e8b950acdea06fe2acba2b1</guid>
-      <pubDate>Tue, 24 Nov 2026 01:26:23 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share a new feature in Business Central that makes it much easier to view all available APIs in the current environment.A few years ago, I shared a simple way to view the list of all APIs in Business Central using the Page Metadata virtual table. More details:…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Keith Atherton - AI in Power Apps, but also the impact of AI on Power Apps</title>
