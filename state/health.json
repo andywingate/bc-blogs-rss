@@ -404,12 +404,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 13,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-09T19:02:26Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-09T19:02:26Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -476,7 +475,7 @@
   "last_status": "ok",
   "last_success": "2026-12-09",
   "name": "Microsoft Learn - in dynamics365-bc-app",
-  "newest_item": "2026-12-04",
+  "newest_item": "2026-12-09",
   "site": "https://learn.microsoft.com"
  },
  "https://learnbeyondbc.com/rss": {
@@ -605,11 +604,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x74965c4af950",
-  "last_error_at": "2026-12-09T15:58:05Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-09T19:15:04Z",
+  "last_error": "HTTP 415",
+  "last_error_at": "2026-12-09T19:15:04Z",
+  "last_status": "415",
   "last_success": "2026-12-09",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1025,11 +1025,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
+  "last_attempt": "2026-12-09T19:15:04Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-12-09T09:52:42Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-09T19:15:04Z",
+  "last_status": "415",
   "last_success": "2026-12-09",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
