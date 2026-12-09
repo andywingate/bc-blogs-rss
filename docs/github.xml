@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 15:52:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:36:28 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Fix pre-commit workflow action pinning compliance (#2496)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/bcd3f85fa09b80102380ff4fa0948cf48f38a8aa</link>
+      <guid isPermaLink="false">4723d52b207bb6590d64a980ba7bac448a8edc52</guid>
+      <pubDate>Wed, 09 Dec 2026 06:36:28 GMT</pubDate>
+      <description>Fix pre-commit workflow action pinning compliance (#2496) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Replace `pre-commit/action` with direct installation and execution of pre-commit. Its composite action internally references…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Restore filename labels for inherent-permissions samples (#311)</title>
       <link>https://github.com/microsoft/BCQuality/commit/42c14dbbc3d09fed5bd174e79d92660ba738cb97</link>
