@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 13:13:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:28:31 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Add top-level token permissions to issue workflows (#2446)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/e424a39f3015870f95841f0ef708ece68f7a11c1</link>
+      <guid isPermaLink="false">764f07ce0637961be5d22ab431cefe322bf1cd4c</guid>
+      <pubDate>Wed, 09 Dec 2026 13:28:31 GMT</pubDate>
+      <description>Add top-level token permissions to issue workflows (#2446) ### ❔What, Why &amp; How Fixes the Scorecard **Token-Permissions** code scanning alerts [#2264](https://github.com/microsoft/AL-Go/security/code-scanning/2264) (`AiIssueTriager.yml`) and…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Improve file handling in Update AL-Go System Files (#2273)</title>
       <link>https://github.com/microsoft/AL-Go/commit/540b9d005fc61ad35db5640110fa051dbe9d8143</link>
