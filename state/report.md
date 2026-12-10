@@ -14,6 +14,6 @@ Fetched 128 sources in 6.8s.
 |---|---|---|---|
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [Business Central explained](https://bc365.co/feed/) | 50 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 32 | HTTP 403 | 2026-12-10 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 33 | HTTP 403 | 2026-12-10 |
 
 1 source(s) auto-skipped this run (retry every 24h).
