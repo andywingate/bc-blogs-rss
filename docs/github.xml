@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 13:53:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:53:01 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>knowledge(sales-purchase): posting checks must accept credit document…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/04d49a5d017651a7671221f9ada2906e604bfa33</link>
+      <guid isPermaLink="false">86c84dd1aca5afe58a67000a1cbd8a8f0c92d334</guid>
+      <pubDate>Thu, 10 Dec 2026 10:53:01 GMT</pubDate>
+      <description>knowledge(sales-purchase): posting checks must accept credit documents the system creates (#312) * knowledge(sales-purchase): posting checks must accept credit documents the system creates (Cancel/Correct) * knowledge(sales-purchase): admit E-Document Check helpers with credit-document rules into…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Add missing settings to JSON schema (#2451)</title>
       <link>https://github.com/microsoft/AL-Go/commit/da51dc4cc0dfc1b0eea35ab154cfb29196022220</link>
@@ -374,14 +382,6 @@
       <guid isPermaLink="false">cb67a7f6ac55a7a9e1aadeb41117631bf0089cb9</guid>
       <pubDate>Thu, 19 Nov 2026 15:23:15 GMT</pubDate>
       <description>knowledge: translations, assisted setup, API queries, and a new xmlport domain (#277) * knowledge: translations, assisted setup, API queries, MaskType, dependency versions Adds 14 articles in existing domains, each with a Microsoft Learn source: - style: generated XLIFF file is overwritten on…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Minor consistency fixes: bc-version format, CI permissions, community…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/e69064fc7ddec5a5473a58380082587536e7cdf4</link>
-      <guid isPermaLink="false">57e27da96b1807fe72d1689407f72b1eff45e373</guid>
-      <pubDate>Thu, 19 Nov 2026 12:39:04 GMT</pubDate>
-      <description>Minor consistency fixes: bc-version format, CI permissions, community skill retrieval (#276) * Minor consistency fixes: bc-version format, CI permissions, community skill retrieval - Write bc-version as an unquoted open range in two performance articles ([16..], [23..]), matching every other…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>

@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 284 of 284 (284 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 285 of 285 (285 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 10:57 | live | github | Recent Commits | ✅ sent | [knowledge(sales-purchase): posting checks must accept credit document…](https://github.com/microsoft/BCQuality/commit/04d49a5d017651a7671221f9ada2906e604bfa33) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0db41c34-c94b-40b7-bd53-11b4d1649cfc` |
 | 2026-12-10 07:19 | live | blogs | D365 Business Central | ✅ sent | [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/) | [Stefano Demiliani](https://demiliani.com/feed/) | `5a2b8987-9548-40c5-8204-451513e1f57c` |
 | 2026-12-09 19:15 | live | learn | MS Learn Updates | ✅ sent | [Business Central Online Data Migration Overview - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d55fe18b-9426-423f-ad1e-41a2b50d04e2` |
 | 2026-12-09 19:15 | live | learn | MS Learn Updates | ✅ sent | [Business Central Implementation Lifecycle Guide - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d3de43a3-27b8-47fb-9799-4e49b46c00ce` |
