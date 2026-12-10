@@ -406,11 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "item_count": 20,
-  "last_attempt": "2026-12-10T17:19:05Z",
+  "last_attempt": "2026-12-10T17:32:14Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-10T17:19:05Z",
+  "last_error_at": "2026-12-10T17:32:14Z",
   "last_status": "403",
   "last_success": "2026-12-10",
   "name": "JAVIER ARMESTO",
@@ -613,11 +613,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-10T17:32:14Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-12-10T16:43:52Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-10T17:32:14Z",
+  "last_status": "415",
   "last_success": "2026-12-10",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1002,11 +1003,12 @@
   "site": "https://berrill.net/"
  },
  "https://www.bertverbeek.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-10T17:32:14Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.bertverbeek.nl', port=443): Failed to establish",
-  "last_error_at": "2026-12-09T22:50:43Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-10T17:32:14Z",
+  "last_status": "error",
   "last_success": "2026-12-10",
   "name": "Discover Microsoft Business Central",
   "newest_item": "2026-11-07",
@@ -1039,11 +1041,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
+  "last_attempt": "2026-12-10T17:32:14Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-12-10T16:43:52Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-10T17:32:14Z",
+  "last_status": "415",
   "last_success": "2026-12-10",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
