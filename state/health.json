@@ -228,7 +228,7 @@
   "last_status": "ok",
   "last_success": "2026-12-10",
   "name": "Microsoft Learn - in BusinessCentral",
-  "newest_item": "2026-12-09",
+  "newest_item": "2026-12-10",
   "site": "https://learn.microsoft.com"
  },
  "https://duiliotacconi.com/feed/": {
@@ -406,11 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 12,
   "item_count": 20,
-  "last_attempt": "2026-12-10T19:30:20Z",
+  "last_attempt": "2026-12-10T19:41:15Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-10T19:30:20Z",
+  "last_error_at": "2026-12-10T19:41:15Z",
   "last_status": "403",
   "last_success": "2026-12-10",
   "name": "JAVIER ARMESTO",

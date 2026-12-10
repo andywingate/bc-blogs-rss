@@ -433,14 +433,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Configure Copilot and agent capabilities - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
-      <guid isPermaLink="false">660e1f889f02f30de3761f068aca7e7a554048d8</guid>
-      <pubDate>Thu, 03 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to control Copilot and agent features in Business Central, including deactivation, user access, and data governance controls.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>AI Models for Agents (preview) - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/ai-agent-models</link>
       <guid isPermaLink="false">e150b78f83b0dd746c058df623f78b7cf1d6ddf0</guid>
@@ -737,22 +729,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Business Central Marketplace App Previews FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-app-preview</link>
-      <guid isPermaLink="false">e09e456233f930e7ee1de621ba2be299c5b9fafa</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to install and publish preview versions of Business Central Marketplace apps, manage preview keys, and validate preview dependencies.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Troubleshooting: Long Running SQL Queries Involving FlowFields - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshooting-queries-involving-flowfields-by-disabling-smartsql</link>
-      <guid isPermaLink="false">d93595c4cc753c2f4786dca04c3a829154c974b6</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Troubleshoot slow pages in Business Central on-premises by disabling SmartSQL to isolate FlowField queries and investigate their execution plans.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>FAQ about Library &amp; Dependency Apps in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries</link>
       <guid isPermaLink="false">d0b4951124f0ea2f07eb064f2323dfa7baa0ef18</guid>
@@ -766,14 +742,6 @@
       <guid isPermaLink="false">a5dab831a6c33893757dc25872e8a34dba990733</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Configure Business Central Server instance settings for security, extensions, APIs, and performance. Find keys fast and apply changes with PowerShell.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Optimizing SQL Server Performance with Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/optimize-sql-server-performance</link>
-      <guid isPermaLink="false">909f5497d7cf944de29e2ab52a08e0b5078eb987</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Describes how to optimize performance when accessing data from the SQL Server database.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -814,22 +782,6 @@
       <guid isPermaLink="false">28f1ebdc880dfd93791540a2a34c799597f9bc22</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Find answers about technical validation, app identity, previews, offers, and support channels when submitting Business Central apps to Marketplace.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Troubleshoot SAML2 Token Errors in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshooting-saml2-token-not-valid-because-validity-period-ended</link>
-      <guid isPermaLink="false">2564a278cbaccd466cd8ec0a3b4c352f5c681646</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Troubleshoot expired SAML2 tokens in legacy Business Central deployments that use Microsoft Entra ID, and identify guidance for the Windows client.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Configuring Business Central Server for outdated versions - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configure-server-instance-archived</link>
-      <guid isPermaLink="false">24b8bd346d0205367d0e611ba8f4bd5eee587d66</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Configure and modify settings in the Setup or Installed Business Central Server using the Administration Console and PowerShell Cmdlets.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
