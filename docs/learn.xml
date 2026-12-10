@@ -856,37 +856,5 @@
       <description>Get answers for some typical questions about working with OneDrive for work or school (formerly known as OneDrive for Business) and Business Central.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
-    <item>
-      <title>Azure OpenAI Service and Business Central data - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/azure-openai-data</link>
-      <guid isPermaLink="false">d98f1e1c97fe0e320277d008286aa02539d235ed</guid>
-      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
-      <description>Understand how Azure OpenAI Service processes Business Central data when using Copilot. Learn security, privacy, and compliance aspects.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Local functionality and localization strategy - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/about-localization</link>
-      <guid isPermaLink="false">a8c817fca664dba064d7f439f608165d84080b20</guid>
-      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
-      <description>Learn about local availability and regulatory compliance in Business Central for the countries/regions where Microsoft provides the local functionality.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Audit Trail and Edit Logs for Accounting Software in India - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/india/india-audit-trail-edit-logs-accounting-software</link>
-      <guid isPermaLink="false">61dd90aa2ae0af1712d511aabd0cd15e725b5035</guid>
-      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
-      <description>Review audit registers, configurable change logs, and accounting record controls in Business Central for India, with historical legislation context.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Troubleshoot Issues with Self-Service Sign-Up - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ui-troubleshoot-self-signup</link>
-      <guid isPermaLink="false">5b3ab93ba778c8d2eeb7252a4460bbef80fac618</guid>
-      <pubDate>Thu, 19 Nov 2026 01:03:00 GMT</pubDate>
-      <description>Learn about the most common reasons why you may not be able to complete the signup to Business Central, and ways to work around them.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
   </channel>
 </rss>
