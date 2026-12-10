@@ -406,11 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 12,
   "item_count": 20,
-  "last_attempt": "2026-12-10T12:24:03Z",
+  "last_attempt": "2026-12-10T12:48:27Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-10T12:24:03Z",
+  "last_error_at": "2026-12-10T12:48:27Z",
   "last_status": "403",
   "last_success": "2026-12-10",
   "name": "JAVIER ARMESTO",
@@ -1281,7 +1281,7 @@
   "last_status": "ok",
   "last_success": "2026-12-10",
   "name": "Areopa webinars",
-  "newest_item": "2026-11-25",
+  "newest_item": "2026-12-10",
   "site": "https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCWrnDvyh6bgqmXFPRkhYT9g": {

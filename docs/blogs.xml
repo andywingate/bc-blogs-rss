@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 07:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:27:39 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure</title>
+      <link>https://www.youtube.com/watch?v=qTZ3g75n9lk</link>
+      <guid isPermaLink="false">e89524b879fd9622b92a215f1a265d061aeb6f54</guid>
+      <pubDate>Thu, 10 Dec 2026 12:27:39 GMT</pubDate>
+      <description>💡 What Really Powers Business Central Online 💡 Business Central Online is often seen as a black box. You don't worry about the infrastructure, Microsoft does. But what is inside that box, and why does it matter for your development, your migrations and your cloud readiness? Duilio Tacconi and…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
+    </item>
     <item>
       <title>CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.</title>
       <link>https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/</link>
@@ -615,14 +623,6 @@
       <pubDate>Fri, 20 Nov 2026 10:47:43 GMT</pubDate>
       <description>After more than 20 years working with Microsoft Dynamics NAV and Business Central, I’m watching AI change how we develop solutions, investigate issues, prepare documentation, and support customers. What does that mean for the people doing this work? I recently joined The Future of Work podcast to di</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>D365 Business Central Smarter Cookie: Hand in the Cookie Jar? Track Expense Claims with No Agent</title>
-      <link>https://www.youtube.com/watch?v=QejaRsEUrfY</link>
-      <guid isPermaLink="false">8f7244f99103897e4684c2688dc7251c20abb7c0</guid>
-      <pubDate>Thu, 19 Nov 2026 12:31:43 GMT</pubDate>
-      <description>Who's had their hand in the cookie jar? Track every expense claim in Microsoft Dynamics 365 Business Central, no AI agent needed. Smarter Cookie Series: Finance 10 Recipe card summary: an ordinary expense and a per diem trip, from entry to expense report to posting, without the Expense Agent.…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
     </item>
   </channel>
 </rss>
