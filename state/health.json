@@ -92,9 +92,12 @@
   "site": "https://bcdevnotebook.com"
  },
  "https://bcforfinance.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 18,
-  "last_status": "ok",
+  "last_attempt": "2026-12-10T02:24:28Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='bcforfinance.com', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-10T02:24:28Z",
+  "last_status": "error",
   "last_success": "2026-12-10",
   "name": "Business Central For Finance",
   "newest_item": "2026-12-08",
@@ -404,11 +407,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-10T01:57:36Z",
+  "last_attempt": "2026-12-10T02:24:28Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-10T01:57:36Z",
+  "last_error_at": "2026-12-10T02:24:28Z",
   "last_status": "403",
   "last_success": "2026-12-10",
   "name": "JAVIER ARMESTO",
@@ -814,9 +817,12 @@
   "site": "https://www.linkedin.com/newsletters/d365bc-sustainability-7051195642722885632/"
  },
  "https://shawnblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_status": "ok",
+  "last_attempt": "2026-12-10T02:24:28Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='shawnblogs.com', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-10T02:24:28Z",
+  "last_status": "error",
   "last_success": "2026-12-10",
   "name": "Shawn Sissenwein",
   "newest_item": "2025-08-20",
