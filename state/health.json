@@ -406,11 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 12,
   "item_count": 20,
-  "last_attempt": "2026-12-10T04:21:46Z",
+  "last_attempt": "2026-12-10T04:37:27Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-10T04:21:46Z",
+  "last_error_at": "2026-12-10T04:37:27Z",
   "last_status": "403",
   "last_success": "2026-12-10",
   "name": "JAVIER ARMESTO",
@@ -611,11 +611,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 415",
-  "last_error_at": "2026-12-09T19:15:04Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-10T04:37:27Z",
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7a88b4661eb0",
+  "last_error_at": "2026-12-10T04:37:27Z",
+  "last_status": "error",
   "last_success": "2026-12-10",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
