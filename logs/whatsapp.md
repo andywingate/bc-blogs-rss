@@ -1,9 +1,11 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 286 of 286 (286 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 288 of 288 (288 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 13:17 | live | github | Recent Commits | ✅ sent | [Clarify leaf report shape in DO and domain/snapshot discovery in READ…](https://github.com/microsoft/BCQuality/commit/f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `41ef5c81-9b2f-49ef-a041-03574737ecda` |
+| 2026-12-10 13:17 | live | github | Recent Commits | ✅ sent | [Measure and improve how agents discover knowledge (ADO 663696) (#314)](https://github.com/microsoft/BCQuality/commit/caa0c5638310709f993d1da9c107960c30e2414c) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `915c212a-a06d-4769-b5f1-0ca056ecde44` |
 | 2026-12-10 12:48 | live | blogs | D365 Business Central | ✅ sent | [20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure](https://www.youtube.com/watch?v=qTZ3g75n9lk) | [Areopa webinars](https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ) | `77510308-b85c-49fb-9597-30ab61be3689` |
 | 2026-12-10 10:57 | live | github | Recent Commits | ✅ sent | [knowledge(sales-purchase): posting checks must accept credit document…](https://github.com/microsoft/BCQuality/commit/04d49a5d017651a7671221f9ada2906e604bfa33) | [Recent Commits to BCQuality:main](https://github.com/microsoft/BCQuality/commits/main.atom) | `0db41c34-c94b-40b7-bd53-11b4d1649cfc` |
 | 2026-12-10 07:19 | live | blogs | D365 Business Central | ✅ sent | [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/) | [Stefano Demiliani](https://demiliani.com/feed/) | `5a2b8987-9548-40c5-8204-451513e1f57c` |

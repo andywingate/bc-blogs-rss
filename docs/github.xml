@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 10:53:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:07:22 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Clarify leaf report shape in DO and domain/snapshot discovery in READ…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7</link>
+      <guid isPermaLink="false">051af23b298a577124e2853ce6c15b28f614f1d8</guid>
+      <pubDate>Thu, 10 Dec 2026 13:07:22 GMT</pubDate>
+      <description>Clarify leaf report shape in DO and domain/snapshot discovery in READ (#316) Carries the reviewed content of #315 (head fe64057) onto main. #315 was stacked on #314 and merged into #314's branch after #314 had already landed, so its changes never reached main. Only skills/do.md and skills/read.md…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Measure and improve how agents discover knowledge (ADO 663696) (#314)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/caa0c5638310709f993d1da9c107960c30e2414c</link>
+      <guid isPermaLink="false">bb085f824467b17e2f592e9b24a46ce290776d6b</guid>
+      <pubDate>Thu, 10 Dec 2026 13:03:11 GMT</pubDate>
+      <description>Measure and improve how agents discover knowledge (ADO 663696) (#314) * Add opt-in knowledge discovery measurement (ADO 663696, step 1) Retrieval helpers append deterministic trace records when BCQUALITY_DISCOVERY_TRACE is set; output and contracts are unchanged. Measure-KnowledgeDiscovery…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>knowledge(sales-purchase): posting checks must accept credit document…</title>
       <link>https://github.com/microsoft/BCQuality/commit/04d49a5d017651a7671221f9ada2906e604bfa33</link>
@@ -367,22 +383,6 @@
       <pubDate>Tue, 24 Nov 2026 14:16:49 GMT</pubDate>
       <description>Add release notes for version 10.1 (#2471) Added release notes for version 10.1 detailing the new skipDraftPullRequests setting. ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
-    <item>
-      <title>Add community heroes spotlight and contributor page (#282)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/aaaf6c13c219294fcebf644f1662f4d77061e2f7</link>
-      <guid isPermaLink="false">f3c32fde899e84cbece4458be9f7e5b60b59f889</guid>
-      <pubDate>Fri, 20 Nov 2026 12:17:53 GMT</pubDate>
-      <description>Add community heroes spotlight and contributor page (#282) Recognize community contributors near the top of the README with an avatar spotlight: the top three by knowledge articles added and the top three remaining by merged contributions. Microsoft is credited collectively. A new…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>knowledge: translations, assisted setup, API queries, and a new xmlpo…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/dd49341915045164248349bd891b106ebb4b34cb</link>
-      <guid isPermaLink="false">cb67a7f6ac55a7a9e1aadeb41117631bf0089cb9</guid>
-      <pubDate>Thu, 19 Nov 2026 15:23:15 GMT</pubDate>
-      <description>knowledge: translations, assisted setup, API queries, and a new xmlport domain (#277) * knowledge: translations, assisted setup, API queries, MaskType, dependency versions Adds 14 articles in existing domains, each with a Microsoft Learn source: - style: generated XLIFF file is overwritten on…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
 </rss>
