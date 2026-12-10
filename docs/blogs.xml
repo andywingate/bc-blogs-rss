@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 14:10:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:01:12 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.</title>
+      <link>https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/</link>
+      <guid isPermaLink="false">a339bfa92f6dec9a07c646e597cbcc96546b8e93</guid>
+      <pubDate>Thu, 10 Dec 2026 07:01:12 GMT</pubDate>
+      <description>On December 8, 2026, as part of the December Patch Tuesday, Microsoft released a fix for CVE-2026-142748, a critical remote … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>How to Connect Business Central MCP to Claude Desktop</title>
       <link>https://msdynamicsblogs.com/uncategorized/how-to-connect-business-central-mcp-to-claude-desktop/</link>

@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 283 of 283 (283 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 284 of 284 (284 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10 07:19 | live | blogs | D365 Business Central | ✅ sent | [CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.](https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/) | [Stefano Demiliani](https://demiliani.com/feed/) | `5a2b8987-9548-40c5-8204-451513e1f57c` |
 | 2026-12-09 19:15 | live | learn | MS Learn Updates | ✅ sent | [Business Central Online Data Migration Overview - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d55fe18b-9426-423f-ad1e-41a2b50d04e2` |
 | 2026-12-09 19:15 | live | learn | MS Learn Updates | ✅ sent | [Business Central Implementation Lifecycle Guide - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/overview) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d3de43a3-27b8-47fb-9799-4e49b46c00ce` |
 | 2026-12-09 19:15 | live | learn | MS Learn Updates | ✅ sent | [Business Central Implementation and Migration Guide - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `b3fb8f3b-5a9f-4a75-93a8-c2123a46625c` |
