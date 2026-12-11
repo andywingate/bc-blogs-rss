@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 12:27:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself</title>
+      <link>https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself</link>
+      <guid isPermaLink="false">d65c176d25810e178501c13723ca05ebad2a5349</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Four AL copilots that turn the Cronus Events brief into projects, sessions and an agenda in Business Central, with structured output and tool calling. The post Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself first appeared on Katson.com | MVP .</description>
+      <source url="https://katson.com/feed/">Katson.com</source>
+    </item>
     <item>
       <title>20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure</title>
       <link>https://www.youtube.com/watch?v=qTZ3g75n9lk</link>

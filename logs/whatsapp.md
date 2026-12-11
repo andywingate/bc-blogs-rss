@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 294 of 294 (294 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 295 of 295 (295 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 01:02 | live | blogs | D365 Business Central | ✅ sent | [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&utm_medium=rss&utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself) | [Katson.com](https://katson.com/feed/) | `1dfb189c-aefb-47d1-97f3-3211ab640817` |
 | 2026-12-10 19:15 | live | learn | MS Learn Updates | ✅ sent | [Configure Copilot and agent capabilities - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `67660f74-1a94-4ace-8748-c4b95dcb562d` |
 | 2026-12-10 19:15 | live | learn | MS Learn Updates | ✅ sent | [Copilot and agents country/region availability and supported languages - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-agents-region-language-availability) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `1d7354e2-2bcb-4caf-8424-d38ceb1d303e` |
 | 2026-12-10 19:15 | live | learn | MS Learn Updates | ✅ sent | [Copilot FAQ - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-overview) | [Microsoft Learn - in dynamics365-bc-app](https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&locale=en-us) | `4943c561-c905-4e48-8d1b-7f12e9c1e656` |
