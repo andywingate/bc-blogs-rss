@@ -92,12 +92,11 @@
   "site": "https://bcdevnotebook.com"
  },
  "https://bcforfinance.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 18,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "HTTP 500",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "500",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Business Central For Finance",
   "newest_item": "2026-12-08",
@@ -407,11 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 12,
   "item_count": 20,
-  "last_attempt": "2026-12-11T05:18:13Z",
+  "last_attempt": "2026-12-11T05:33:35Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-11T05:18:13Z",
+  "last_error_at": "2026-12-11T05:33:35Z",
   "last_status": "403",
   "last_success": "2026-12-11",
   "name": "JAVIER ARMESTO",
@@ -441,12 +440,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Katson.com",
   "newest_item": "2026-12-11",
@@ -493,12 +491,11 @@
   "site": "https://learnbeyondbc.com"
  },
  "https://lubenheimer.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='lubenheimer.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='lubenheimer.com', port=443): Failed to establish a new",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Lubenheimer",
   "newest_item": "2026-11-10",
@@ -525,12 +522,11 @@
   "site": "https://maique00.wixsite.com/blog/blog"
  },
  "https://mariolongo.com/index.php/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "ConnectionError: HTTPSConnectionPool(host='mariolongo.com', port=443): Max retries exceeded with url: /index.php/feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='mariolongo.com', port=443): Failed to establi",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "ML blog",
   "newest_item": "2026-02-25",
@@ -617,12 +613,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -967,12 +962,11 @@
   "site": "https://visicnblog.wordpress.com"
  },
  "https://vld-bc.com/rss.xml": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 56,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='vld-bc.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='vld-bc.com', port=443) at 0x72c294934ce0>, 'Connection t",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Navision & Dynamics 365 Business Central",
   "newest_item": "2026-11-03",
@@ -1045,12 +1039,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
@@ -1077,12 +1070,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-11T05:18:13Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-11T05:18:13Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
