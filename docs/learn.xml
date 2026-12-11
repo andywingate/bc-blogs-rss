@@ -6,8 +6,48 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 13:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:06:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Shopify Connector overview - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/shopify-connector-overview</link>
+      <guid isPermaLink="false">dfa38f50c96830c9474a4bf1f378ef19389f2d3a</guid>
+      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Learn how the Shopify Connector synchronizes products, inventory, customers, orders, and transactions between Shopify and Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Synchronize prices with Shopify - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-prices</link>
+      <guid isPermaLink="false">9198a62f90dba2a59db762fd5a55622a2a39d04d</guid>
+      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Set up and manage price synchronization between Business Central and Shopify, including B2B pricing, market-specific pricing, and how tax settings affect exported prices.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Synchronize customers and companies - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers</link>
+      <guid isPermaLink="false">8bf8a22fa315fd56e6fb19ecdf2066cb55097f50</guid>
+      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Import customers and companies from or export to Shopify.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Adopt Business Central for your existing Shopify business - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/adopt-business-central</link>
+      <guid isPermaLink="false">7ddb7041454e778ab4eff7462a2edf4d81c1e2c1</guid>
+      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Plan how to add Business Central to your Shopify business, choose which processes to manage in each system, and prepare initial imports.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Overview of tasks to set up Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/setup</link>
+      <guid isPermaLink="false">52256f021211e51ffef60e8e705457f8340b04e1</guid>
+      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Read an overview of the tasks necessary to set up, initialize, and configure Business Central to suit your needs.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
     <item>
       <title>Autofill fields with Copilot (preview) - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot</link>
