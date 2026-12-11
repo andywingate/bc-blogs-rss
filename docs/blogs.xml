@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 12:20:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central’s New Match Production Configuration Feature Explained</title>
+      <link>https://aardvarklabs.blog/2026/12/11/business-centrals-new-match-production-configuration-feature-explained/</link>
+      <guid isPermaLink="false">fd16302df937b8eb4a3a757465e22c3671d2cccd</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Dynamics 365 Business Central’s Match Production Database Configuration feature lets sandbox environments temporarily mirror production-like database performance for more realistic testing. The configuration lasts 72 hours, triggers a restart, and can be used three times monthly. It supports…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
     <item>
       <title>Microsoft Copilot Replaces Chat in Business Central v29 — A One-Way Door That Still Says Preview</title>
       <link>https://lubenheimer.com/business-central-v29-microsoft-copilot-replaces-chat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=business-central-v29-microsoft-copilot-replaces-chat</link>
@@ -639,14 +647,6 @@
       <pubDate>Fri, 20 Nov 2026 15:52:41 GMT</pubDate>
       <description>Cues (the interactive activity tiles on your home screen) are a great way to monitor key metrics at a glance, but configuring their colour thresholds makes it immediately obvious when an action requires your attention. In this step-by-step tutorial, I’ll show you how to set up and adjust Cue…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg">Gurdeep Bahra</source>
-    </item>
-    <item>
-      <title>Business Central v29: Using AL Interfaces with Default Method Support</title>
-      <link>https://aardvarklabs.blog/2026/11/20/business-central-v29-using-al-interfaces-with-default-method-support/</link>
-      <guid isPermaLink="false">124e20e399955a6736d906a01ac074d2692126eb</guid>
-      <pubDate>Fri, 20 Nov 2026 13:00:00 GMT</pubDate>
-      <description>The introduction of Default Interface Methods in Business Central 29.0 addresses limitations in modular software design, allowing developers to create interfaces that provide default implementations. This helps avoid breaking existing implementations when adding new procedures. The feature…</description>
-      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
   </channel>
 </rss>
