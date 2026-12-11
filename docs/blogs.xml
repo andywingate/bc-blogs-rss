@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:18:18 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)</title>
+      <link>https://yzhums.com/70625/</link>
+      <guid isPermaLink="false">58fa36fc74a4bfab0851483efb5e1ce6d04a6570</guid>
+      <pubDate>Fri, 11 Dec 2026 02:18:18 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to check whether a field is a Normal field via AL (IsNormalField).As you might know, there are three field classes in Business Central: FieldClass Property But what if we want to check whether a field is a Normal…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself</title>
       <link>https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself</link>
@@ -471,14 +479,6 @@
       <pubDate>Thu, 26 Nov 2026 15:59:26 GMT</pubDate>
       <description>The way businesses use data is changing, and Microsoft is continuing to evolve the relationship between Dynamics 365 Business Central, Power BI and its wider data platform. Traditionally, extracting data from Business Central for reporting and analytics has involved connecting Power BI directly to…</description>
       <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to pad a string to a specified length with a character (GetPaddedString)</title>
-      <link>https://yzhums.com/77663/</link>
-      <guid isPermaLink="false">e94706f2499cb297783e1e5022e9d84c0e3ffea8</guid>
-      <pubDate>Thu, 26 Nov 2026 04:25:51 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central. When developing in AL, sometimes we may need to fill a string with a specific character until it reaches a specified length.For example:1. TEST -&gt; TESTAAAAAA2. TEST -&gt; ***TEST Of course, we can write this logic…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>BC29 AL Builds: Keep the Warnings After the Build Finishes</title>
