@@ -640,13 +640,5 @@
       <description>The introduction of Default Interface Methods in Business Central 29.0 addresses limitations in modular software design, allowing developers to create interfaces that provide default implementations. This helps avoid breaking existing implementations when adding new procedures. The feature…</description>
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
-    <item>
-      <title>The Future of ERP Consulting Through My Lens</title>
-      <link>https://www.linkedin.com/pulse/future-erp-consulting-through-my-lens-ammolh-saallvi-h0zaf</link>
-      <guid isPermaLink="false">b8643e28f43f55ffb3671b5b4ca9f8257cbcb026</guid>
-      <pubDate>Fri, 20 Nov 2026 10:47:43 GMT</pubDate>
-      <description>After more than 20 years working with Microsoft Dynamics NAV and Business Central, I’m watching AI change how we develop solutions, investigate issues, prepare documentation, and support customers. What does that mean for the people doing this work? I recently joined The Future of Work podcast to di</description>
-      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
   </channel>
 </rss>
