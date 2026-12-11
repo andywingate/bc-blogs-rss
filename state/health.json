@@ -172,12 +172,11 @@
   "site": "https://cynthiapriebe.com"
  },
  "https://danieleincalza.blogspot.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-11T21:49:40Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-11T21:49:40Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "DANIELE INCALZA - CONSULTANT BOARD DIARY",
   "newest_item": "2025-12-02",
@@ -409,11 +408,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 13,
+  "consecutive_failures": 14,
   "item_count": 20,
-  "last_attempt": "2026-12-11T21:49:40Z",
+  "last_attempt": "2026-12-11T21:58:57Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-11T21:49:40Z",
+  "last_error_at": "2026-12-11T21:58:57Z",
   "last_status": "403",
   "last_success": "2026-12-11",
   "name": "JAVIER ARMESTO",
@@ -607,12 +606,11 @@
   "site": "https://mrinmax.blogspot.com/"
  },
  "https://msdyn365bc.blogspot.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 25,
-  "last_attempt": "2026-12-11T21:49:40Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-11T21:49:40Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "MVP Roberto Corella",
   "newest_item": "2026-11-25",
@@ -1107,12 +1105,11 @@
   "site": "https://www.keytogoodcode.com/blog"
  },
  "https://www.kristenhosman.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 25,
-  "last_attempt": "2026-12-11T21:49:40Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-11T21:49:40Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Kristen Hosman’s Dynamics 365 Business Central Blog",
   "newest_item": "2026-10-26",
@@ -1157,12 +1154,11 @@
   "site": "https://www.sernabizcentralsolutions.com/blog"
  },
  "https://www.shannonmullinsmsft.com/feeds/posts/default?alt=rss": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 25,
-  "last_attempt": "2026-12-11T21:49:40Z",
   "last_error": "HTTP 429",
   "last_error_at": "2026-12-11T21:49:40Z",
-  "last_status": "429",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "From GP to BC- All Things Dynamics ERP",
   "newest_item": "2026-05-16",
