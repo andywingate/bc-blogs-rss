@@ -6,8 +6,32 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:34:05 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Skills en Business Central: enseñar a Copilot cómo trabaja nuestra empresa</title>
+      <link>https://javiarmesto.substack.com/p/business-skills-en-business-central</link>
+      <guid isPermaLink="false">c4502d16e81b43e29c9c7417de94fb7413f34e66</guid>
+      <pubDate>Fri, 11 Dec 2026 16:34:05 GMT</pubDate>
+      <description>La misma pregunta, dos respuestas distintas. Tres pruebas en Early Access y una reflexión sobre el control de los procesos.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
+    <item>
+      <title>El presupuesto: la pieza que falta cuando trabajamos con agentes</title>
+      <link>https://javiarmesto.substack.com/p/el-presupuesto-la-pieza-que-falta</link>
+      <guid isPermaLink="false">9d238fbea092d9d6fbb10a3e7ee24ffcb3d1a827</guid>
+      <pubDate>Fri, 11 Dec 2026 16:27:27 GMT</pubDate>
+      <description>ALDC y el jardín · 2/3. Qué, cómo, decide tú y dentro de este presupuesto.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
+    <item>
+      <title>ALDC: de agentes asistidos a una factoría de agentes</title>
+      <link>https://javiarmesto.substack.com/p/aldc-de-agentes-asistidos-a-una-factoria</link>
+      <guid isPermaLink="false">54a65408814ea7c104f97caed6878e0ef92afa91</guid>
+      <pubDate>Fri, 11 Dec 2026 16:27:06 GMT</pubDate>
+      <description>ALDC y el jardín · 1/3. La persona decide qué se construye y firma el resultado.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
     <item>
       <title>Business Central’s New Match Production Configuration Feature Explained</title>
       <link>https://aardvarklabs.blog/2026/12/11/business-centrals-new-match-production-configuration-feature-explained/</link>
