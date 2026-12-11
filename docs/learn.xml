@@ -14,7 +14,7 @@
       <guid isPermaLink="false">8e38967fe916eed0066e69dccdae0cb5478ae66d</guid>
       <pubDate>Fri, 11 Dec 2026 13:05:00 GMT</pubDate>
       <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>Prepare for Major Updates with Preview Environments - Business Central</title>
@@ -567,14 +567,6 @@
       <pubDate>Wed, 02 Dec 2026 13:04:00 GMT</pubDate>
       <description>Check technical requirements and validate your Business Central extension with AppSourceCop and BcContainerHelper before submitting it to Marketplace.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Autofill fields with Copilot (preview) - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/autofill-fields-with-copilot</link>
-      <guid isPermaLink="false">327c6c594f552107c7748ad00665ee70daba8658</guid>
-      <pubDate>Tue, 01 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to use Copilot to suggest field values or autofill fields from copied text on card and document pages in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>System requirements for Business Central 2025 release wave 2 - Business Central</title>

@@ -406,12 +406,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 26,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-11T13:16:47Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-11T13:16:47Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-11-17",
@@ -440,11 +439,12 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 5,
+  "last_attempt": "2026-12-11T13:33:29Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-11T12:58:35Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-11T13:33:29Z",
+  "last_status": "202",
   "last_success": "2026-12-11",
   "name": "Katson.com",
   "newest_item": "2026-12-11",
@@ -478,7 +478,7 @@
   "last_status": "ok",
   "last_success": "2026-12-11",
   "name": "Microsoft Learn - in dynamics365-bc-app",
-  "newest_item": "2026-12-10",
+  "newest_item": "2026-12-11",
   "site": "https://learn.microsoft.com"
  },
  "https://learnbeyondbc.com/rss": {
@@ -1070,11 +1070,12 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-11T13:33:29Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-11T12:58:35Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-11T13:33:29Z",
+  "last_status": "202",
   "last_success": "2026-12-11",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
