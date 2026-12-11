@@ -801,51 +801,11 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Performance of Business Central On-Premises Installations - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/performance/performance-onprem</link>
-      <guid isPermaLink="false">88a46a62d3d211348c234a4ad38abd90cc8afcd3</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to tune the technology stack, scale components, and measure performance for Business Central on-premises installations.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Configure Microsoft Entra authentication with OpenID Connect - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-openid-connect</link>
       <guid isPermaLink="false">71b3b92fd2d595b167c216283a960239f65e1f6e</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Learn how to authentication Business Central users by using Microsoft Entra ID with OpenID Connect.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Authenticating Business Central Users with Microsoft Entra ID - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-ad-overview</link>
-      <guid isPermaLink="false">6a0e4867638ecd06ea4c275c7088b0c406b034f1</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Get an overview about using Microsoft Entra authentication in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Performance Articles for AL Developers - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/performance/performance-developer</link>
-      <guid isPermaLink="false">47f38f212f3c5560c3fb5537a61808bf97041e21</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to write efficient AL code, pages, reports, and web services, and use tools like the AL Profiler to improve performance in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>User Authentication with NavUserPassword - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-navuserpassword</link>
-      <guid isPermaLink="false">19e224c4e8e26c02268a513f75ea4e918ae5a70a</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to set up NAVUserPassword for authenticating users.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>User Authentication with Microsoft Entra ID for Single Sign-on - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/authenticating-users-with-azure-active-directory</link>
-      <guid isPermaLink="false">0b9fcca91be423cfd903d367c62c1ac4e5f6cf06</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Associate an existing Microsoft account with user account to achieve single sign-on between the Web client and Microsoft 365.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
