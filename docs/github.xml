@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 13:07:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:25:56 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Skip PR warning comparison when no baseline build exists (#2503)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/ecc47346db1ee2049484317006a4495ecd3ef598</link>
+      <guid isPermaLink="false">233cff40b66ee1fbddc8beaa93cb53f9e31e553e</guid>
+      <pubDate>Fri, 11 Dec 2026 14:25:56 GMT</pubDate>
+      <description>Skip PR warning comparison when no baseline build exists (#2503) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; When a target branch has no successful CI/CD build, AL-Go uses run ID `0` to indicate that no baseline exists. With `failOn:…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Clarify leaf report shape in DO and domain/snapshot discovery in READ…</title>
       <link>https://github.com/microsoft/BCQuality/commit/f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7</link>
@@ -374,14 +382,6 @@
       <guid isPermaLink="false">d540f4b7ad3fa53550c58e18f2c7ed7817cb32d0</guid>
       <pubDate>Wed, 25 Nov 2026 08:41:35 GMT</pubDate>
       <description>Bump the external-dependencies group across 3 directories with 2 updates (#2464) Bumps the external-dependencies group with 2 updates in the /.github/workflows directory: [step-security/harden-runner](https://github.com/step-security/harden-runner) and…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
-    <item>
-      <title>Add release notes for version 10.1 (#2471)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/ea8d8a61e8d3968406c09635951edb7f0f95200a</link>
-      <guid isPermaLink="false">1333d582a8db801d07eb4c23d07f5ae8bc4d6525</guid>
-      <pubDate>Tue, 24 Nov 2026 14:16:49 GMT</pubDate>
-      <description>Add release notes for version 10.1 (#2471) Added release notes for version 10.1 detailing the new skipDraftPullRequests setting. ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Related to issue: # ### ✅ Checklist - [ ] Add tests (E2E, unit…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
   </channel>
