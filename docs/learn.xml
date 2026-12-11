@@ -129,11 +129,27 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>OnAfterDocumentPrintReady Event Reference - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentprintready-event</link>
+      <guid isPermaLink="false">a0f4e641cae19cd4e2da60dd642db2adab0fb9cd</guid>
+      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Handle the OnAfterDocumentPrintReady event in Business Central to send a PDF report to a printer and work with the report payload.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Raising Events in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-raising-events</link>
       <guid isPermaLink="false">9bf2295d34e685574b3d88361e77618f408f4cb9</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Learn how to raise events in Business Central, understand subscriber execution, and call an event publisher when a customer address is validated.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Gesture Property for Touch Actions in AL - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-gesture-property</link>
+      <guid isPermaLink="false">8ef8c733a915cabc5a89ff7dc25070c9051e627e</guid>
+      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn about the Gesture property in AL, which specifies a gesture that runs a page action on a device with a touch interface, such as a phone.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -158,6 +174,14 @@
       <guid isPermaLink="false">63e64a2d379ec5a87c93c711a602ef9ec72bdb7b</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Compare the options for delivering a Business Central mobile experience, including extending the tablet and phone clients, Power Apps, and connected apps.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>OnAfterSetupPrinters Event Reference - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-onaftersetupprinters-event</link>
+      <guid isPermaLink="false">2da89c9d329b472150f64c62bfeb2e728b6a392d</guid>
+      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Register printers with the OnAfterSetupPrinters event in Business Central and define valid payloads for paper trays, sizes, copies, and orientation.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -721,22 +745,6 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Marketplace Business Central Offer FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-offer</link>
-      <guid isPermaLink="false">f156710abf0b5244f7a956eb63bbbb7badc3f99c</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Find answers about Business Central Marketplace package types, app identity, automated submissions, and installation for Contact me listings.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>FAQ about Library &amp; Dependency Apps in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/app-faq-dependencies-libraries</link>
-      <guid isPermaLink="false">d0b4951124f0ea2f07eb064f2323dfa7baa0ef18</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Learn how Business Central library and dependency apps are installed, validated, and updated, including manifest requirements and Marketplace offers.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Business Central Server instance settings - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/server-instance-settings</link>
       <guid isPermaLink="false">a5dab831a6c33893757dc25872e8a34dba990733</guid>
@@ -790,14 +798,6 @@
       <guid isPermaLink="false">19e224c4e8e26c02268a513f75ea4e918ae5a70a</guid>
       <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
       <description>Learn how to set up NAVUserPassword for authenticating users.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Marketplace Code-Signing Validation FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-checklist-submission-code-sign</link>
-      <guid isPermaLink="false">0d2f96f36d186b507a2f465bd892109def6cd9df</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:00 GMT</pubDate>
-      <description>Find answers about signing Business Central apps for Marketplace, including certificate requirements, Azure Key Vault, and PFX signing.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
