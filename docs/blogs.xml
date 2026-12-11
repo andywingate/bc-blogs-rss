@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 02:18:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:22:38 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Ask Business Central questions in plain language, right inside Claude</title>
+      <link>https://www.youtube.com/watch?v=vStZgMvlCS8</link>
+      <guid isPermaLink="false">598cf2ad8318c60d7412fe20f9e5cd74b3b35468</guid>
+      <pubDate>Fri, 11 Dec 2026 06:22:38 GMT</pubDate>
+      <description>📄 Step-by-step guide: https://github.com/msangicode/connect-bc-mcp-to-claude In this video I connect the Microsoft Dynamics 365 Business Central MCP server to Claude, step by step. The same setup works on claude.ai and in Claude Desktop: add the connector once and it's available in both. What we…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)</title>
       <link>https://yzhums.com/70625/</link>
