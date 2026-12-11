@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 297 of 297 (297 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 298 of 298 (298 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 08:22 | live | blogs | D365 Business Central | ✅ sent | [The budget: the missing piece when we work with agents](https://techspheredynamics.com/2026/12/11/aldc-the-budget-for-agent-factories/) | [Tech Sphere Dynamics](https://techspheredynamics.com/feed/) | `2c183f2b-e969-459a-a90b-921f4a3e1e10` |
 | 2026-12-11 07:24 | live | blogs | D365 Business Central | ✅ sent | [Ask Business Central questions in plain language, right inside Claude](https://www.youtube.com/watch?v=vStZgMvlCS8) | [Tek Na Msangi](https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w) | `b523cb55-ca81-431d-88bc-6dd30944eeb9` |
 | 2026-12-11 02:23 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)](https://yzhums.com/70625/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `521836df-3679-4962-816a-3a1e340daa61` |
 | 2026-12-11 01:02 | live | blogs | D365 Business Central | ✅ sent | [Copilots & Agents for BC #3: The Agenda Won’t Build Itself](https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&utm_medium=rss&utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself) | [Katson.com](https://katson.com/feed/) | `1dfb189c-aefb-47d1-97f3-3211ab640817` |

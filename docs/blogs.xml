@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 06:22:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>The budget: the missing piece when we work with agents</title>
+      <link>https://techspheredynamics.com/2026/12/11/aldc-the-budget-for-agent-factories/</link>
+      <guid isPermaLink="false">841e60f9e252ca40c0e459e9a37e8ac66cb2d7c7</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description>We stopped counting credits, but we did not stop consuming. In the previous post I described how ALDC moved from assisted agents to an agent factory. This is the piece that factory introduces and that I think matters most: giving a development job not only a what and a how, but also a budget. With…</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
     <item>
       <title>Ask Business Central questions in plain language, right inside Claude</title>
       <link>https://www.youtube.com/watch?v=vStZgMvlCS8</link>
