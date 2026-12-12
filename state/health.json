@@ -408,11 +408,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "item_count": 20,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "403",
   "last_success": "2026-12-12",
   "name": "JAVIER ARMESTO",
@@ -442,12 +442,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-12T07:16:49Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-12T07:16:49Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-12",
   "name": "Katson.com",
   "newest_item": "2026-12-11",
@@ -1075,12 +1074,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-12T07:16:49Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-12T07:16:49Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-12",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
@@ -1220,11 +1218,11 @@
   "site": "https://www.wanamics.fr"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UC2SnEeamdCLN98MXFprKd_w": {
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "saurav dhyani",
@@ -1232,11 +1230,11 @@
   "site": "https://www.youtube.com/channel/UC2SnEeamdCLN98MXFprKd_w"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UC96RLsspoArRJu6dhwkOsWQ": {
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Stefan Maron (Videos)",
@@ -1244,11 +1242,11 @@
   "site": "https://www.youtube.com/channel/UC96RLsspoArRJu6dhwkOsWQ"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Gurdeep Bahra",
@@ -1256,11 +1254,11 @@
   "site": "https://www.youtube.com/channel/UCA21QVzmUFJy0KGDta65jmg"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA": {
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Microsoft Dynamics 365 Business Central",
@@ -1268,11 +1266,11 @@
   "site": "https://www.youtube.com/channel/UCLErzd6kpQ0DAJSGsGjtxbA"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Tek Na Msangi",
@@ -1280,11 +1278,11 @@
   "site": "https://www.youtube.com/channel/UCMZ2ZkBvwVc0hFXBJs7G36w"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCSECDNqknRGCI2gz4I4IIbA": {
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "B Central with Jenn Claridge",
@@ -1292,11 +1290,11 @@
   "site": "https://www.youtube.com/channel/UCSECDNqknRGCI2gz4I4IIbA"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Areopa webinars",
@@ -1304,11 +1302,11 @@
   "site": "https://www.youtube.com/channel/UCWL0RbbT6ILzzCd6Ix7t0AQ"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCWrnDvyh6bgqmXFPRkhYT9g": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Mariano Gomez",
@@ -1316,11 +1314,11 @@
   "site": "https://www.youtube.com/channel/UCWrnDvyh6bgqmXFPRkhYT9g"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCh_cFVrtqXrO23nq-geNV1Q": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "I use dynamics",
@@ -1328,11 +1326,11 @@
   "site": "https://www.youtube.com/channel/UCh_cFVrtqXrO23nq-geNV1Q"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCiC0ZMYcrfBCUIicN1DwbJQ": {
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Dynamics Corner (Videos)",
@@ -1340,11 +1338,11 @@
   "site": "https://www.youtube.com/channel/UCiC0ZMYcrfBCUIicN1DwbJQ"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Mary Myers",
@@ -1352,11 +1350,11 @@
   "site": "https://www.youtube.com/channel/UCm3J0j9IPJAyfBzTVd795ug"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Steve Endow",
@@ -1364,11 +1362,11 @@
   "site": "https://www.youtube.com/channel/UCsP1S8tZ1qZX8PJTubGIDVQ"
  },
  "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 15,
-  "last_attempt": "2026-12-12T07:16:49Z",
+  "last_attempt": "2026-12-12T07:31:52Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-12T07:16:49Z",
+  "last_error_at": "2026-12-12T07:31:52Z",
   "last_status": "503",
   "last_success": "2026-12-12",
   "name": "Smarter D365 (YouTube)",
