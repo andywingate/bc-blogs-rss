@@ -408,11 +408,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 9,
+  "consecutive_failures": 10,
   "item_count": 20,
-  "last_attempt": "2026-12-12T14:30:03Z",
+  "last_attempt": "2026-12-12T14:40:22Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-12T14:30:03Z",
+  "last_error_at": "2026-12-12T14:40:22Z",
   "last_status": "403",
   "last_success": "2026-12-12",
   "name": "JAVIER ARMESTO",
