@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 16:34:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:34:32 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026)</title>
+      <link>https://yzhums.com/77877/</link>
+      <guid isPermaLink="false">a67d2ebd3d16b1db5528bdf8f6ace97cd61feef2</guid>
+      <pubDate>Sat, 12 Dec 2026 06:34:32 GMT</pubDate>
+      <description>Cumulative Update (December, 2026) for Microsoft Dynamics 365 Business Central is now released. BC29: CU02 Cloud (SaaS): Managing Production and Sandbox Environments in the Admin Center Version: W1 29.2 (Platform 29.0.59471.0 + Application 29.2.59433.59544) On-Premises: Update 29.2 for Microsoft…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Business Skills en Business Central: enseñar a Copilot cómo trabaja nuestra empresa</title>
       <link>https://javiarmesto.substack.com/p/business-skills-en-business-central</link>
@@ -487,14 +495,6 @@
       <pubDate>Mon, 30 Nov 2026 03:54:55 GMT</pubDate>
       <description>An integration discussion often begins with a requirement such as: “Send customers, items and inventory from Business Central to another system.” The next question should be simple: Which APIs are actually available in this Business Central environment? Starting with Business Central 2026 release wa</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Blog Series: Configuration Packages</title>
-      <link>https://yzhums.com/77109/</link>
-      <guid isPermaLink="false">ac8097c1afa1a255d4d910499b252c892423adfa</guid>
-      <pubDate>Mon, 30 Nov 2026 00:06:24 GMT</pubDate>
-      <description>A collection of articles about Configuration Packages in Dynamics 365 Business Central. Articles in this series: How to Export and Import Data (Using Configuration Packages) How to Export and Import Data (Using Configuration Packages) How to use Configuration Package to post documents How to use…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>The Role of the Solution Architect in an SMB ERP Implementation</title>
