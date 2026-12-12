@@ -408,11 +408,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-12T12:50:22Z",
+  "last_attempt": "2026-12-12T13:00:01Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-12T12:50:22Z",
+  "last_error_at": "2026-12-12T13:00:01Z",
   "last_status": "403",
   "last_success": "2026-12-12",
   "name": "JAVIER ARMESTO",
@@ -742,11 +742,11 @@
  },
  "https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml": {
   "consecutive_failures": 0,
-  "item_count": 5,
+  "item_count": 6,
   "last_status": "ok",
   "last_success": "2026-12-12",
   "name": "The Architecture of Business | LinkedIn",
-  "newest_item": "2026-12-05",
+  "newest_item": "2026-12-12",
   "site": "https://www.linkedin.com/newsletters/the-architecture-of-business-7527055528645246976"
  },
  "https://rss.app/feeds/Er0fCokWibhzjMMt.xml": {
