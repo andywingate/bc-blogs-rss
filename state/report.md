@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 128 sources in 7.2s.
+Fetched 128 sources in 8.4s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -14,6 +14,6 @@ Fetched 128 sources in 7.2s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 53 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 8 | HTTP 403 | 2026-12-13 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 9 | HTTP 403 | 2026-12-13 |
 
 1 source(s) auto-skipped this run (retry every 24h).
