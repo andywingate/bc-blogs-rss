@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 128 sources in 7.7s.
+Fetched 128 sources in 18.2s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 82 | 119/121 |
+| blogs | 82 | 118/121 |
 | learn | 104 | 2/2 |
 | github | 47 | 6/6 |
 
@@ -14,6 +14,7 @@ Fetched 128 sources in 7.7s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 53 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 1 | HTTP 403 | 2026-12-13 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 2 | HTTP 403 | 2026-12-13 |
+| [Discover Microsoft Business Central](https://www.bertverbeek.nl/feed/) | 1 | ConnectionError: HTTPSConnectionPool(host='www.bertverbeek.nl', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='www.bertverbeek.nl', port=443): Failed to establish | 2026-12-13 |
 
 1 source(s) auto-skipped this run (retry every 24h).
