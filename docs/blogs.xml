@@ -656,13 +656,5 @@
       <description>A catalogue pricing job finishes in a sandbox, so the team schedules it overnight. The next morning, the website still has yesterday’s prices.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
     </item>
-    <item>
-      <title>Business Central as the IFRS Book of Record: My BC Waves Barcelona Session, Written Up</title>
-      <link>https://bcforfinance.com/post/business-central-as-the-ifrs-book-of-record-my-bc-waves-barcelona-session-written-up</link>
-      <guid isPermaLink="false">5b5424e1d6aaeb5dde2e4cf1f1d2da57b5dc566e</guid>
-      <pubDate>Sun, 22 Nov 2026 13:34:00 GMT</pubDate>
-      <description>Business Central can keep your main books of account under IFRS, with no shadow ledger and no year-end conversion workbook. That was the message of my session, "One Ledger, IFRS-Ready: The Business Central Roadmap", at BC Waves Barcelona on Saturday 14 November 2026, at the Centre d'Estudis Politècn</description>
-      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
-    </item>
   </channel>
 </rss>
