@@ -441,11 +441,12 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 5,
+  "last_attempt": "2026-12-13T09:32:04Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-13T08:48:59Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-13T09:32:04Z",
+  "last_status": "202",
   "last_success": "2026-12-13",
   "name": "Katson.com",
   "newest_item": "2026-12-11",
@@ -1073,11 +1074,12 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-13T09:32:04Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-13T08:48:59Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-13T09:32:04Z",
+  "last_status": "202",
   "last_success": "2026-12-13",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
