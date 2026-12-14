@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:36:10 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ALDC 6.0 brings a local development factory to Business Central</title>
+      <link>https://techspheredynamics.com/2026/12/14/aldc-6-local-al-development-factory-business-central/</link>
+      <guid isPermaLink="false">6f17c17c4320e5c475120f8de7dde3335e7ef57b</guid>
+      <pubDate>Mon, 14 Dec 2026 12:36:10 GMT</pubDate>
+      <description>How AL agents work in parallel on a single extension, and what changes for teams using ALDC in Copilot Chat.</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
     <item>
       <title>Running Business Central with 400+ Apps Installed!</title>
       <link>https://www.hougaard.com/running-business-central-with-400-apps-installed/</link>
