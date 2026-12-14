@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 13:52:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Does blogging still make sense in 2027?</title>
+      <link>https://aimeetsbc.com/posts/does-blogging-still-make-sense-in-2027/</link>
+      <guid isPermaLink="false">4a96e359946bd8573ecec2484aefa2e294b85bc9</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Some types of blogging are dead, but the original one, sharing your thoughts and your point of view, is what I was missing. Here's why I'm back, why the new name, and how I write WITH AI, not BY AI.</description>
+      <source url="https://aimeetsbc.com/rss.xml">ai meets bc</source>
+    </item>
     <item>
       <title>December 2026 Cumulative Updates for Dynamics 365 Business Central</title>
       <link>https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/</link>
@@ -47,6 +55,14 @@
       <pubDate>Mon, 14 Dec 2026 10:08:19 GMT</pubDate>
       <description>How to test AI copilots in Business Central with Evaluation datasets, accuracy scoring, LLM-as-a-judge in Microsoft Foundry and hill climbing. The post Copilots &amp; Agents for BC #4: Trust, but Test first appeared on Katson.com | MVP .</description>
       <source url="https://katson.com/feed/">Katson.com</source>
+    </item>
+    <item>
+      <title>Our new manual tester came from Manchester</title>
+      <link>https://aimeetsbc.com/posts/manual-tester-from-manchester/</link>
+      <guid isPermaLink="false">cd1f63ff4872e9ef9fe7b642531d6f5a5c32cb52</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Manual testing was the bottleneck in our Business Central development. Now Claude clicks through every task in the sandbox like a real user, tries to break it, and documents each run with screenshots.</description>
+      <source url="https://aimeetsbc.com/rss.xml">ai meets bc</source>
     </item>
     <item>
       <title>Multi-entity architecture: designing coherence without erasing independence</title>
