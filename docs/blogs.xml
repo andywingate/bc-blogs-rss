@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 12:45:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:52:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>December 2026 Cumulative Updates for Dynamics 365 Business Central</title>
+      <link>https://www.dvlprlife.com/2026/12/december-2026-cumulative-updates-for-dynamics-365-business-central/</link>
+      <guid isPermaLink="false">e11918c3f60623aafd11df70245e3ca0d261514d</guid>
+      <pubDate>Mon, 14 Dec 2026 13:52:44 GMT</pubDate>
+      <description>December 2026 cumulative updates, covering Business Central on-premises 29.2, 28.8 and 27.14. Online tenants move to 29.2 over the coming weeks.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
     <item>
       <title>ALDC 6.0 da el paso a la factoría de desarrollo AL</title>
       <link>https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria</link>
