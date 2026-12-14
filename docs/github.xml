@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 14:25:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:05:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Normalize warning paths using per-build repository roots (#2502)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/c82a86024ccc1d02b3b847b2a54530d32d14ea33</link>
+      <guid isPermaLink="false">6ed828cc2533813b2ba8b427dfbbfa0f95db68f5</guid>
+      <pubDate>Mon, 14 Dec 2026 12:05:44 GMT</pubDate>
+      <description>Normalize warning paths using per-build repository roots (#2502) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Existing AL1025 warnings can appear new when their messages embed different hosted/self-hosted checkout paths. Record the…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Skip PR warning comparison when no baseline build exists (#2503)</title>
       <link>https://github.com/microsoft/AL-Go/commit/ecc47346db1ee2049484317006a4495ecd3ef598</link>
@@ -374,14 +382,6 @@
       <guid isPermaLink="false">82997baab110333a0efd0a00659102fd00570380</guid>
       <pubDate>Wed, 25 Nov 2026 09:19:24 GMT</pubDate>
       <description>E2E tests run on private repos (#2469) ### ❔What, Why &amp; How Updating E2E tests to run on private temp repos instead of public temp repos. --------- Co-authored-by: spetersenms &lt;spetersenms@users.noreply.github.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
-    <item>
-      <title>Bump the external-dependencies group across 3 directories with 2 upda…</title>
-      <link>https://github.com/microsoft/AL-Go/commit/7ef80515ce1cbb996588a0ffcef7e736b11191dc</link>
-      <guid isPermaLink="false">d540f4b7ad3fa53550c58e18f2c7ed7817cb32d0</guid>
-      <pubDate>Wed, 25 Nov 2026 08:41:35 GMT</pubDate>
-      <description>Bump the external-dependencies group across 3 directories with 2 updates (#2464) Bumps the external-dependencies group with 2 updates in the /.github/workflows directory: [step-security/harden-runner](https://github.com/step-security/harden-runner) and…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
   </channel>
