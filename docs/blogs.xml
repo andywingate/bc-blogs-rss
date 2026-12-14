@@ -640,13 +640,5 @@
       <description>ControlAddIns are becoming increasingly important to state-of-the-art Business Central apps. But they come with their own set of challenges. I have packaged up a suite of tips and tricks that I’ve been using to make my ControlAddIns as open-source so your ControlAddIns can be even better. The code…</description>
       <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
-    <item>
-      <title>Edit Business Central with Copilot: Just Ask (Early Access, BC 30)</title>
-      <link>https://www.youtube.com/watch?v=c8IMAe7aBpY</link>
-      <guid isPermaLink="false">fd00dcbd9e974293b60e94a4e88a83030ee77fb8</guid>
-      <pubDate>Mon, 23 Nov 2026 05:00:09 GMT</pubDate>
-      <description>Copilot in Business Central can now do more than answer questions. In the early access preview for BC 30.0, you tell it what you need in plain language and it works through the Business Central UI for you: creating, editing and deleting records, and running actions like posting an order. In this…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
-    </item>
   </channel>
 </rss>
