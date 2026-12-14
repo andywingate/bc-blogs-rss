@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 12:09:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:08:19 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #4: Trust, but Test</title>
+      <link>https://katson.com/copilots-agents-bc-4-trust-but-test/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-4-trust-but-test</link>
+      <guid isPermaLink="false">904b41f19dfa8526e1c082c0e08f144484aaaffd</guid>
+      <pubDate>Mon, 14 Dec 2026 10:08:19 GMT</pubDate>
+      <description>How to test AI copilots in Business Central with Evaluation datasets, accuracy scoring, LLM-as-a-judge in Microsoft Foundry and hill climbing. The post Copilots &amp; Agents for BC #4: Trust, but Test first appeared on Katson.com | MVP .</description>
+      <source url="https://katson.com/feed/">Katson.com</source>
+    </item>
     <item>
       <title>Multi-entity architecture: designing coherence without erasing independence</title>
       <link>https://www.linkedin.com/pulse/multi-entity-architecture-designing-coherence-without-alfredo-iorio-4y5te</link>
