@@ -20,12 +20,11 @@
   "site": "https://thedenster.com/"
  },
  "https://aardvarklabs.blog/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "Aardvark Labs",
   "newest_item": "2026-12-11",
@@ -184,12 +183,11 @@
   "site": "https://danieleincalza.blogspot.com/"
  },
  "https://dankinsella.blog/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "Dan Kinsella",
   "newest_item": "2021-01-19",
@@ -205,12 +203,11 @@
   "site": "https://dara365.blogspot.com/"
  },
  "https://demiliani.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 30,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "Stefano Demiliani",
   "newest_item": "2026-12-10",
@@ -257,12 +254,11 @@
   "site": "http://www.theworkbench.blog/"
  },
  "https://dynamicslifestyle.wordpress.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 20,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "365 BC UG Egypt",
   "newest_item": "2024-09-05",
@@ -327,12 +323,11 @@
   "site": "https://fredborg.org/"
  },
  "https://gerardorenteria.blog/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 6,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "Gerardo Rentería Blog",
   "newest_item": "2026-11-15",
@@ -413,11 +408,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-14T14:34:57Z",
+  "last_attempt": "2026-12-14T14:49:40Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-14T14:34:57Z",
+  "last_error_at": "2026-12-14T14:49:40Z",
   "last_status": "403",
   "last_success": "2026-12-14",
   "name": "JAVIER ARMESTO",
@@ -436,12 +431,11 @@
   "site": "https://joshanglesea.wordpress.com"
  },
  "https://jpearson.blog/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "James Pearson",
   "newest_item": "2026-03-20",
@@ -636,12 +630,11 @@
   "site": "https://msdynamicsblogs.com"
  },
  "https://mybusinesscentraldiary.wordpress.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "My Business Central Diary",
   "newest_item": "2023-05-07",
@@ -679,12 +672,11 @@
   "site": "https://navessentials.wordpress.com"
  },
  "https://navfreak.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "NAVfreak",
   "newest_item": "2024-02-28",
@@ -914,12 +906,11 @@
   "site": "https://thatnavguy.com/"
  },
  "https://thedynamicsexplorer.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "thedynamicsexplorer.com",
   "newest_item": "2026-05-18",
@@ -955,24 +946,22 @@
   "site": "https://tobiasfenster.io/"
  },
  "https://totovic.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "Totovic Dynamics 365 Blog",
   "newest_item": "2026-09-07",
   "site": "https://totovic.com"
  },
  "https://visicnblog.wordpress.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-14T14:34:57Z",
   "last_error": "HTTP 502",
   "last_error_at": "2026-12-14T14:34:57Z",
-  "last_status": "502",
+  "last_status": "ok",
   "last_success": "2026-12-14",
   "name": "visicn blog",
   "newest_item": "2026-05-22",
