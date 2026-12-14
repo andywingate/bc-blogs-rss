@@ -648,13 +648,5 @@
       <description>Copilot in Business Central can now do more than answer questions. In the early access preview for BC 30.0, you tell it what you need in plain language and it works through the Business Central UI for you: creating, editing and deleting records, and running actions like posting an order. In this…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
     </item>
-    <item>
-      <title>Your Job Queue Passed in the Sandbox. Will It Finish in Production?</title>
-      <link>https://www.linkedin.com/pulse/your-job-queue-passed-sandbox-finish-production-ammolh-saallvi-k9tkf</link>
-      <guid isPermaLink="false">b676b37eeaa9f7356a011b65058b6bb60a367e71</guid>
-      <pubDate>Mon, 23 Nov 2026 02:30:22 GMT</pubDate>
-      <description>A catalogue pricing job finishes in a sandbox, so the team schedules it overnight. The next morning, the website still has yesterday’s prices.</description>
-      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
   </channel>
 </rss>
