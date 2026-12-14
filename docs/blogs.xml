@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 12:36:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:45:53 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>ALDC 6.0 da el paso a la factoría de desarrollo AL</title>
+      <link>https://javiarmesto.substack.com/p/aldc-60-da-el-paso-a-la-factoria</link>
+      <guid isPermaLink="false">b844c220888789ca67b8a377bc14ce978d5468a4</guid>
+      <pubDate>Mon, 14 Dec 2026 12:45:53 GMT</pubDate>
+      <description>Cómo trabajar con agentes en paralelo sobre una misma extensión de Business Central y qué cambia para quienes usáis ALDC en Copilot Chat.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
     <item>
       <title>ALDC 6.0 brings a local development factory to Business Central</title>
       <link>https://techspheredynamics.com/2026/12/14/aldc-6-local-al-development-factory-business-central/</link>
