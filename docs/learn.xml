@@ -6,8 +6,48 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Troubleshoot Business Central Configuration Packages - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-troubleshooting</link>
+      <guid isPermaLink="false">b99c4a71bf56b71da37078043e0be7f40e4e46af</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Diagnose configuration package errors by stage, fix workbook and validation issues, and use telemetry to investigate slow imports and apply operations.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Configuration Package Best Practices - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-best-practices</link>
+      <guid isPermaLink="false">a05c5b36a3e04a99997b5a51be3ee83bd46066f2</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Choose configuration package settings, plan table dependencies, and test imports to configure new Business Central companies reliably and manage performance.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Apply Company Configuration Packages - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/apply-company-configuration-packages</link>
+      <guid isPermaLink="false">95d7f45b91874d5caa6e3f287ba99cbf2b879e7b</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Apply configuration packages to set up a new Business Central company, validate imported customer data, resolve errors, and verify the resulting business records.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Configuration Package FAQ for Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq</link>
+      <guid isPermaLink="false">0aca79af018c399c9017aca981613d8317a7d68a</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Find answers about configuration package imports, validation, permissions, dependencies, Excel workbooks, and performance when you set up a new company.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Set Up Company Configuration Packages - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/set-up-standard-company-configuration-packages</link>
+      <guid isPermaLink="false">0369fb8214a0bab98396ccf195ab4a275dcc4139</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Streamline your implementation process by turning a set of company types you use with most customers into company configuration packages available for reuse.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Set Up Expense Management in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/expense-management/expense-management-setup</link>
@@ -713,14 +753,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Arithmetic operators - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-arithmetic-operators</link>
-      <guid isPermaLink="false">f518ee11141ba97a6a959c9242b40d074f230025</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Description of the arithmetic operators in AL for Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>PrintOnlyIfDetail property - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-printonlyifdetail-property</link>
       <guid isPermaLink="false">e760f588f893491719c891fcd3701e288249ec40</guid>
@@ -774,38 +806,6 @@
       <guid isPermaLink="false">34d408d611dd2c7e90e1be1d4d9f3f50607e3c3d</guid>
       <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
       <description>Sets or gets the value of the field that is currently selected.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Creating a Word layout report - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout</link>
-      <guid isPermaLink="false">23792d0505219087f7fc6669df05128418a9f6c2</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to create a report that uses a Word layout.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>AI Models for Agents (preview) - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/ai/ai-agent-models</link>
-      <guid isPermaLink="false">e150b78f83b0dd746c058df623f78b7cf1d6ddf0</guid>
-      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn about AI model availability and lifecycle, check model updates, and select models for agents in Dynamics 365 Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Resources for partners - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
-      <guid isPermaLink="false">6add126485d54291f544de298bb284188ed74fc3</guid>
-      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central AI Resources for Copilot Development - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/ai-dev-tools-resources</link>
-      <guid isPermaLink="false">3744754f64c5d1ada33a17f0c578a8d09f019dc8</guid>
-      <pubDate>Thu, 03 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to choose between Microsoft-managed Business Central AI resources and your own Azure OpenAI subscription for Copilot in Marketplace extensions.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
