@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 10:08:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:01:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Running Business Central with 400+ Apps Installed!</title>
+      <link>https://www.hougaard.com/running-business-central-with-400-apps-installed/</link>
+      <guid isPermaLink="false">4d9c5b09539d31d35437f72d62d437ff16c5a416</guid>
+      <pubDate>Mon, 14 Dec 2026 11:01:00 GMT</pubDate>
+      <description>What happens if you install 440 apps in your Business Central? Will it even work? After last week’s install-a-thon, this weekend I’ll try to use the Business Central. Check out the video:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #4: Trust, but Test</title>
       <link>https://katson.com/copilots-agents-bc-4-trust-but-test/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-4-trust-but-test</link>
@@ -631,22 +639,6 @@
       <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
       <description>The November 16–20 round of Business Central Trivia had 250 questions and 1,398 answers, 52 percent of them correct.</description>
       <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
-    </item>
-    <item>
-      <title>Performance Optimisation: Making AL Code Work Smarter, Not Harder</title>
-      <link>https://dara365.blogspot.com/2026/11/performance-optimisation-making-al-code.html</link>
-      <guid isPermaLink="false">985e0e174652d4e592c06330a0d1e0dced68d0b7</guid>
-      <pubDate>Mon, 23 Nov 2026 11:04:08 GMT</pubDate>
-      <description>As Business Central environments grow, performance becomes increasingly important. Working with thousands — or even millions — of Customer Ledger Entries, Vendor Ledger Entries or Detailed Ledger Entries can introduce significant performance challenges. A report or processing routine that works…</description>
-      <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
-    </item>
-    <item>
-      <title>Building the World’s Best ControlAddIn for AL Code</title>
-      <link>https://www.hougaard.com/building-the-worlds-best-controladdin-for-al-code/</link>
-      <guid isPermaLink="false">ee9cc2cd3896d45dded80241c109121a362f5579</guid>
-      <pubDate>Mon, 23 Nov 2026 11:01:00 GMT</pubDate>
-      <description>ControlAddIns are becoming increasingly important to state-of-the-art Business Central apps. But they come with their own set of challenges. I have packaged up a suite of tips and tricks that I’ve been using to make my ControlAddIns as open-source so your ControlAddIns can be even better. The code…</description>
-      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
   </channel>
 </rss>
