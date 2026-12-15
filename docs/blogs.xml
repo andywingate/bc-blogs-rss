@@ -656,13 +656,5 @@
       <description>A webhook subscription in Business Central lives for three days. If the job that renews it fails on a Friday, the subscription can lapse over the weekend, and neither system reports an error. The receiver sees a quiet weekend while the target system drifts. That is the trouble with treating…</description>
       <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
     </item>
-    <item>
-      <title>Business Central 29: What’s New in Page Scripting?</title>
-      <link>https://thinkaboutit.be/2026/11/business-central-29-whats-new-in-page-scripting/</link>
-      <guid isPermaLink="false">560a398c376594cb30587c74dffe50e5583416fe</guid>
-      <pubDate>Tue, 24 Nov 2026 08:24:40 GMT</pubDate>
-      <description>With Business Central 2026 release wave 2, the Page Scripting tool moves out of preview and becomes generally available (GA). Besides improvements to localization, accessibility, and usability, Microsoft introduces two new capabilities that make page scripts more useful for user acceptance…</description>
-      <source url="https://thinkaboutit.be/feed/">think about IT</source>
-    </item>
   </channel>
 </rss>
