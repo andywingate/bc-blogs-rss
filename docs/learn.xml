@@ -6,8 +6,24 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:06:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Compliance with the bookkeeping act in Denmark - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/compliance-denmark</link>
+      <guid isPermaLink="false">bd1d61f24a60a54de2e92d032e120e228d7d6255</guid>
+      <pubDate>Tue, 15 Dec 2026 19:06:00 GMT</pubDate>
+      <description>Learn how Business Central complies with the bookkeeping act in Denmark.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Export files in the SAF-T audit file format in Denmark - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/how-to-use-saft-audit-files-export</link>
+      <guid isPermaLink="false">b83735c34e344fef57837bf5d9bc1418aebfcfe0</guid>
+      <pubDate>Tue, 15 Dec 2026 19:06:00 GMT</pubDate>
+      <description>This article explains how to export all required data according to the SAF-T format in Denmark.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
     <item>
       <title>Set up companies to synchronize master data - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/admin-set-up-data-sync</link>
