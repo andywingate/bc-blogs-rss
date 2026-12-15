@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:45:19 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals</title>
+      <link>https://yzhums.com/77891/</link>
+      <guid isPermaLink="false">f4ded047ff9fe93d1fd0bcb26cbe95f7aded0309</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:19 GMT</pubDate>
+      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29.2) is generally available. More details: Cumulative Update Summary for Microsoft Dynamics 365 Business Central (December, 2026).Today I would like to share another new feature in Business Central 2026 release wave 2 (BC29.2). As you might…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Does blogging still make sense in 2027?</title>
       <link>https://aimeetsbc.com/posts/does-blogging-still-make-sense-in-2027/</link>
@@ -511,14 +519,6 @@
       <pubDate>Tue, 01 Dec 2026 10:48:00 GMT</pubDate>
       <description>Kim’s Korner · Hiding in Plain Sight, Article 6 of 7 | By Kim Dallefeld, Microsoft MVP A controller asks for the income statement by department. Then by department and location. Then, because the board meeting is next week, by department, location, and project. In a lot of organizations, that…</description>
       <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to add a new menu to the Role Center</title>
-      <link>https://yzhums.com/12967/</link>
-      <guid isPermaLink="false">6958d2e52ab4be653e05a36562f985d4f8712dcf</guid>
-      <pubDate>Tue, 01 Dec 2026 00:56:12 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, How to add a new menu to the Role Center.As you might know, the Role Center is the user’s main entry point in Business Central. Depending on the role, there are several menus in the navigation area that provide quick…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)</title>
