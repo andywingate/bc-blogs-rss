@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 00:45:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:32:56 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Is an all-in-one system just a bigger bill?</title>
+      <link>https://www.smarterd365.com/blog/is-an-all-in-one-system-just-a-bigger-bill</link>
+      <guid isPermaLink="false">5088fe29071d6ba70b6881343d37c60c1e298a7a</guid>
+      <pubDate>Tue, 15 Dec 2026 10:32:56 GMT</pubDate>
+      <description>Accounting Software or an All-in-One ERP System? How to Tell You've Outgrown It</description>
+      <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals</title>
       <link>https://yzhums.com/77891/</link>
