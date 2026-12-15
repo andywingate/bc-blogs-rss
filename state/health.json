@@ -219,7 +219,7 @@
   "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Stefano Demiliani",
-  "newest_item": "2026-12-10",
+  "newest_item": "2026-12-15",
   "site": "https://demiliani.com"
  },
  "https://divyeshchittenavbc.wordpress.com/feed/": {
@@ -419,11 +419,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 12,
+  "consecutive_failures": 13,
   "item_count": 20,
-  "last_attempt": "2026-12-15T13:44:06Z",
+  "last_attempt": "2026-12-15T13:57:15Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-15T13:44:06Z",
+  "last_error_at": "2026-12-15T13:57:15Z",
   "last_status": "403",
   "last_success": "2026-12-15",
   "name": "JAVIER ARMESTO",
@@ -453,12 +453,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-15T13:44:06Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-15T13:44:06Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Katson.com",
   "newest_item": "2026-12-14",
@@ -492,7 +491,7 @@
   "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Microsoft Learn - in dynamics365-bc-app",
-  "newest_item": "2026-12-15",
+  "newest_item": "2026-12-14",
   "site": "https://learn.microsoft.com"
  },
  "https://learnbeyondbc.com/rss": {
@@ -549,9 +548,12 @@
   "site": "https://mariolongo.com"
  },
  "https://matalino.io/blog?format=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 79,
-  "last_status": "ok",
+  "last_attempt": "2026-12-15T13:57:15Z",
+  "last_error": "HTTP 503",
+  "last_error_at": "2026-12-15T13:57:15Z",
+  "last_status": "503",
   "last_success": "2026-12-15",
   "name": "matalino",
   "newest_item": "2026-04-14",
@@ -1090,12 +1092,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-15T13:44:06Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-15T13:44:06Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",

@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 13:18:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:45:12 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>MCP Events and the Business Central MCP server.</title>
+      <link>https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/</link>
+      <guid isPermaLink="false">f1d227db691867849f6214a90d18ecc4fdd0a5f7</guid>
+      <pubDate>Tue, 15 Dec 2026 13:45:12 GMT</pubDate>
+      <description>The Model Context Protocol (MCP) is a common standard that lets AI assistants, also called agents, connect to tools and … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>Smarter Cookie: Three Recipes for Building Project Tasks in D365 Business Central</title>
       <link>https://www.youtube.com/watch?v=7FXfLx4NStI</link>
