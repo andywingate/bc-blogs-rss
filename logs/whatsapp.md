@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 300 of 369 (369 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 300 of 370 (370 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-15 11:15 | live | blogs | D365 Business Central | ✅ sent | [You Don’t Need Power BI for That: Financial Reporting in Business Central](https://kimdandnavbc.com/you-dont-need-power-bi-for-that-financial-reporting-in-business-central/) | [kimdandnavbc.com](https://kimdandnavbc.com/feed/) | `cd21e406-5bed-4469-9de2-625d25cbc6c9` |
 | 2026-12-15 10:33 | live | blogs | D365 Business Central | ✅ sent | [Is an all-in-one system just a bigger bill?](https://www.smarterd365.com/blog/is-an-all-in-one-system-just-a-bigger-bill) | [Smarter D365 Blog](https://www.smarterd365.com/rss.xml) | `eeeeccd2-1616-424a-8d97-cfd3298651ef` |
 | 2026-12-15 01:03 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central 2026 wave 2 (BC29.2): Use approval workflows with Fixed Asset Journals](https://yzhums.com/77891/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `821d941a-a0a1-4069-b5df-6987c5e8cef7` |
 | 2026-12-14 20:20 | live | blogs | D365 Business Central | ✅ sent | [Does blogging still make sense in 2027?](https://aimeetsbc.com/posts/does-blogging-still-make-sense-in-2027/) | [ai meets bc](https://aimeetsbc.com/rss.xml) | `4e71a233-b55a-49b8-a5e1-56ce79a9e0b6` |
@@ -303,4 +304,3 @@ Every attempt to send a message through the 360messenger API, newest first. Last
 | 2026-11-29 19:42 | live (DUPLICATE) | blogs | D365 Business Central | ✅ sent | [BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion](http://mohana-dynamicsnav.blogspot.com/2026/11/bc285-upgrade-fixing-opentelemetry.html) | [Mohana's D365 Business Central & NAV Blog](https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss) | `` |
 | 2026-11-29 19:42 | live (DUPLICATE) | blogs | D365 Business Central | ✅ sent | [Boosting Software Development with AI: Manage Your Agents](https://aardvarklabs.blog/2026/11/27/boosting-software-development-with-ai-manage-your-agents/) | [Aardvark Labs](https://aardvarklabs.blog/feed/) | `` |
 | 2026-11-29 19:42 | live (DUPLICATE) | blogs | D365 Business Central | ✅ sent | [I Need Coffee - Episode 233 - In Turkey We Celebrate](https://www.youtube.com/watch?v=FiL3PcgTXEk) | [Steve Endow](https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ) | `` |
-| 2026-11-29 19:42 | live (DUPLICATE) | blogs | D365 Business Central | ✅ sent | [M365 Cowork Plugins for Business Central and Everything Else](https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html) | [Wingate365](https://blog.wingate365.com/index.xml) | `` |

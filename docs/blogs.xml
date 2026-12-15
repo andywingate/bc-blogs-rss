@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 10:32:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>You Don’t Need Power BI for That: Financial Reporting in Business Central</title>
+      <link>https://kimdandnavbc.com/you-dont-need-power-bi-for-that-financial-reporting-in-business-central/</link>
+      <guid isPermaLink="false">59841cbd6c1762a404ee3da7e61abbbee2b76613</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Kim’s Korner · Hiding in Plain Sight, Article 7 of 7 | By Kim Dallefeld, Microsoft MVP A CFO wants a departmental income statement, monthly actual against budget, with prior year alongside. Somebody in the room says we will need Power BI for that. So a project starts. A data model gets built, a…</description>
+      <source url="https://kimdandnavbc.com/feed/">kimdandnavbc.com</source>
+    </item>
     <item>
       <title>Is an all-in-one system just a bigger bill?</title>
       <link>https://www.smarterd365.com/blog/is-an-all-in-one-system-just-a-bigger-bill</link>
