@@ -14,7 +14,7 @@
       <guid isPermaLink="false">03059c700d26e48db7e8abc177a7f9dec9974182</guid>
       <pubDate>Tue, 15 Dec 2026 13:04:00 GMT</pubDate>
       <description>Learn how to set up one or more companies to synchronize master data.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>Business Central plugin for Copilot Cowork (Early Access Preview for Partner Sandbox Environments Only) - Business Central</title>
