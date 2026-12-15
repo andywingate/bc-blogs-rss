@@ -419,11 +419,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 13,
+  "consecutive_failures": 14,
   "item_count": 20,
-  "last_attempt": "2026-12-15T13:57:15Z",
+  "last_attempt": "2026-12-15T14:17:25Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-15T13:57:15Z",
+  "last_error_at": "2026-12-15T14:17:25Z",
   "last_status": "403",
   "last_success": "2026-12-15",
   "name": "JAVIER ARMESTO",
@@ -491,7 +491,7 @@
   "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Microsoft Learn - in dynamics365-bc-app",
-  "newest_item": "2026-12-14",
+  "newest_item": "2026-12-15",
   "site": "https://learn.microsoft.com"
  },
  "https://learnbeyondbc.com/rss": {
@@ -548,12 +548,11 @@
   "site": "https://mariolongo.com"
  },
  "https://matalino.io/blog?format=rss": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 79,
-  "last_attempt": "2026-12-15T13:57:15Z",
   "last_error": "HTTP 503",
   "last_error_at": "2026-12-15T13:57:15Z",
-  "last_status": "503",
+  "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "matalino",
   "newest_item": "2026-04-14",
@@ -867,7 +866,7 @@
   "last_status": "ok",
   "last_success": "2026-12-15",
   "name": "Stefan’s BC Blog",
-  "newest_item": "2026-12-03",
+  "newest_item": "2026-12-15",
   "site": "https://ssosic.com/"
  },
  "https://stefanmaron.com/posts/index.xml": {

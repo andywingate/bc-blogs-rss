@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 13:45:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:17:22 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Smarter Cookie: Price the Batch, Then Choose What Goes on the D365 Business Central Quote</title>
+      <link>https://www.youtube.com/watch?v=_iszGq55BsU</link>
+      <guid isPermaLink="false">5f0f46d31521d3037fb75a7b839efe9a9bf0d08d</guid>
+      <pubDate>Tue, 15 Dec 2026 14:17:22 GMT</pubDate>
+      <description>One price for the whole tray, one per task, or cost plus a markup? Microsoft Dynamics 365 Business Central lets you price a project your way, then choose which lines the customer sees on the quote. Smarter Cookie Series: Projects 02 Recipe card summary: Project resource prices by task and by Unit…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
     <item>
       <title>MCP Events and the Business Central MCP server.</title>
       <link>https://demiliani.com/2026/12/15/mcp-events-and-the-business-central-mcp-server/</link>
@@ -15,6 +23,14 @@
       <pubDate>Tue, 15 Dec 2026 13:45:12 GMT</pubDate>
       <description>The Model Context Protocol (MCP) is a common standard that lets AI assistants, also called agents, connect to tools and … More</description>
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
+    <item>
+      <title>AL Without VS Code: altool, Test Runs, Coverage and the AL Language Server</title>
+      <link>https://ssosic.com/development/al-without-vs-code-altool-test-runs-coverage-and-the-al-language-server/</link>
+      <guid isPermaLink="false">ac419d4eb45604642a8b62aa6d32ee5f311c9831</guid>
+      <pubDate>Tue, 15 Dec 2026 13:30:00 GMT</pubDate>
+      <description>Between AL 18.0 and the 30.0 preview, the AL command-line tools quietly became a complete toolchain - download symbols without a server, list tests offline, run them with Cobertura coverage, and give any editor or AI agent full AL code intelligence over LSP. I ran all of it.</description>
+      <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
     </item>
     <item>
       <title>Smarter Cookie: Three Recipes for Building Project Tasks in D365 Business Central</title>
