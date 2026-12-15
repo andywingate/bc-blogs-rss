@@ -696,13 +696,5 @@
       <description>An AI agent pauses while preparing a business document. The draft is visible, and a notification asks for attention.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
     </item>
-    <item>
-      <title>Webhooks, Business Events, or Polling? Reliable Change Detection for Business Central Integrations</title>
-      <link>https://oussamasabbouh.com/2026/11/24/webhooks-business-events-or-polling-reliable-change-detection-for-business-central-integrations/</link>
-      <guid isPermaLink="false">2fb051fbc0b310ce36381b68d1a26e7a4d93b5dc</guid>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <description>A webhook subscription in Business Central lives for three days. If the job that renews it fails on a Friday, the subscription can lapse over the weekend, and neither system reports an error. The receiver sees a quiet weekend while the target system drifts. That is the trouble with treating…</description>
-      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
-    </item>
   </channel>
 </rss>
