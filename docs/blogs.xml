@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:18:08 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Smarter Cookie: Three Recipes for Building Project Tasks in D365 Business Central</title>
+      <link>https://www.youtube.com/watch?v=7FXfLx4NStI</link>
+      <guid isPermaLink="false">1c8bb5a35ba7e68082cf3e6ef713210e1b17099c</guid>
+      <pubDate>Tue, 15 Dec 2026 13:18:08 GMT</pubDate>
+      <description>Bake from scratch, borrow last week's recipe, or let the mixer finish the job. Three ways to build project tasks in Microsoft Dynamics 365 Business Central. Smarter Cookie Series: Projects 01 Recipe card summary: Typing task lines from scratch, copying them from another project and reshaping them,…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
     <item>
       <title>You Don’t Need Power BI for That: Financial Reporting in Business Central</title>
       <link>https://kimdandnavbc.com/you-dont-need-power-bi-for-that-financial-reporting-in-business-central/</link>
