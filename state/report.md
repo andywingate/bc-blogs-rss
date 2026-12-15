@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 21.3s.
+Fetched 129 sources in 6.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 82 | 118/122 |
+| blogs | 82 | 120/122 |
 | learn | 104 | 2/2 |
 | github | 47 | 6/6 |
 
@@ -14,8 +14,6 @@ Fetched 129 sources in 21.3s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 54 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [Business Central - Ivan Singleton](https://ivansingleton.dev/category/business-central/feed/) | 2 | ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15) | 2026-12-15 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 2 | HTTP 403 | 2026-12-15 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x78ca40e221b0 | 2026-12-15 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 3 | HTTP 403 | 2026-12-15 |
 
 1 source(s) auto-skipped this run (retry every 24h).
