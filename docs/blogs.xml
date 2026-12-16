@@ -664,13 +664,5 @@
       <description>A developer fixes a compiler error and runs the build again. The extension compiles.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
     </item>
-    <item>
-      <title>20261123 - GitHub for Azure DevOps users</title>
-      <link>https://www.youtube.com/watch?v=KN-X4gBu8nE</link>
-      <guid isPermaLink="false">10f3013bbe971588ebfa6e28283a8850ab5b826d</guid>
-      <pubDate>Wed, 25 Nov 2026 08:56:18 GMT</pubDate>
-      <description>Are you using Azure DevOps (AD) force (e.g. for your Business Central AL code repos)? Are you thinking about moving to GitHub dark force? Are you afraid that you will lose too much? Come to this session and I will tell you which options you have and what you need to know to decide what to do.…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
-    </item>
   </channel>
 </rss>
