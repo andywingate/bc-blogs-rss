@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 33.4s.
+Fetched 129 sources in 7.1s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 83 | 116/122 |
+| blogs | 83 | 120/122 |
 | learn | 107 | 2/2 |
 | github | 47 | 6/6 |
 
@@ -14,10 +14,6 @@ Fetched 129 sources in 33.4s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 56 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [Katson.com](https://katson.com/feed/) | 1 | not a feed (SAXParseException) | 2026-12-16 |
-| [Lubenheimer](https://lubenheimer.com/feed/) | 1 | ConnectionError: HTTPSConnectionPool(host='lubenheimer.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='lubenheimer.com', port=443): Failed to establish a new | 2026-12-16 |
-| [ML blog](https://mariolongo.com/index.php/feed/) | 1 | ConnectionError: HTTPSConnectionPool(host='mariolongo.com', port=443): Max retries exceeded with url: /index.php/feed/ (Caused by NewConnectionError("HTTPSConnection(host='mariolongo.com', port=443): Failed to establi | 2026-12-16 |
-| [Navision & Dynamics 365 Business Central](https://vld-bc.com/rss.xml) | 1 | ConnectTimeout: HTTPSConnectionPool(host='vld-bc.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='vld-bc.com', port=443) at 0x7d6448585550>, 'Connection t | 2026-12-16 |
-| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 1 | not a feed (SAXParseException) | 2026-12-16 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 1 | HTTP 403 | 2026-12-16 |
 
 1 source(s) auto-skipped this run (retry every 24h).
