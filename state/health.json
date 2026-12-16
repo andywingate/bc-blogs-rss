@@ -150,12 +150,11 @@
   "site": "https://blog.wingate365.com/"
  },
  "https://businesscentralgeek.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-16T08:18:30Z",
   "last_error": "SSLError: HTTPSConnectionPool(host='businesscentralgeek.com', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.",
   "last_error_at": "2026-12-16T08:18:30Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-16",
   "name": "Business Central Geek",
   "newest_item": "2024-06-27",
@@ -420,11 +419,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-16T08:18:30Z",
+  "last_attempt": "2026-12-16T08:31:57Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-16T08:18:30Z",
+  "last_error_at": "2026-12-16T08:31:57Z",
   "last_status": "403",
   "last_success": "2026-12-16",
   "name": "JAVIER ARMESTO",
