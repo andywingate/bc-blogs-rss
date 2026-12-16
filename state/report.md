@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 8.1s.
+Fetched 129 sources in 7.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 86 | 118/122 |
+| blogs | 86 | 120/122 |
 | learn | 104 | 2/2 |
 | github | 47 | 6/6 |
 
@@ -14,8 +14,6 @@ Fetched 129 sources in 8.1s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 55 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 19 | HTTP 403 | 2026-12-15 |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 1 | HTTP 415 | 2026-12-16 |
-| [fajdiga.info](https://www.fajdiga.info/feed/) | 1 | HTTP 415 | 2026-12-16 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 20 | HTTP 403 | 2026-12-15 |
 
 1 source(s) auto-skipped this run (retry every 24h).

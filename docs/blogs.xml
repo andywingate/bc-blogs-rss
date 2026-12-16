@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 14:17:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:40:47 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag &amp; Drop)</title>
+      <link>https://yzhums.com/77915/</link>
+      <guid isPermaLink="false">87384c78b353eaf497a556a589d5589978a0f236</guid>
+      <pubDate>Wed, 16 Dec 2026 00:40:47 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share something interesting about Business Central, how to create a Sales Order Kanban Board using Control Add-in (Drag &amp; Drop).As you might know, Business Central already provides several ways to view and analyze data, including List, Tall Tiles, Tiles, and…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Smarter Cookie: Price the Batch, Then Choose What Goes on the D365 Business Central Quote</title>
       <link>https://www.youtube.com/watch?v=_iszGq55BsU</link>
@@ -535,14 +543,6 @@
       <pubDate>Wed, 02 Dec 2026 03:27:47 GMT</pubDate>
       <description>An agent requirement can sound straightforward: “Find the customer, check the outstanding balance, confirm item availability and prepare a sales order.” The first design question is often assumed to be: What instructions should we give the agent? There is an earlier question that matters more: How s</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to change the logo position on sales documents (Logo Position on Documents)</title>
-      <link>https://yzhums.com/77717/</link>
-      <guid isPermaLink="false">608fbbd0a863d76ead8f7601f339bc807277c78d</guid>
-      <pubDate>Wed, 02 Dec 2026 01:43:37 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another simple but useful setting in Business Central, how to change the logo position on sales documents (Logo Position on Documents).As you know, we can set up the company logo on the Company Information page. And the logo can be displayed on various…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365</title>
