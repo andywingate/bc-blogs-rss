@@ -6,8 +6,64 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 19:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:03:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics GP Migration to Business Central Online - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview</link>
+      <guid isPermaLink="false">a20f4b3ca8d0f1589a41e24e022fc684d7bd1578</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Plan your Dynamics GP migration to Business Central online. Explore the migration roadmap, supported data, readiness checks, and links to detailed guidance.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>How Dynamics GP Cloud Migration Works - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-how-it-works</link>
+      <guid isPermaLink="false">804431390937d7a96e6a767d72f7cbe54cce942d</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Understand how Dynamics GP data moves to Business Central online, including the migration components, table replication, transformation, and timing.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Plan Dynamics GP Cloud Migration to Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-plan-prepare-gp</link>
+      <guid isPermaLink="false">49505f67ee7f5c383f693fc7dd931c6860e5d839</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Plan your Dynamics GP migration to Business Central online, select company data, test replication, and schedule the final backup, upgrade, and validation.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Dynamics GP Migration Prerequisites for Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/cloud-migration-prerequisites-gp</link>
+      <guid isPermaLink="false">4284958436e4531841f6be3096420677d3bd0288</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Check Dynamics GP source database, SQL Server, Business Central permissions, migration apps, and integration runtime requirements before cloud migration.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Set Up Dynamics GP Cloud Migration to Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-setup-gp</link>
+      <guid isPermaLink="false">2e545782cd097d723873fb08f31622d209ca10ed</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to connect Dynamics GP to Business Central online, select companies, configure migration options, and obtain delegated administrator consent.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Run and Manage Cloud Migration Data Replication - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data-replication-run</link>
+      <guid isPermaLink="false">1e300b6a0d081bb37bc7f52765b4880369118741</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to run and monitor cloud migration data replication from an on-premises database to Business Central online and resolve replication errors.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Complete Dynamics GP Migration to Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migration-finish-gp</link>
+      <guid isPermaLink="false">1503ad47be7db67eae10642a2ac3d8b6d92e5b48</guid>
+      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to validate Dynamics GP migration results, disable cloud migration, and set up Business Central online users and permissions before going live.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Gather information for an audit - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/finance-prepare-audit-pbc-checklist</link>
@@ -673,14 +729,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Get session and environment information relevant to Teams development - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-check-session</link>
-      <guid isPermaLink="false">601559ff113168568fbe338b9ed354d9abbb558e</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn about AL code for getting session information that you cn use to influence runtime behavior of a Business Central card or tab in Teams.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Report Parameters Using Virtual Tables in AL - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-report-parameters-with-virtual-tables</link>
       <guid isPermaLink="false">56a6ceea84aa2a0cf58d29d0cdda4120c588c727</guid>
@@ -783,30 +831,6 @@
       <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
       <description>Set up Payables Agent to process vendor invoices and credit notes in Business Central. Activate the agent, configure email monitoring, and manage user access.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>AL control statements - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-control-statements</link>
-      <guid isPermaLink="false">f748259c91037af60d6488c4853c8728b78dd4b0</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Compound, conditional, and repetitive control statements in AL for Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>System.Round(Decimal [, Decimal] [, Text]) Method - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/system/system-round-method</link>
-      <guid isPermaLink="false">a94357251e25d2fe0ffc2048fd3277a0e6fe95a4</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Rounds the value of a numeric variable.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Working With Media on Records - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-working-with-media-on-records</link>
-      <guid isPermaLink="false">47f6e0de460512cc18b335ac19c2bef182215abf</guid>
-      <pubDate>Fri, 04 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to upload media, such as an image, to the database for displaying with records in the client.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Transfer WIP items between subcontractors - Business Central</title>
