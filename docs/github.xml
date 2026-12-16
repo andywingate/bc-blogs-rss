@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 09:25:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:33:51 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bump step-security/harden-runner from 2.22.3 to 2.24.0 in /.github/wo…</title>
+      <link>https://github.com/microsoft/AL-Go/commit/d3e9ad7c3f57a332b15e6d02497aba5dab0ba7c0</link>
+      <guid isPermaLink="false">2d5e5635f6abd3a105679cf3a7443c4221b1a12c</guid>
+      <pubDate>Wed, 16 Dec 2026 09:33:51 GMT</pubDate>
+      <description>Bump step-security/harden-runner from 2.22.3 to 2.24.0 in /.github/workflows in the external-dependencies group across 1 directory (#2507) Bumps the external-dependencies group with 1 update in the /.github/workflows directory:…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Bump @github/copilot from 1.0.118 to 1.0.122 in /Actions (#2506)</title>
       <link>https://github.com/microsoft/AL-Go/commit/402b2c352d318eb9ad8e48a313687a3c341d8159</link>
@@ -359,14 +367,6 @@
       <pubDate>Mon, 30 Nov 2026 15:05:15 GMT</pubDate>
       <description>Document external business event transaction behavior (#291) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Harden PR file validation and refresh E2E coverage (#2479)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/fe0f0570e178e310512748f119239bdc746276e7</link>
-      <guid isPermaLink="false">86f9d73f3809948c17a67a1de838ecaccf028fe9</guid>
-      <pubDate>Mon, 30 Nov 2026 14:12:56 GMT</pubDate>
-      <description>Harden PR file validation and refresh E2E coverage (#2479) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `44cd5a4907056e9953ecca3e1dc376cb22ca8a8d` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
     <item>
       <title>knowledge(testing): a changed permission set needs a test that runs a…</title>
