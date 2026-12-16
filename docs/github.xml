@@ -6,8 +6,24 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 12:31:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:25:17 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bump @github/copilot from 1.0.118 to 1.0.122 in /Actions (#2506)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/402b2c352d318eb9ad8e48a313687a3c341d8159</link>
+      <guid isPermaLink="false">cafe398a225ef3a14845b99cd603725354f6c01b</guid>
+      <pubDate>Wed, 16 Dec 2026 09:25:17 GMT</pubDate>
+      <description>Bump @github/copilot from 1.0.118 to 1.0.122 in /Actions (#2506) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.118 to 1.0.122. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
+    <item>
+      <title>Add an experimental AL feature design skill (#293)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/840b632c7b7190100be0c362ba8daa5cba798318</link>
+      <guid isPermaLink="false">bc33d5cb1c6fe667cac9890ee42e16cbe25f611d</guid>
+      <pubDate>Wed, 16 Dec 2026 09:15:19 GMT</pubDate>
+      <description>Add an experimental AL feature design skill (#293) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Fix incremental builds not reusing baseline artifacts for root projec…</title>
       <link>https://github.com/microsoft/AL-Go/commit/53fde3337c05526680b783a4a55371d53d93ec5a</link>
@@ -367,22 +383,6 @@
       <pubDate>Mon, 30 Nov 2026 09:38:42 GMT</pubDate>
       <description>Attachment cleanup by document type (#290)</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>workflow-library-registration (#289)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/39f77bbfc4da14c5f5064927cd0f3d9df55de7e1</link>
-      <guid isPermaLink="false">4a5f7825cc70ede1fa2e853d25f1664710d0edde</guid>
-      <pubDate>Mon, 30 Nov 2026 09:38:13 GMT</pubDate>
-      <description>workflow-library-registration (#289) * workflow-library-registration * AddResponseToLibrary fix</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/c19c8a231459490a6f2fcc8b5d0f18a92508eae6</link>
-      <guid isPermaLink="false">55032248efd97441ce0c7a989388a92ef7db68d9</guid>
-      <pubDate>Wed, 25 Nov 2026 13:58:20 GMT</pubDate>
-      <description>Bump @github/copilot from 1.0.105 to 1.0.112 in /Actions (#2470) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.105 to 1.0.112. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
   </channel>
 </rss>

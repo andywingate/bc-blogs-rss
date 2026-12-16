@@ -350,7 +350,7 @@
   "last_status": "ok",
   "last_success": "2026-12-16",
   "name": "Recent Commits to AL-Go:main",
-  "newest_item": "2026-12-14",
+  "newest_item": "2026-12-16",
   "site": "https://github.com/microsoft/AL-Go/commits/main"
  },
  "https://github.com/microsoft/AL/commits/master.atom": {
@@ -377,7 +377,7 @@
   "last_status": "ok",
   "last_success": "2026-12-16",
   "name": "Recent Commits to BCQuality:main",
-  "newest_item": "2026-12-10",
+  "newest_item": "2026-12-16",
   "site": "https://github.com/microsoft/BCQuality/commits/main"
  },
  "https://github.com/microsoft/BCTech/commits/master.atom": {
@@ -419,11 +419,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 8,
+  "consecutive_failures": 9,
   "item_count": 20,
-  "last_attempt": "2026-12-16T09:14:22Z",
+  "last_attempt": "2026-12-16T09:27:59Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-16T09:14:22Z",
+  "last_error_at": "2026-12-16T09:27:59Z",
   "last_status": "403",
   "last_success": "2026-12-16",
   "name": "JAVIER ARMESTO",
@@ -453,11 +453,12 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 5,
+  "last_attempt": "2026-12-16T09:27:59Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-16T07:37:17Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-16T09:27:59Z",
+  "last_status": "202",
   "last_success": "2026-12-16",
   "name": "Katson.com",
   "newest_item": "2026-12-14",
@@ -632,11 +633,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-16T09:27:59Z",
   "last_error": "HTTP 415",
-  "last_error_at": "2026-12-16T07:27:33Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-16T09:27:59Z",
+  "last_status": "415",
   "last_success": "2026-12-16",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1060,11 +1062,12 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 4,
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x7a5ac7cc8260>, 'Co",
-  "last_error_at": "2026-12-16T07:37:17Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-16T09:27:59Z",
+  "last_error": "HTTP 415",
+  "last_error_at": "2026-12-16T09:27:59Z",
+  "last_status": "415",
   "last_success": "2026-12-16",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
@@ -1091,11 +1094,12 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-16T09:27:59Z",
   "last_error": "not a feed (SAXParseException)",
-  "last_error_at": "2026-12-16T07:37:17Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-16T09:27:59Z",
+  "last_status": "202",
   "last_success": "2026-12-16",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
