@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 09:33:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:19:47 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Complete the feature design maps and cross-domain references (#300)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/63d8cb1e909872e161bea39de2bd92a54fb92bd0</link>
+      <guid isPermaLink="false">915d92eadb95721d5d836d3ca556ac5d37346ee3</guid>
+      <pubDate>Wed, 16 Dec 2026 12:19:47 GMT</pubDate>
+      <description>Complete the feature design maps and cross-domain references (#300) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Bump step-security/harden-runner from 2.22.3 to 2.24.0 in /.github/wo…</title>
       <link>https://github.com/microsoft/AL-Go/commit/d3e9ad7c3f57a332b15e6d02497aba5dab0ba7c0</link>
@@ -374,14 +382,6 @@
       <guid isPermaLink="false">b649a83b97726bb733be286d2a637866d342a22a</guid>
       <pubDate>Mon, 30 Nov 2026 09:39:58 GMT</pubDate>
       <description>knowledge(testing): a changed permission set needs a test that runs an allowed operation under it (#279) * knowledge(testing): a changed permission set needs a test that runs an allowed operation under it Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; * knowledge(testing): reach…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Attachment cleanup by document type (#290)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/02994d82a9490163d3fcbc865fa4d816a5037970</link>
-      <guid isPermaLink="false">7cffa56366effd80666d990a40c541bee540411b</guid>
-      <pubDate>Mon, 30 Nov 2026 09:38:42 GMT</pubDate>
-      <description>Attachment cleanup by document type (#290)</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
