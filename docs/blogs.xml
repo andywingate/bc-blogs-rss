@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 00:40:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:57:37 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Quick Tip: What’s in Business Central 2026 Release Wave 2, Update 29.2?</title>
+      <link>https://thinkaboutit.be/2026/12/quick-tip-whats-in-business-central-2026-release-wave-2-update-29-2/</link>
+      <guid isPermaLink="false">027e0b3e99d9ab626c33915279f965be7beac441</guid>
+      <pubDate>Wed, 16 Dec 2026 09:57:37 GMT</pubDate>
+      <description>Microsoft has released the December 2026 update for Dynamics 365 Business Central (2026 release wave 2). As usual, this monthly update includes platform and application hotfixes, but also introduces new functionality and brings several previously announced features out of preview. Application…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: How to create a Sales Order Kanban Board using Control Add-in (Drag &amp; Drop)</title>
       <link>https://yzhums.com/77915/</link>
