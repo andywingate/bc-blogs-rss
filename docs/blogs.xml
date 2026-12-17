@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 08:41:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:02:12 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application</title>
+      <link>https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/</link>
+      <guid isPermaLink="false">d34dd8eb5227184d6e33e2cd6f5dc4e235f42041</guid>
+      <pubDate>Thu, 17 Dec 2026 15:02:12 GMT</pubDate>
+      <description>In the AI era, it is super simple to spot out what’s new in application related to performance. As of today, Dynamics 365 Business Central Product Group open to contribution to (almost) the whole application in GitHub. Therefore, it is quite natural to find out what have been added or changed in…</description>
+      <source url="https://duiliotacconi.com/feed/">Dynamics 365 Business Central tales, myths, legends. And something serious.</source>
+    </item>
     <item>
       <title>Quick Tip: The Business Central Expense Agent is now generally available!</title>
       <link>https://thinkaboutit.be/2026/12/quick-tip-the-business-central-expense-agent-is-now-generally-available/</link>
