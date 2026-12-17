@@ -6,8 +6,56 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 13:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:03:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Set up prepayments - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/finance-set-up-prepayments</link>
+      <guid isPermaLink="false">f3f5b364bde55e2609b1e2aa759b792a4575a198</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to configure Business Central so that you can use prepayments to invoice and collect deposits from customers and remit deposits to vendors.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Analyze list page and query data using data analysis - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/analysis-mode</link>
+      <guid isPermaLink="false">ee5669a06670d1ba32fbc5c3e12c31e33e49fff0</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to analyze list and query data in Business Central, configure analysis views, and bookmark a view to reopen its updated configuration.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Business Central Server Startup Stuck in StartPending - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/troubleshoot-slow-server-startup</link>
+      <guid isPermaLink="false">98abbba06cf379b28a23153269a1d1262608ce56</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>API page type - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype</link>
+      <guid isPermaLink="false">54b89dc5beea22fc56d684f02ade3ae49142931d</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Description of the API page type used for exposing web service endpoints.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Save and personalize List Views - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ui-views</link>
+      <guid isPermaLink="false">52dfeda54ab7e2a05f997aa1086dd08923d9096e</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Learn how to save and personalize list views in Business Central, bookmark views on your Role Center, and use updated filters from a bookmark.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Business Central Troubleshooting Tools and Guides - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-troubleshooting-overview</link>
+      <guid isPermaLink="false">190734f2f173994cd0255a9907b67e6f0aca175a</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Find Business Central troubleshooting tools and guides to diagnose client errors, slow on-premises startup, performance issues, and web service failures.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Record.RecordId Method in AL - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-recordid-method</link>
@@ -697,14 +745,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Customize Business Central Cards in Microsoft Teams - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams-cards</link>
-      <guid isPermaLink="false">b4667f67da630dae557fe0cb500886a319662845</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to customize Business Central cards in Microsoft Teams with field groups and events, including field order, images, captions, and values.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Walkthrough: Implementing New Workflow Events and Responses - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses</link>
       <guid isPermaLink="false">9609cbd359798c28cc5863426539ad590ecadafb</guid>
@@ -721,43 +761,11 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Generate Legacy Delta Files for C/AL Conversion - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-generating-delta-files</link>
-      <guid isPermaLink="false">76dea29329dd3c1561d290cfa9d345eed68ea7c9</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Generate legacy C/AL delta files with Compare-NAVApplicationObject and ExportToNewSyntax for Txt2Al conversion. Review version limits and command parameters.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Report Parameters Using Virtual Tables in AL - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-report-parameters-with-virtual-tables</link>
       <guid isPermaLink="false">56a6ceea84aa2a0cf58d29d0cdda4120c588c727</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
       <description>Inspect fields on report request pages and definitions of data items with AL virtual tables. Build an XML skeleton without opening the request page.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Extending Item Charge Distribution in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extending-item-charges</link>
-      <guid isPermaLink="false">53896a520a267c22563a3dd23e3e5f93725673ba</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Add custom item-charge distribution methods in Business Central with AL events. Extend the suggestion menu and allocate charges using a custom weighting rule.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Subscribe to .NET Events from AL On-Premises - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-subscribe-to-events</link>
-      <guid isPermaLink="false">3925fdcc5faf6efdd3e13c7b3fa690a325c84b80</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to subscribe to .NET events from AL in Business Central on-premises by using global DotNet variables, WithEvents, and an asynchronous timer.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Adding Data for Business Central Extensions - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-export-data-for-extension</link>
-      <guid isPermaLink="false">36ec74dfd3efcd99686ca6772703f550aadcd51d</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Add installation data to Business Central extensions. Define permission sets and package web services, data for shared tables, and legacy custom report layouts.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -774,14 +782,6 @@
       <guid isPermaLink="false">2c5601e807bafcc6e55d9c2aa80ed88c6f52d786</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
       <description>Extend Business Central price calculations with AL interfaces and events. Explore setup, bundled prices, fixed assets, location sources, and source priorities.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Serialize .NET Framework Types for Legacy Clients - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-serializing-dotnetframework-types</link>
-      <guid isPermaLink="false">2b92308cc0ba62aeb70df3392fe989296acfa7cf</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Review historical .NET Framework serialization for the Windows client, including serializable types, custom serialization, and server-side assignment.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
