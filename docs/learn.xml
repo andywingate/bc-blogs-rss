@@ -9,14 +9,6 @@
     <lastBuildDate>Wed, 16 Dec 2026 13:03:00 GMT</lastBuildDate>
     <ttl>30</ttl>
     <item>
-      <title>Record.RecordId Method in AL - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/record/record-recordid-method</link>
-      <guid isPermaLink="false">ceeda9a0020ef8dbe7623090ae4f11fbdc6ed8f7</guid>
-      <pubDate>Wed, 16 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Get a record's RecordId in AL and format it with a localized table caption or a fully qualified table name that includes the AL namespace.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Dynamics GP Migration to Business Central Online - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-gp-overview</link>
       <guid isPermaLink="false">a20f4b3ca8d0f1589a41e24e022fc684d7bd1578</guid>
@@ -702,6 +694,14 @@
       <guid isPermaLink="false">b4667f67da630dae557fe0cb500886a319662845</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
       <description>Learn how to customize Business Central cards in Microsoft Teams with field groups and events, including field order, images, captions, and values.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Get started with Microsoft .NET Interoperability from AL - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-started-call-dotnet-from-al</link>
+      <guid isPermaLink="false">9d81ce8b74ac73a7f60f3f83bc334df2658239c4</guid>
+      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Description of the process of referencing and using .NET types</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
