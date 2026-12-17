@@ -688,13 +688,5 @@
       <description>During a Business Central 25 to 28.5 on-prem upgrade, Invoke-NAVApplicationDatabaseConversion failed with an OpenTelemetry error before it even touched the database. Here's the problem and the fix. The problem I ran this in PowerShell ISE as administrator: Import-Module "C:\Program Files\Microsoft…</description>
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
     </item>
-    <item>
-      <title>Dynamics 365 Business Central, Power BI and Microsoft Fabric: The Next Generation of ERP Reporting</title>
-      <link>https://dara365.blogspot.com/2026/11/dynamics-365-business-central-power-bi.html</link>
-      <guid isPermaLink="false">25c008b00def39f1d8ef43ed53842124674f2a95</guid>
-      <pubDate>Thu, 26 Nov 2026 15:59:26 GMT</pubDate>
-      <description>The way businesses use data is changing, and Microsoft is continuing to evolve the relationship between Dynamics 365 Business Central, Power BI and its wider data platform. Traditionally, extracting data from Business Central for reporting and analytics has involved connecting Power BI directly to…</description>
-      <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
-    </item>
   </channel>
 </rss>
