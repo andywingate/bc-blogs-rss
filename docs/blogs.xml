@@ -672,13 +672,5 @@
       <description>The way businesses use data is changing, and Microsoft is continuing to evolve the relationship between Dynamics 365 Business Central, Power BI and its wider data platform. Traditionally, extracting data from Business Central for reporting and analytics has involved connecting Power BI directly to…</description>
       <source url="https://dara365.blogspot.com/feeds/posts/default?alt=rss">Everything Dynamics 365 BC</source>
     </item>
-    <item>
-      <title>BC29 AL Builds: Keep the Warnings After the Build Finishes</title>
-      <link>https://www.linkedin.com/pulse/bc29-al-builds-keep-warnings-after-build-finishes-ammolh-saallvi-29dkf</link>
-      <guid isPermaLink="false">87cf04b12c8fca5e1c128bf89c694deacb427700</guid>
-      <pubDate>Thu, 26 Nov 2026 03:56:33 GMT</pubDate>
-      <description>A developer fixes a compiler error and runs the build again. The extension compiles.</description>
-      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
   </channel>
 </rss>
