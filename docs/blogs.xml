@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:41:36 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Quick Tip: The Business Central Expense Agent is now generally available!</title>
+      <link>https://thinkaboutit.be/2026/12/quick-tip-the-business-central-expense-agent-is-now-generally-available/</link>
+      <guid isPermaLink="false">b7e736d95b7eaa53e454795aff78713855092276</guid>
+      <pubDate>Thu, 17 Dec 2026 08:41:36 GMT</pubDate>
+      <description>On December 16, Microsoft announced the general availability of the Expense Agent in Dynamics 365 Business Central. Since its introduction in April, Microsoft has extended its functionality considerably. The Expense Agent is no longer just about capturing receipts and creating expenses. It now…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
     <item>
       <title>Gardening Harness: our job is no longer writing code, it is tending the garden</title>
       <link>https://techspheredynamics.com/2026/12/17/aldc-gardening-harness/</link>
