@@ -423,11 +423,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "item_count": 20,
-  "last_attempt": "2026-12-17T14:50:00Z",
+  "last_attempt": "2026-12-17T14:59:12Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-17T14:50:00Z",
+  "last_error_at": "2026-12-17T14:59:12Z",
   "last_status": "403",
   "last_success": "2026-12-17",
   "name": "JAVIER ARMESTO",
@@ -894,12 +894,11 @@
   "site": "https://suraj-nav.blogspot.com/"
  },
  "https://svirlan.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 30,
-  "last_attempt": "2026-12-17T14:50:00Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='svirlan.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-12-17T14:50:00Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-17",
   "name": "Business Central Musings",
   "newest_item": "2026-10-01",
