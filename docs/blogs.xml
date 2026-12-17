@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 17:09:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:03:22 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: 5 ways to check whether a string starts or ends with specific text in AL</title>
+      <link>https://yzhums.com/20603/</link>
+      <guid isPermaLink="false">dc064578fc8e0c7e0096ef99b1d1368a04d8d653</guid>
+      <pubDate>Thu, 17 Dec 2026 01:03:22 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central. When developing in AL, we sometimes need to check whether a string starts or ends with a specific value. For example: Of course, we can use the standard StartsWith() and EndsWith() methods. But did you know that there…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>The Expense Agent in Dynamics 365 Business Central is now generally available</title>
       <link>https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/</link>
@@ -511,14 +519,6 @@
       <pubDate>Thu, 03 Dec 2026 03:34:00 GMT</pubDate>
       <description>IFRS 18 &amp; Business Central series | Part 4 of 5</description>
       <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
-    </item>
-    <item>
-      <title>Business Central 2026 release wave 2 (BC29): Autofill – Auto paste (Use AI to paste into forms from copied text)</title>
-      <link>https://yzhums.com/77758/</link>
-      <guid isPermaLink="false">b6429b3e51883baafff4a416ad7f4009d0e150b4</guid>
-      <pubDate>Thu, 03 Dec 2026 01:23:10 GMT</pubDate>
-      <description>Hi, Readers.Dynamics 365 Business Central 2026 wave 2 (BC29) is generally available. More details: General Availability: Dynamics 365 Business Central 2026 release wave 2 (BC29).I will continue to test and share some new features that I hope will be helpful. In this post, I would like to talk…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Teams changed how we work</title>
