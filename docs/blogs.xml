@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:44:59 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Case Study: Scaling Specialty Chemical Manufacturing at EFC Gases &amp; Advanced Materials</title>
+      <link>https://www.olofsimren.com/business-central-case-study-scaling-specialty-chemical-manufacturing-at-efc-gases-advanced-materials/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=business-central-case-study-scaling-specialty-chemical-manufacturing-at-efc-gases-advanced-materials</link>
+      <guid isPermaLink="false">7a5b9e0bf22abbc6987eea046117d617862f92c2</guid>
+      <pubDate>Fri, 18 Dec 2026 13:44:59 GMT</pubDate>
+      <description>I spend a lot of time writing about new Business Central features, but sometimes it’s more interesting to look at what happens when you put all those ERP capabilities to work in a real business. We recently published a new Naviona case study about EFC Gases &amp; Advanced Materials, a specialty…</description>
+      <source url="https://www.olofsimren.com/feed/">Olof Simren – Microsoft Dynamics NAV &amp; 365 Business Central Blog</source>
+    </item>
     <item>
       <title>Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option</title>
       <link>https://aardvarklabs.blog/2026/12/18/business-central-query-readstate-explained-sql-locking-use-cases-and-the-new-readcommitted-option/</link>
