@@ -431,11 +431,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 11,
+  "consecutive_failures": 12,
   "item_count": 20,
-  "last_attempt": "2026-12-18T23:19:10Z",
+  "last_attempt": "2026-12-18T23:28:12Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-18T23:19:10Z",
+  "last_error_at": "2026-12-18T23:28:12Z",
   "last_status": "403",
   "last_success": "2026-12-18",
   "name": "JAVIER ARMESTO",
@@ -560,11 +560,12 @@
   "site": "https://mariolongo.com"
  },
  "https://matalino.io/blog?format=rss": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 79,
+  "last_attempt": "2026-12-18T23:28:12Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-15T17:30:19Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-18T23:28:12Z",
+  "last_status": "503",
   "last_success": "2026-12-18",
   "name": "matalino",
   "newest_item": "2026-04-14",
