@@ -62,7 +62,7 @@
       <guid isPermaLink="false">217d6de712b90517b8cb7717f83230870e212498</guid>
       <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
       <description>The following article provides links that describe local functionality in Denmark.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
       <title>Debug AL Code in Visual Studio Code - Business Central</title>
@@ -94,6 +94,14 @@
       <guid isPermaLink="false">98abbba06cf379b28a23153269a1d1262608ce56</guid>
       <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
       <description>Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>SecretText.IsEmpty() Method - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/secrettext/secrettext-isempty-method</link>
+      <guid isPermaLink="false">7c87a32aa588c08d5002171266bf19ef6ae9890d</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Returns a value indicating whether the secret text does not contain any content.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -790,14 +798,6 @@
       <guid isPermaLink="false">a32a206f78475fa94a65ec220f5bed3307467519</guid>
       <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
       <description>Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Walkthrough: Implementing New Workflow Events and Responses - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses</link>
-      <guid isPermaLink="false">9609cbd359798c28cc5863426539ad590ecadafb</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how you can extend the native workflows by adding workflow events and responses in code to support additional business scenarios.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
