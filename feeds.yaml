@@ -411,6 +411,10 @@ outputs:
         url: "https://aimeetsbc.com/rss.xml"
         group: "Requested"
         note: "Added 2026-12-14 via issue #26"
+      - name: "Learning Business Central by Roberto Corella"
+        url: "https://rcorella.github.io/LearningBusinessCentral/feed.xml"
+        group: "Requested"
+        note: "Added 2026-12-18 via issue #27"
 
   learn:
     title: "D365 BC Learn Updates"
