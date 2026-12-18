@@ -423,11 +423,12 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
+  "last_attempt": "2026-12-18T08:48:16Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-18T08:32:22Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-18T08:48:16Z",
+  "last_status": "403",
   "last_success": "2026-12-18",
   "name": "JAVIER ARMESTO",
   "newest_item": "2026-12-14",
@@ -509,12 +510,11 @@
   "site": "https://learnbeyondbc.com"
  },
  "https://lubenheimer.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-18T08:39:53Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-18T08:39:53Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-18",
   "name": "Lubenheimer",
   "newest_item": "2026-12-11",
@@ -541,12 +541,11 @@
   "site": "https://maique00.wixsite.com/blog/blog"
  },
  "https://mariolongo.com/index.php/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-18T08:39:53Z",
   "last_error": "HTTP 403",
   "last_error_at": "2026-12-18T08:39:53Z",
-  "last_status": "403",
+  "last_status": "ok",
   "last_success": "2026-12-18",
   "name": "ML blog",
   "newest_item": "2026-02-25",
@@ -637,12 +636,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-18T08:39:53Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-18T08:39:53Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-18",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1081,12 +1079,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-18T08:39:53Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x7fdbac20fbf0>, 'Co",
   "last_error_at": "2026-12-18T08:39:53Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-18",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
