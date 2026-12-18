@@ -33,6 +33,14 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>SecretText.IsEmpty() Method - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/secrettext/secrettext-isempty-method</link>
+      <guid isPermaLink="false">7c87a32aa588c08d5002171266bf19ef6ae9890d</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Returns a value indicating whether the secret text does not contain any content.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>API page type - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-api-pagetype</link>
       <guid isPermaLink="false">54b89dc5beea22fc56d684f02ade3ae49142931d</guid>
@@ -790,14 +798,6 @@
       <guid isPermaLink="false">293550178490e21e271b844868d68d02275dc197</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
       <description>Provides an introduction to developing pages for Microsoft Teams integration.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>AL Event Example in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-events-example</link>
-      <guid isPermaLink="false">2934b73ac1d76a413166723c75544ae290fbcf91</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to publish, raise, and subscribe to an AL integration event in Business Central to display a message when a customer address contains a plus sign.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
