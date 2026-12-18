@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 15:02:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #6: Room 3 Is Overbooked, Please Fix It</title>
+      <link>https://katson.com/copilots-agents-bc-6-room-3-is-overbooked-please-fix-it/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-6-room-3-is-overbooked-please-fix-it</link>
+      <guid isPermaLink="false">8ada2632ee16c0b328d4e42f5a83faf7278b105c</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>How to design, run and evaluate a custom agent in Business Central: the Room Planning Agent for CronusConf, from the no-code sandbox to AL. The post Copilots &amp; Agents for BC #6: Room 3 Is Overbooked, Please Fix It first appeared on Katson.com | MVP .</description>
+      <source url="https://katson.com/feed/">Katson.com</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central 2026 Wave 2 (v29) Performance Enhancements in the Application</title>
       <link>https://duiliotacconi.com/2026/12/17/dynamics-365-business-central-2026-wave-2-v29-performance-enhancements-in-the-application/</link>
