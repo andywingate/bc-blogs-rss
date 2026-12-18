@@ -41,6 +41,14 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Resources for partners - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/readiness/readiness-ready-to-go</link>
+      <guid isPermaLink="false">3ba27c5c6b0aa612d3303d3041e6c2236b7a7ced</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Resources for partners contain a set of resources, services, and tools to support Microsoft Dynamics 365 Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>FAQ for technical details - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/shopify-faq</link>
       <guid isPermaLink="false">29c9ffc99b8cd152a0d17ce211dd09f83d26c88e</guid>
@@ -609,14 +617,6 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Synchronize customers and companies - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers</link>
-      <guid isPermaLink="false">8bf8a22fa315fd56e6fb19ecdf2066cb55097f50</guid>
-      <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
-      <description>Import customers and companies from or export to Shopify.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Adopt Business Central for your existing Shopify business - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/adopt-business-central</link>
       <guid isPermaLink="false">7ddb7041454e778ab4eff7462a2edf4d81c1e2c1</guid>
@@ -737,14 +737,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Enabling Microsoft Dataverse Tables for Extension Development - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-integrating-dynamics-365-for-sales-extension-development</link>
-      <guid isPermaLink="false">b3698a517f0aaecda12acd45b39274a6b47e379e</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to map Microsoft Dataverse tables and columns to AL proxy tables, set external field properties, and distinguish access from synchronization.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Link to the Business Central Mobile App - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app</link>
       <guid isPermaLink="false">a71db769d7015fcb678fd7d84110cd767f0c949a</guid>
@@ -766,14 +758,6 @@
       <guid isPermaLink="false">9bf2295d34e685574b3d88361e77618f408f4cb9</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Learn how to raise events in Business Central, understand subscriber execution, and call an event publisher when a customer address is validated.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Gesture Property for Touch Actions in AL - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-gesture-property</link>
-      <guid isPermaLink="false">8ef8c733a915cabc5a89ff7dc25070c9051e627e</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn about the Gesture property in AL, which specifies a gesture that runs a page action on a device with a touch interface, such as a phone.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -822,30 +806,6 @@
       <guid isPermaLink="false">22dac9f7d48137b8010b9b9e5de3e7c1e6633309</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Learn how to design Business Central mobile experiences for phones and tablets, choose suitable tasks, and plan page layouts and authentication.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>MethodType Property for Legacy Upgrade Codeunits - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-methodtype-property-upgrade-codeunits</link>
-      <guid isPermaLink="false">1e2d5acbcc11e40be824468a5882ad677e4b6a77</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Understand the five legacy upgrade function types, their historical C/AL scope, and which guidance to use for upgrading AL extensions.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central Business Process Planning Guide - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/business-processes</link>
-      <guid isPermaLink="false">a32a206f78475fa94a65ec220f5bed3307467519</guid>
-      <pubDate>Mon, 07 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Map Dynamics 365 business processes to Business Central capabilities, assess standard functionality, and define the setup and tests your implementation needs.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Extending Price Calculations in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations</link>
-      <guid isPermaLink="false">2c5601e807bafcc6e55d9c2aa80ed88c6f52d786</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Extend Business Central price calculations with AL interfaces and events. Explore setup, bundled prices, fixed assets, location sources, and source priorities.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
