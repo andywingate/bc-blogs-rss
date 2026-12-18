@@ -6,8 +6,72 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 13:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Snapshot debugging - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging</link>
+      <guid isPermaLink="false">f0e5da512fc0d8d49ff1f44e845323035b9dae14</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Overview of how snapshot debugging allows recording running AL code for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Configuration Package FAQ for Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq</link>
+      <guid isPermaLink="false">c7e641d7a15a322f007d387f5558048cec408003</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Find answers about configuration package imports, validation, permissions, dependencies, Excel workbooks, and performance when you set up a new company.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Page 6400 and 6401 errors - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/resolve-page-6400-6401-error-converting-database</link>
+      <guid isPermaLink="false">634f2532d4670aebd299ad33a132888eeea018cc</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Explains how to resolve the compilation errors that you get forPage 6400 and 6401 when converting a database from Dynamics NAV to Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Build your first sample extension that uses new objects and extension objects - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-example</link>
+      <guid isPermaLink="false">4fc974819794b0cca82129c85e8e9fb1f92ff9aa</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Includes code for an example extension, complete with new objects, extension objects, and install and upgrade code.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Security in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/security/security-online</link>
+      <guid isPermaLink="false">4f54e96dbe27763971c82b577295539cae691a01</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn about the main aspects of security in your online deployment of Dynamics 365 Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Resolving My Settings Page After a Database Conversion - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/upgrade/resolve-mysettings-page-after-upgrade</link>
+      <guid isPermaLink="false">40644d12c544078dd90b254cb1d7754bfbe79d9b</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Explains how to resolve the problem with the My Settings page in the web client after you convert a Dynamics NAV 2016 database.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Denmark local functionality - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/localfunctionality/denmark/denmark-local-functionality</link>
+      <guid isPermaLink="false">217d6de712b90517b8cb7717f83230870e212498</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>The following article provides links that describe local functionality in Denmark.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Debug AL Code in Visual Studio Code - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-debugging</link>
+      <guid isPermaLink="false">06341ba52a3bfde28d668cc7a73fbe4d7278b911</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Debug AL code in Visual Studio Code by using breakpoints, attach sessions, record-write breaks, SQL statistics, and debugger settings.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Set up prepayments - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/finance-set-up-prepayments</link>
@@ -30,6 +94,14 @@
       <guid isPermaLink="false">98abbba06cf379b28a23153269a1d1262608ce56</guid>
       <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
       <description>Troubleshoot Business Central Server stuck in StartPending on-premises. Check SQL settings and safely investigate antivirus-related startup delays.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>SecretText.IsEmpty() Method - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/secrettext/secrettext-isempty-method</link>
+      <guid isPermaLink="false">7c87a32aa588c08d5002171266bf19ef6ae9890d</guid>
+      <pubDate>Thu, 17 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Returns a value indicating whether the secret text does not contain any content.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -182,14 +254,6 @@
       <guid isPermaLink="false">95d7f45b91874d5caa6e3f287ba99cbf2b879e7b</guid>
       <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
       <description>Apply configuration packages to set up a new Business Central company, validate imported customer data, resolve errors, and verify the resulting business records.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Configuration Package FAQ for Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq</link>
-      <guid isPermaLink="false">0aca79af018c399c9017aca981613d8317a7d68a</guid>
-      <pubDate>Mon, 14 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Find answers about configuration package imports, validation, permissions, dependencies, Excel workbooks, and performance when you set up a new company.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -737,75 +801,11 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Migrating from .NET Framework to .NET Standard - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-migrate-from-dotnet-framework-to-dotnet-standard</link>
-      <guid isPermaLink="false">dcaff2c30e3dae1f4c6490616e712cc957e1a69d</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Describes of the process of migrating DLLs used from AL from .NET Framework to .NET Standard.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Walkthrough: Implementing New Workflow Events and Responses - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-walkthrough-workflow-events-responses</link>
-      <guid isPermaLink="false">9609cbd359798c28cc5863426539ad590ecadafb</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how you can extend the native workflows by adding workflow events and responses in code to support additional business scenarios.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Display Data as Tiles - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-lists-as-tiles</link>
-      <guid isPermaLink="false">817b8952e83d06ab19be472e1ec349ec394fd908</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Describes how to display a list as tiles</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Report Parameters Using Virtual Tables in AL - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-report-parameters-with-virtual-tables</link>
-      <guid isPermaLink="false">56a6ceea84aa2a0cf58d29d0cdda4120c588c727</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Inspect fields on report request pages and definitions of data items with AL virtual tables. Build an XML skeleton without opening the request page.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Indented Hierarchy Lists in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-indented-hierarchy-lists</link>
-      <guid isPermaLink="false">31a99b80ac723463ec54f7641e66086492fab12d</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Design fixed and collapsible hierarchy lists with AL repeater properties. Configure indentation, initial tree state, and editable examples in Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Extending Price Calculations in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extending-best-price-calculations</link>
       <guid isPermaLink="false">2c5601e807bafcc6e55d9c2aa80ed88c6f52d786</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
       <description>Extend Business Central price calculations with AL interfaces and events. Explore setup, bundled prices, fixed assets, location sources, and source priorities.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Developing for Microsoft Teams Integration - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-develop-for-teams</link>
-      <guid isPermaLink="false">293550178490e21e271b844868d68d02275dc197</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Provides an introduction to developing pages for Microsoft Teams integration.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>AL Event Example in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-events-example</link>
-      <guid isPermaLink="false">2934b73ac1d76a413166723c75544ae290fbcf91</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to publish, raise, and subscribe to an AL integration event in Business Central to display a message when a customer address contains a plus sign.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>.NET control add-ins - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-dotnet-controladdins</link>
-      <guid isPermaLink="false">127ad1f661ca7f46eb24e614da275097914b25d1</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Description of the process of declaring the usage of a .NET or JavaScript add-ins in AL.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>

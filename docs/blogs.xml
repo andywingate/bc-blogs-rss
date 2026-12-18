@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 07:45:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Query ReadState Explained: SQL Locking, Use Cases, and the New ReadCommitted Option</title>
+      <link>https://aardvarklabs.blog/2026/12/18/business-central-query-readstate-explained-sql-locking-use-cases-and-the-new-readcommitted-option/</link>
+      <guid isPermaLink="false">ae86cfc345eff8284cfbf75873174ddba97cdbd9</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Learn how Business Central Query ReadState works, including SQL locking behavior, real-world use cases, and the new ReadCommitted option.</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: sharing packaged resources between apps in AL.</title>
       <link>https://demiliani.com/2026/12/18/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al/</link>
@@ -719,14 +727,6 @@
       <pubDate>Sat, 28 Nov 2026 05:56:37 GMT</pubDate>
       <description>Standardizing development documentation, 2027 conference sessions, securing MacOS, AI diagrams, and more!</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ">Steve Endow</source>
-    </item>
-    <item>
-      <title>Boosting Software Development with AI: Manage Your Agents</title>
-      <link>https://aardvarklabs.blog/2026/11/27/boosting-software-development-with-ai-manage-your-agents/</link>
-      <guid isPermaLink="false">37a6aa9ab46a917a2a37362b8be5a3ea9fe3b419</guid>
-      <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
-      <description>The author discusses their experience using AI agents in software development, enhancing productivity but posing management challenges. They introduce the Middle Management Simulator, a web app that visualizes agent activities and statuses. The app includes features like a couch for breaks and a…</description>
-      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
   </channel>
 </rss>
