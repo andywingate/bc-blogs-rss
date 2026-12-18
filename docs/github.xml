@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 09:55:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:02:14 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Isolate the version-check defect in the upgrade example (#326)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/1fee36f98688c11fd9067b00fcb597804ae8023e</link>
+      <guid isPermaLink="false">bd5769e3e591fa36e96732a7e817e626c3780a08</guid>
+      <pubDate>Fri, 18 Dec 2026 11:02:14 GMT</pubDate>
+      <description>Isolate the version-check defect in the upgrade example (#326) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Explain company selection after Reset and test intentional remote rea…</title>
       <link>https://github.com/microsoft/BCQuality/commit/ebbd45e6c72045e65228fd40a8aa3e81abfc7261</link>
@@ -270,14 +278,6 @@
       <guid isPermaLink="false">e0ef955527bfb3d3af20571d2c3ec136013ad505</guid>
       <pubDate>Tue, 08 Dec 2026 14:04:16 GMT</pubDate>
       <description>Add AL guidance for data imports and document integrations (#298) * Add Business Central guidance for document-integrations Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Address document integration review feedback Co-authored-by: Copilot…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Add AL review guidance for manufacturing and projects (#297)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/0c98d247b39735596765940587375bc89b2850b5</link>
-      <guid isPermaLink="false">792d54d1b272c951a1e74de52a1c1badb9b3afb7</guid>
-      <pubDate>Tue, 08 Dec 2026 13:44:16 GMT</pubDate>
-      <description>Add AL review guidance for manufacturing and projects (#297) * Add Business Central guidance for manufacturing-projects Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Carry project source fields through to the job ledger Co-authored-by: Copilot…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
