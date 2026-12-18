@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:53:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”)</title>
+      <link>https://yzhums.com/22831/</link>
+      <guid isPermaLink="false">de2c190b540b0b30d3b767abfe9a34650ff45248</guid>
+      <pubDate>Fri, 18 Dec 2026 01:53:44 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to set/validate field values by their text names (Using Codeunit 701 “Data Type Management”).A few years ago, I shared a simple way to find a field value by its text name (FieldName) using Codeunit 701 “Data Type…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #6: Room 3 Is Overbooked, Please Fix It</title>
       <link>https://katson.com/copilots-agents-bc-6-room-3-is-overbooked-please-fix-it/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-6-room-3-is-overbooked-please-fix-it</link>
@@ -495,14 +503,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <description>Three weeks ago, in Scoped for the Agent, Open to the URL , I wrote that my eight-tool MCP server had a problem: the agents' tool grants were real and enforced entirely by Copilot Studio, while the server underneath checked nothing. I ended that post by saying that rebuilding the eight tools on…</description>
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: Building a Custom Tree Navigation Menu with Control Add-in</title>
-      <link>https://yzhums.com/75704/</link>
-      <guid isPermaLink="false">1db37622747d796774552681e048890a1dfca45f</guid>
-      <pubDate>Fri, 04 Dec 2026 00:18:44 GMT</pubDate>
-      <description>Hi, Readers.Today, I would like to briefly talk about how to build a Custom Tree Navigation Menu with Control Add-in.While Business Central offers powerful Role Centers and search capabilities, some business scenarios require a clean, consolidated tree menu where users can quickly access pages,…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>If you’re looking to get started with Microsoft Copilot, I don’t know where to start</title>
