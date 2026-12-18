@@ -423,11 +423,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 7,
+  "consecutive_failures": 8,
   "item_count": 20,
-  "last_attempt": "2026-12-18T15:48:32Z",
+  "last_attempt": "2026-12-18T15:57:26Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-18T15:48:32Z",
+  "last_error_at": "2026-12-18T15:57:26Z",
   "last_status": "403",
   "last_success": "2026-12-18",
   "name": "JAVIER ARMESTO",
@@ -636,11 +636,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 415",
-  "last_error_at": "2026-12-18T14:41:32Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-18T15:57:26Z",
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7f186c1ad010",
+  "last_error_at": "2026-12-18T15:57:26Z",
+  "last_status": "error",
   "last_success": "2026-12-18",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1294,7 +1295,7 @@
   "last_status": "ok",
   "last_success": "2026-12-18",
   "name": "Microsoft Dynamics 365 Business Central",
-  "newest_item": "2026-12-18",
+  "newest_item": "2026-12-02",
   "site": "https://www.youtube.com/channel/UCLErzd6kpQ0DAJSGsGjtxbA"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w": {
