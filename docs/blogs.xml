@@ -49,6 +49,14 @@
       <source url="https://thinkaboutit.be/feed/">think about IT</source>
     </item>
     <item>
+      <title>Copilots &amp; Agents for BC #5: Invoices Don't Care About Keynotes</title>
+      <link>https://rcorella.github.io/LearningBusinessCentral/posts/copilots-agents-bc-5-invoices-dont-care-about-keynotes.html</link>
+      <guid isPermaLink="false">36bc7ca3724c2331fdd155da3d1e28724a4475e9</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Standard BC copilots and agents helping a sample events company with payables, expenses, bank reconciliation, and sponsor orders.</description>
+      <source url="https://rcorella.github.io/LearningBusinessCentral/feed.xml">Learning Business Central by Roberto Corella</source>
+    </item>
+    <item>
       <title>Gardening Harness: our job is no longer writing code, it is tending the garden</title>
       <link>https://techspheredynamics.com/2026/12/17/aldc-gardening-harness/</link>
       <guid isPermaLink="false">15b411ad1245e2b763056d940bdf7c3d29c3e2f7</guid>
@@ -201,6 +209,14 @@
       <source url="https://katson.com/feed/">Katson.com</source>
     </item>
     <item>
+      <title>How to Install the Business Central Add-in for Word to Build Your Reports</title>
+      <link>https://rcorella.github.io/LearningBusinessCentral/posts/install-business-central-word-addin-en.html</link>
+      <guid isPermaLink="false">34e0e213e3f495a91a498d29654888538b27f0ee</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Installing the BC Word add-in and building a Purchase Order layout with a logo, including a template fix and an approval step.</description>
+      <source url="https://rcorella.github.io/LearningBusinessCentral/feed.xml">Learning Business Central by Roberto Corella</source>
+    </item>
+    <item>
       <title>Our new manual tester came from Manchester</title>
       <link>https://aimeetsbc.com/posts/manual-tester-from-manchester/</link>
       <guid isPermaLink="false">cd1f63ff4872e9ef9fe7b642531d6f5a5c32cb52</guid>
@@ -335,6 +351,14 @@
       <pubDate>Wed, 09 Dec 2026 10:00:18 GMT</pubDate>
       <description>Microsoft has shipped two changes to extension management in Business Central online. Both are live in production globally, and both came out of partner and customer feedback. The first shortens the wait when you are stuck behind a product bug. Application hotfixes now appear as an available app…</description>
       <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
+    <item>
+      <title>Copilots &amp; Agents for BC #2: Should I Go to CronusConf?</title>
+      <link>https://rcorella.github.io/LearningBusinessCentral/posts/copilots-agents-bc-2-should-i-go-to-cronusconf.html</link>
+      <guid isPermaLink="false">a32fe4d797bdd8a3f4e43753225d7a7167c5fbf5</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Building a CronusConf attendee agent with Copilot Studio, PDF knowledge, and live BC data.</description>
+      <source url="https://rcorella.github.io/LearningBusinessCentral/feed.xml">Learning Business Central by Roberto Corella</source>
     </item>
     <item>
       <title>ALDC: from assisted agents to an agent factory</title>
@@ -703,14 +727,6 @@
       <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
       <description>The author discusses their experience using AI agents in software development, enhancing productivity but posing management challenges. They introduce the Middle Management Simulator, a web app that visualizes agent activities and statuses. The app includes features like a couch for breaks and a…</description>
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
-    </item>
-    <item>
-      <title>BC28.5 Upgrade: Fixing the OpenTelemetry Error in Invoke-NAVApplicationDatabaseConversion</title>
-      <link>http://mohana-dynamicsnav.blogspot.com/2026/11/bc285-upgrade-fixing-opentelemetry.html</link>
-      <guid isPermaLink="false">33c70ff544e0b4736e56f2e0f54c62bebdbc6131</guid>
-      <pubDate>Fri, 27 Nov 2026 08:32:04 GMT</pubDate>
-      <description>During a Business Central 25 to 28.5 on-prem upgrade, Invoke-NAVApplicationDatabaseConversion failed with an OpenTelemetry error before it even touched the database. Here's the problem and the fix. The problem I ran this in PowerShell ISE as administrator: Import-Module "C:\Program Files\Microsoft…</description>
-      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
     </item>
   </channel>
 </rss>
