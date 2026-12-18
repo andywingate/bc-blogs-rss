@@ -6,8 +6,48 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 12:19:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:55:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Explain company selection after Reset and test intentional remote rea…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/ebbd45e6c72045e65228fd40a8aa3e81abfc7261</link>
+      <guid isPermaLink="false">c517990d3ea8d2bb3b663a699caf0d811b41b0e8</guid>
+      <pubDate>Fri, 18 Dec 2026 09:55:44 GMT</pubDate>
+      <description>Explain company selection after Reset and test intentional remote reads (#325)</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Check the original row version when saving a detached AL edit (#324)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/2cace5ed83238b7d3cf5a847a48452dd0bdd2f3f</link>
+      <guid isPermaLink="false">9e19bb5b3646528ddc41272f0f73317aa457eb3a</guid>
+      <pubDate>Fri, 18 Dec 2026 09:55:34 GMT</pubDate>
+      <description>Check the original row version when saving a detached AL edit (#324)</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Clarify transaction boundaries and retry safety for upgrade tags (#322)</title>
+      <link>https://github.com/microsoft/BCQuality/commit/a50d86141b129126f503962184959730629b2490</link>
+      <guid isPermaLink="false">d79d4d081c34bbf1970afb9dab0920c300b20554</guid>
+      <pubDate>Fri, 18 Dec 2026 09:54:52 GMT</pubDate>
+      <description>Clarify transaction boundaries and retry safety for upgrade tags (#322) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Clarify DataClassification inheritance and AS0016 in privacy reviews …</title>
+      <link>https://github.com/microsoft/BCQuality/commit/8067950784a5f07209f208961f21d085afefefdc</link>
+      <guid isPermaLink="false">442003d65b5db990fa9060453d988945116f0b91</guid>
+      <pubDate>Fri, 18 Dec 2026 09:54:45 GMT</pubDate>
+      <description>Clarify DataClassification inheritance and AS0016 in privacy reviews (#321) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
+    <item>
+      <title>Remove the local Label example from mechanical suggested-code fixes (…</title>
+      <link>https://github.com/microsoft/BCQuality/commit/65fd3678886c44eb47dfea40037b391bca1fd60f</link>
+      <guid isPermaLink="false">96907b04a988a90cd8e218e62a758cd5619b121e</guid>
+      <pubDate>Fri, 18 Dec 2026 09:54:28 GMT</pubDate>
+      <description>Remove the local Label example from mechanical suggested-code fixes (#323) The suggested-code guidance listed moving an inline Label to a codeunit-level var block as an unambiguous mechanical fix. The style knowledge and the style review leaf both say procedure-local Labels are valid and are not a…</description>
+      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
+    </item>
     <item>
       <title>Complete the feature design maps and cross-domain references (#300)</title>
       <link>https://github.com/microsoft/BCQuality/commit/63d8cb1e909872e161bea39de2bd92a54fb92bd0</link>
@@ -241,22 +281,6 @@
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
     <item>
-      <title>docs: add community integrations listing policy (#305)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/0202fb122344e45b54742eb845bbb8503758e490</link>
-      <guid isPermaLink="false">bfa9ddeeaa4c277a878f13cd87b5e370d631dba7</guid>
-      <pubDate>Tue, 08 Dec 2026 10:04:30 GMT</pubDate>
-      <description>docs: add community integrations listing policy (#305) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>docs: link community Azure DevOps runners from the integration refere…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/69ca25f5fde70cb5aa0998fb784eeec6d1b63216</link>
-      <guid isPermaLink="false">2d2ec8bde776f8b80b4993ed315277cc3c4b50b6</guid>
-      <pubDate>Tue, 08 Dec 2026 09:19:45 GMT</pubDate>
-      <description>docs: link community Azure DevOps runners from the integration reference (#286) Added a section for community integrations with external projects.</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
       <title>Recognize Application Test Library dependencies (#2485)</title>
       <link>https://github.com/microsoft/AL-Go/commit/beb7028d7cc724338625d8889e38f9f2980ba58f</link>
       <guid isPermaLink="false">61b3fdc294d04d7eae59f395fbfcdad5b2c84cf2</guid>
@@ -359,30 +383,6 @@
       <pubDate>Tue, 01 Dec 2026 11:38:55 GMT</pubDate>
       <description>Update News.md</description>
       <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
-    </item>
-    <item>
-      <title>Refactor review fixtures into article-local registrations (#292)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/863acaa2bcbd27d73e72d02527c65c8dc5af5d01</link>
-      <guid isPermaLink="false">8661c890f5bdce3f87f24e173ae1614d19a417e8</guid>
-      <pubDate>Tue, 01 Dec 2026 09:02:34 GMT</pubDate>
-      <description>Refactor review fixtures into article-local registrations (#292) * Decouple article-local review fixture registrations Preserve legacy fixture snapshots and stable case selection while allowing independent article registrations. Cover context isolation, strict scoring, registration-only coverage…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Document external business event transaction behavior (#291)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/58071eb12e62e689492d155fa88afcbf0246a689</link>
-      <guid isPermaLink="false">049b24339f2977c7b17c510c8aab0d2aaf553f35</guid>
-      <pubDate>Mon, 30 Nov 2026 15:05:15 GMT</pubDate>
-      <description>Document external business event transaction behavior (#291) Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>knowledge(testing): a changed permission set needs a test that runs a…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/7fcef386fd6471f114a9106b746b2e512ed840dc</link>
-      <guid isPermaLink="false">b649a83b97726bb733be286d2a637866d342a22a</guid>
-      <pubDate>Mon, 30 Nov 2026 09:39:58 GMT</pubDate>
-      <description>knowledge(testing): a changed permission set needs a test that runs an allowed operation under it (#279) * knowledge(testing): a changed permission set needs a test that runs an allowed operation under it Co-Authored-By: Claude Opus 5.5 &lt;noreply@anthropic.com&gt; * knowledge(testing): reach…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
   </channel>
 </rss>
