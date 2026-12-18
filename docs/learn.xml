@@ -6,8 +6,48 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Order subcontracting - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order</link>
+      <guid isPermaLink="false">c040cfd66563105e6789474b80e32931766ce5a4</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Learn how to create, receive, and invoice subcontracting purchase orders, print dispatch lists, and undo receipts.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Troubleshooting the Shopify and Business Central synchronization - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/troubleshoot</link>
+      <guid isPermaLink="false">6bbf2fafcfd8bbd20dbda54b22d272ac34d57036</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Learn what to do if something goes wrong when you synchronize data between Shopify and Business Central.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Synchronize and fulfill sales orders - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-orders</link>
+      <guid isPermaLink="false">6b37524e2ffd086438317f3d4007902f37bccacc</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Set up and run import and processing of sales orders from Shopify.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Synchronize customers and companies - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/synchronize-customers</link>
+      <guid isPermaLink="false">562e02b87d840c5dfd8c148e7e03663282f15d7e</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Import customers and companies from or export to Shopify.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>FAQ for technical details - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/shopify-faq</link>
+      <guid isPermaLink="false">29c9ffc99b8cd152a0d17ce211dd09f83d26c88e</guid>
+      <pubDate>Fri, 18 Dec 2026 19:04:00 GMT</pubDate>
+      <description>Implementation details related to the Shopify connector.</description>
+      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
     <item>
       <title>Snapshot debugging - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging</link>
@@ -574,7 +614,7 @@
       <guid isPermaLink="false">8bf8a22fa315fd56e6fb19ecdf2066cb55097f50</guid>
       <pubDate>Fri, 11 Dec 2026 19:06:00 GMT</pubDate>
       <description>Import customers and companies from or export to Shopify.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Adopt Business Central for your existing Shopify business - Business Central</title>
