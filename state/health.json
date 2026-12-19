@@ -433,11 +433,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-19T23:18:28Z",
+  "last_attempt": "2026-12-19T23:27:12Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-19T23:18:28Z",
+  "last_error_at": "2026-12-19T23:27:12Z",
   "last_status": "403",
   "last_success": "2026-12-19",
   "name": "JAVIER ARMESTO",
@@ -467,12 +467,11 @@
   "site": "https://jpearson.blog"
  },
  "https://katson.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-19T23:18:28Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-19T23:18:28Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-19",
   "name": "Katson.com",
   "newest_item": "2026-12-18",
@@ -1121,12 +1120,11 @@
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-19T23:18:28Z",
   "last_error": "not a feed (SAXParseException)",
   "last_error_at": "2026-12-19T23:18:28Z",
-  "last_status": "202",
+  "last_status": "ok",
   "last_success": "2026-12-19",
   "name": "Kauffmann @ Dynamics 365 Business Central",
   "newest_item": "2026-04-03",
