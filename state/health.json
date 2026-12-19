@@ -433,11 +433,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 8,
+  "consecutive_failures": 9,
   "item_count": 20,
-  "last_attempt": "2026-12-19T20:21:06Z",
+  "last_attempt": "2026-12-19T20:29:40Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-19T20:21:06Z",
+  "last_error_at": "2026-12-19T20:29:40Z",
   "last_status": "403",
   "last_success": "2026-12-19",
   "name": "JAVIER ARMESTO",
@@ -741,12 +741,11 @@
   "site": "https://notapickle.blog"
  },
  "https://nubimancy.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 5,
-  "last_attempt": "2026-12-19T20:21:06Z",
   "last_error": "HTTP 503",
   "last_error_at": "2026-12-19T20:21:06Z",
-  "last_status": "503",
+  "last_status": "ok",
   "last_success": "2026-12-19",
   "name": "nubimancy.com",
   "newest_item": "2026-03-15",
