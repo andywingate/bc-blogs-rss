@@ -433,11 +433,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-19T11:28:19Z",
+  "last_attempt": "2026-12-19T11:37:18Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-19T11:28:19Z",
+  "last_error_at": "2026-12-19T11:37:18Z",
   "last_status": "403",
   "last_success": "2026-12-19",
   "name": "JAVIER ARMESTO",
@@ -957,12 +957,11 @@
   "site": "https://thedynamicsexplorer.com"
  },
  "https://thinkaboutit.be/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 100,
-  "last_attempt": "2026-12-19T11:28:19Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='thinkaboutit.be', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-12-19T11:28:19Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-19",
   "name": "think about IT",
   "newest_item": "2026-12-17",
