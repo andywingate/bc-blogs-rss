@@ -391,9 +391,12 @@
   "site": "https://github.com/microsoft/BCQuality/commits/main"
  },
  "https://github.com/microsoft/BCTech/commits/master.atom": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 20,
-  "last_status": "ok",
+  "last_attempt": "2026-12-19T01:13:41Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2026-12-19T01:13:41Z",
+  "last_status": "error",
   "last_success": "2026-12-19",
   "name": "Recent Commits to BCTech:master",
   "newest_item": "2026-09-03",
@@ -431,11 +434,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "item_count": 20,
-  "last_attempt": "2026-12-19T00:57:26Z",
+  "last_attempt": "2026-12-19T01:13:41Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-19T00:57:26Z",
+  "last_error_at": "2026-12-19T01:13:41Z",
   "last_status": "403",
   "last_success": "2026-12-18",
   "name": "JAVIER ARMESTO",
