@@ -736,13 +736,5 @@
       <description>What a Solution Architect does in ERP implementation: owning design decisions that neither the client nor the partner can own alone</description>
       <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
     </item>
-    <item>
-      <title>M365 Cowork Plugins for Business Central and Everything Else</title>
-      <link>https://blog.wingate365.com/2026/11/m365-cowork-plugins-for-business-central-and-everything-else.html</link>
-      <guid isPermaLink="false">152f43bea5370488cca7cfe2f9365100b292d63f</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
-      <description>Adding M365 Copilot/Cowork to D365 Business Central was a major stepping stone on the ERP’s AI journey. So were the improvements to the MCP layer for Business Central: the ability to query any table, and its availability at mcp.businesscentral.dynamics.com for external hosts . These are key…</description>
-      <source url="https://blog.wingate365.com/index.xml">Wingate365</source>
-    </item>
   </channel>
 </rss>
