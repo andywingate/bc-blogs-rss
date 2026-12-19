@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 16:36:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:10:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>20261217 - External - Co nowego w Business Central Wave 2 2026 (Business Central Polish Community)</title>
+      <link>https://www.youtube.com/watch?v=JNghQY7CvEY</link>
+      <guid isPermaLink="false">73e14cd46683f547b90f1b821df2ce5ab7596dcf</guid>
+      <pubDate>Sat, 19 Dec 2026 14:10:44 GMT</pubDate>
+      <description>Presenters: Magdalena Dygas, Marcin Karpacz 00:00:00 Start: Co nowego w Business Central 29.x 00:01:20 Agenda 00:03:00 Wersja 29.x w liczbach 00:04:40 Copilot i agenci: przegląd zmian 00:05:00 Payables Agent: dopasowanie do PO 00:06:20 Payables Agent: korekty od dostawców 00:07:00 Panel zadań…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
+    </item>
     <item>
       <title>I Need Coffee - Episode 235 - Back from El Salvador!</title>
       <link>https://www.youtube.com/watch?v=9en0dO9BSW4</link>
