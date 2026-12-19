@@ -728,13 +728,5 @@
       <description>An integration discussion often begins with a requirement such as: “Send customers, items and inventory from Business Central to another system.” The next question should be simple: Which APIs are actually available in this Business Central environment? Starting with Business Central 2026 release wa</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
     </item>
-    <item>
-      <title>The Role of the Solution Architect in an SMB ERP Implementation</title>
-      <link>https://www.linkedin.com/pulse/role-solution-architect-smb-erp-implementation-alfredo-iorio-hysje</link>
-      <guid isPermaLink="false">e87aedcff5da811d80318a22be599d863001c5cf</guid>
-      <pubDate>Sat, 28 Nov 2026 09:27:09 GMT</pubDate>
-      <description>What a Solution Architect does in ERP implementation: owning design decisions that neither the client nor the partner can own alone</description>
-      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
-    </item>
   </channel>
 </rss>
