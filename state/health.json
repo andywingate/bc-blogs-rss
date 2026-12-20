@@ -433,11 +433,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "item_count": 20,
-  "last_attempt": "2026-12-20T09:11:58Z",
+  "last_attempt": "2026-12-20T09:21:53Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-20T09:11:58Z",
+  "last_error_at": "2026-12-20T09:21:53Z",
   "last_status": "403",
   "last_success": "2026-12-20",
   "name": "JAVIER ARMESTO",
@@ -864,12 +864,11 @@
   "site": "https://www.linkedin.com/newsletters/d365bc-sustainability-7051195642722885632/"
  },
  "https://shawnblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-20T09:11:58Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='shawnblogs.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-12-20T09:11:58Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-20",
   "name": "Shawn Sissenwein",
   "newest_item": "2025-08-20",
