@@ -768,13 +768,5 @@
       <description>[ESP] ¿Algunas de estas ideas mejorarían Business Central?. Aquí está el listado de algunas de ellas. [ENG] Would any of these ideas improve Business Central? Here is a list of some of them. Let Payables Agent reuse an invoice processing instruction by Aleksandr Babic Sales Order Task Agent Needs…</description>
       <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
     </item>
-    <item>
-      <title>Business Skills in Business Central: Teach Copilot Your Onboarding Rules (Preview)</title>
-      <link>https://www.youtube.com/watch?v=pVaL6M2WV6o</link>
-      <guid isPermaLink="false">0895e691ba67fc3f8533390e32f6226feb3ad5d1</guid>
-      <pubDate>Mon, 30 Nov 2026 19:41:18 GMT</pubDate>
-      <description>Business skills let you give Copilot in Business Central your own business rules, written in plain language. This video follows on from my Edit with Copilot video. I write a skill for customer and vendor onboarding, and Copilot then follows it when it creates new records. Contents 0:00…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
-    </item>
   </channel>
 </rss>
