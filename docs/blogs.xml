@@ -736,13 +736,5 @@
       <description>The BC WhatsApp Community has been posting Business Central blogs, videos, Learn updates and GitHub commits for a couple of years now. Around 130 live sources, a few new posts a day on the main group, and a lot of you reading along. What you see in WhatsApp looks almost the same. What sits behind…</description>
       <source url="https://blog.wingate365.com/index.xml">Wingate365</source>
     </item>
-    <item>
-      <title>Before Designing a Business Central Integration, Open API Overview</title>
-      <link>https://www.linkedin.com/pulse/before-designing-business-central-integration-open-api-saallvi-vkpqf</link>
-      <guid isPermaLink="false">8298f5078fafe164d4a825fec6cb288e014ea4f7</guid>
-      <pubDate>Mon, 30 Nov 2026 03:54:55 GMT</pubDate>
-      <description>An integration discussion often begins with a requirement such as: “Send customers, items and inventory from Business Central to another system.” The next question should be simple: Which APIs are actually available in this Business Central environment? Starting with Business Central 2026 release wa</description>
-      <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
   </channel>
 </rss>
