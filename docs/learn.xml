@@ -6,32 +6,8 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>Snapshot Debugging for AL in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging</link>
-      <guid isPermaLink="false">73c3c4bbf5313854a51613fa8cab4aa8ed958d03</guid>
-      <pubDate>Mon, 21 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to set snappoints, record running AL code in Business Central, and inspect captured execution and variables in Visual Studio Code.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Debug AL Code in Visual Studio Code - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-debugging</link>
-      <guid isPermaLink="false">4e86cfc8cf54776bb55ce6cea4ca1fb7d09bc866</guid>
-      <pubDate>Mon, 21 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Debug AL code in Visual Studio Code by using breakpoints, attach sessions, record-write breaks, SQL statistics, and debugger settings.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>AL Code Navigation in Visual Studio Code - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-al-code-navigation</link>
-      <guid isPermaLink="false">453e9a1e93d7578860f780c04c00d7340f8f0fd4</guid>
-      <pubDate>Mon, 21 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to find AL symbols in your project and downloaded dependencies, open their definitions, and use available code as context for GitHub Copilot.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
     <item>
       <title>Order subcontracting - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/subcontract-order</link>
@@ -81,6 +57,14 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
+      <title>Snapshot debugging - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging</link>
+      <guid isPermaLink="false">f0e5da512fc0d8d49ff1f44e845323035b9dae14</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Overview of how snapshot debugging allows recording running AL code for Business Central.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Configuration Package FAQ for Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/configuration-packages-faq</link>
       <guid isPermaLink="false">c7e641d7a15a322f007d387f5558048cec408003</guid>
@@ -127,6 +111,14 @@
       <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
       <description>The following article provides links that describe local functionality in Denmark.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
+    </item>
+    <item>
+      <title>Debug AL Code in Visual Studio Code - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-debugging</link>
+      <guid isPermaLink="false">06341ba52a3bfde28d668cc7a73fbe4d7278b911</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Debug AL code in Visual Studio Code by using breakpoints, attach sessions, record-write breaks, SQL statistics, and debugger settings.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Set up prepayments - Business Central</title>
@@ -750,6 +742,14 @@
       <guid isPermaLink="false">a71db769d7015fcb678fd7d84110cd767f0c949a</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Learn how to construct a URL that opens the Business Central mobile app on a phone or tablet, and distribute the link to your users.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>OnAfterDocumentPrintReady Event Reference - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-onafterdocumentprintready-event</link>
+      <guid isPermaLink="false">a0f4e641cae19cd4e2da60dd642db2adab0fb9cd</guid>
+      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Handle the OnAfterDocumentPrintReady event in Business Central to send a PDF report to a printer and work with the report payload.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
