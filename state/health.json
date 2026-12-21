@@ -134,11 +134,12 @@
   "site": "https://bcinternals.com/"
  },
  "https://blog.versionmanager.dk/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 406",
-  "last_error_at": "2026-12-20T10:38:11Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-21T23:00:00Z",
+  "last_error": "ConnectionError: HTTPSConnectionPool(host='blog.versionmanager.dk', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='blog.versionmanager.dk', port=443): Failed to ",
+  "last_error_at": "2026-12-21T23:00:00Z",
+  "last_status": "error",
   "last_success": "2026-12-21",
   "name": "Peik's Corner",
   "newest_item": "2026-11-03",
@@ -437,11 +438,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "item_count": 20,
-  "last_attempt": "2026-12-21T22:51:15Z",
+  "last_attempt": "2026-12-21T23:00:00Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-21T22:51:15Z",
+  "last_error_at": "2026-12-21T23:00:00Z",
   "last_status": "403",
   "last_success": "2026-12-21",
   "name": "JAVIER ARMESTO",
