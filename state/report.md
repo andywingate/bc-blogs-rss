@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 130 sources in 21.9s.
+Fetched 130 sources in 7.4s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 92 | 120/123 |
+| blogs | 92 | 121/123 |
 | learn | 104 | 2/2 |
 | github | 47 | 6/6 |
 
@@ -14,7 +14,6 @@ Fetched 130 sources in 21.9s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 60 (auto-skipped) | not a feed (no entries) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [MS Dynamics Blogs (Dynamics Insights)](https://msdynamicsblogs.com/feed/) | 2 | ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7f853dc84260 | 2026-12-21 |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 1 | HTTP 403 | 2026-12-21 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 2 | HTTP 403 | 2026-12-21 |
 
 1 source(s) auto-skipped this run (retry every 24h).
