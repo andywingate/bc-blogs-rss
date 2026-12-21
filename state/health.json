@@ -435,11 +435,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-21T20:47:41Z",
+  "last_attempt": "2026-12-21T20:57:13Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-21T20:47:41Z",
+  "last_error_at": "2026-12-21T20:57:13Z",
   "last_status": "403",
   "last_success": "2026-12-21",
   "name": "JAVIER ARMESTO",
@@ -725,11 +725,11 @@
   "site": "https://navnilesh.blogspot.com/"
  },
  "https://never-stop-learning.de/category/microsoft/msdyn365bc/feed/": {
-  "consecutive_failures": 9,
+  "consecutive_failures": 10,
   "item_count": 10,
-  "last_attempt": "2026-12-21T20:47:41Z",
+  "last_attempt": "2026-12-21T20:57:13Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='never-stop-learning.de', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2026-12-21T20:47:41Z",
+  "last_error_at": "2026-12-21T20:57:13Z",
   "last_status": "error",
   "last_success": "2026-12-21",
   "name": "MSDyn365BC Archives - Never Stop Learning",
