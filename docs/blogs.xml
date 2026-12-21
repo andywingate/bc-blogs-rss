@@ -744,13 +744,5 @@
       <description>This week I went on a side quest to modernize and speed up my build pipeline for on-premises app files for all our apps. Check out the video:</description>
       <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
-    <item>
-      <title>Quick Tip: What to Check When Business Central update 29.1 Fails with KeyAddDelta</title>
-      <link>https://thinkaboutit.be/2026/11/quick-tip-what-to-check-when-business-central-update-29-1-fails-with-keyadddelta/</link>
-      <guid isPermaLink="false">a88935067943ac73071d1685091bfb92c5318e45</guid>
-      <pubDate>Mon, 30 Nov 2026 10:43:25 GMT</pubDate>
-      <description>A Business Central online update from 29.0 to 29.1 failed while synchronizing the Customer table. A similar sandbox update succeeded after orphaned extension data was removed. Here’s how to check whether that lead applies to your environment. … Read More →</description>
-      <source url="https://thinkaboutit.be/feed/">think about IT</source>
-    </item>
   </channel>
 </rss>
