@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 13:43:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:07:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Before you blame AI, look at the consultant</title>
+      <link>https://aimeetsbc.com/posts/before-you-blame-ai-look-at-the-consultant/</link>
+      <guid isPermaLink="false">b32b1f76f05c675363ba268921a21cd72dea8074</guid>
+      <pubDate>Mon, 21 Dec 2026 17:07:00 GMT</pubDate>
+      <description>AI-generated meeting notes, analyses and shiny BPM diagrams didn't create the problem. AI just made it more visible. In the AI era we need Business Consultants who ask "why?", not just Business Central Consultants.</description>
+      <source url="https://aimeetsbc.com/rss.xml">ai meets bc</source>
+    </item>
     <item>
       <title>Skills over MCP: shipping agent know-how with your tools.</title>
       <link>https://demiliani.com/2026/12/21/skills-over-mcp-shipping-agent-know-how-with-your-tools/</link>
