@@ -6,8 +6,24 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 13:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:03:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Prepare migration environments - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/prepare-migration-environments</link>
+      <guid isPermaLink="false">d42cecb17d29aa64326c8c4ea1abbd015731bc3e</guid>
+      <pubDate>Mon, 21 Dec 2026 19:03:00 GMT</pubDate>
+      <description>Plan Business Central online environments for evaluation, development, migration rehearsals, user acceptance testing, and production cutover.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Business Central Implementation and Migration Guide - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance</link>
+      <guid isPermaLink="false">5ec26885cf49c53c596424ac94225bebe486083e</guid>
+      <pubDate>Mon, 21 Dec 2026 19:03:00 GMT</pubDate>
+      <description>Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Snapshot Debugging for AL in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-snapshot-debugging</link>
@@ -705,14 +721,6 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
-      <title>Business Central Implementation and Migration Guide - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/apply-guidance</link>
-      <guid isPermaLink="false">5e1ece72ff4e8c5ad7e08a73a4d4f230b7c4e72a</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Plan your Business Central implementation or migration, connect your business processes, prepare for go-live, and find guidance to operate your solution.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Reconcile bank accounts - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately</link>
       <guid isPermaLink="false">1c6afab4c3d7c21d6b042a68fd1a61f40a14f6aa</guid>
@@ -782,14 +790,6 @@
       <guid isPermaLink="false">63e64a2d379ec5a87c93c711a602ef9ec72bdb7b</guid>
       <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
       <description>Compare the options for delivering a Business Central mobile experience, including extending the tablet and phone clients, Power Apps, and connected apps.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>OnAfterSetupPrinters Event Reference - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-onaftersetupprinters-event</link>
-      <guid isPermaLink="false">2da89c9d329b472150f64c62bfeb2e728b6a392d</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Register printers with the OnAfterSetupPrinters event in Business Central and define valid payloads for paper trays, sizes, copies, and orientation.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
