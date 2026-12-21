@@ -57,6 +57,14 @@
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
     <item>
+      <title>Auto Paste in Business Central 2026 Wave 2: Create Customers and Items Straight from Your Clipboard</title>
+      <link>https://rcorella.github.io/LearningBusinessCentral/posts/auto-paste-business-central-2026-wave-2.html</link>
+      <guid isPermaLink="false">3bc1d12fb5579ea920132e61fb9fc0698fcf9f71</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+      <description>See how Auto Paste uses AI to map clipboard content to customer and item fields, with practical examples and a video walkthrough.</description>
+      <source url="https://rcorella.github.io/LearningBusinessCentral/feed.xml">Learning Business Central by Roberto Corella</source>
+    </item>
+    <item>
       <title>Dynamics 365 Business Central: sharing packaged resources between apps in AL.</title>
       <link>https://demiliani.com/2026/12/18/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al/</link>
       <guid isPermaLink="false">4ea93d199e1416f70f6e2354f24d2dc5018256a0</guid>
