@@ -435,11 +435,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "item_count": 20,
-  "last_attempt": "2026-12-21T10:59:04Z",
+  "last_attempt": "2026-12-21T11:11:53Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-21T10:59:04Z",
+  "last_error_at": "2026-12-21T11:11:53Z",
   "last_status": "403",
   "last_success": "2026-12-21",
   "name": "JAVIER ARMESTO",
@@ -1120,7 +1120,7 @@
   "last_status": "ok",
   "last_success": "2026-12-21",
   "name": "hougaard.com",
-  "newest_item": "2026-12-14",
+  "newest_item": "2026-12-21",
   "site": "https://www.hougaard.com"
  },
  "https://www.kauffmann.nl/feed/": {

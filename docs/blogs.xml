@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 08:08:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:01:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Can you use Mistral 5 Nano to code AL for Business Central?</title>
+      <link>https://www.hougaard.com/can-you-use-mistral-5-nano-to-code-al-for-business-central/</link>
+      <guid isPermaLink="false">58bf772197caa11b7a93c01c7a9f357087977417</guid>
+      <pubDate>Mon, 21 Dec 2026 11:01:00 GMT</pubDate>
+      <description>In the continuous search for an AI/LLM that can be used for AL programming, the time has come for a European entry. This time I’m testing out the new Mistral 5 Nano from Mistral AI. This turned out to be the first time a locally hosted model really impressed me. Check out the video:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #7: Where’s My Next Session?</title>
       <link>https://techspheredynamics.com/2026/12/21/copilots-agents-bc-7-wheres-my-next-session/</link>
@@ -735,14 +743,6 @@
       <pubDate>Mon, 30 Nov 2026 19:41:18 GMT</pubDate>
       <description>Business skills let you give Copilot in Business Central your own business rules, written in plain language. This video follows on from my Edit with Copilot video. I write a skill for customer and vendor onboarding, and Copilot then follows it when it creates new records. Contents 0:00…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
-    </item>
-    <item>
-      <title>How I reduced my on-prem pipeline from 138 to 17 builds!</title>
-      <link>https://www.hougaard.com/how-i-reduced-my-on-prem-pipeline-from-138-to-17-builds/</link>
-      <guid isPermaLink="false">548ac3e71a8ac7f6712a0bb4ae690be7eaa73a3b</guid>
-      <pubDate>Mon, 30 Nov 2026 11:01:00 GMT</pubDate>
-      <description>This week I went on a side quest to modernize and speed up my build pipeline for on-premises app files for all our apps. Check out the video:</description>
-      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
   </channel>
 </rss>
