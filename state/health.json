@@ -73,11 +73,11 @@
   "site": "https://azureskills.tech"
  },
  "https://bc365.co/feed/": {
-  "consecutive_failures": 60,
+  "consecutive_failures": 61,
   "item_count": 10,
-  "last_attempt": "2026-12-20T12:15:35Z",
-  "last_error": "not a feed (no entries)",
-  "last_error_at": "2026-12-20T12:15:35Z",
+  "last_attempt": "2026-12-21T12:17:41Z",
+  "last_error": "not a feed (SAXParseException)",
+  "last_error_at": "2026-12-21T12:17:41Z",
   "last_status": "200",
   "last_success": "2026-12-08",
   "name": "Business Central explained",
@@ -435,11 +435,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 8,
+  "consecutive_failures": 9,
   "item_count": 20,
-  "last_attempt": "2026-12-21T11:58:46Z",
+  "last_attempt": "2026-12-21T12:17:41Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-21T11:58:46Z",
+  "last_error_at": "2026-12-21T12:17:41Z",
   "last_status": "403",
   "last_success": "2026-12-21",
   "name": "JAVIER ARMESTO",
