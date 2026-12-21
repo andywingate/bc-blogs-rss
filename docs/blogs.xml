@@ -6,8 +6,24 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:54:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central General Journals, Deferral Templates &amp; Dimensions: SSP Allocation, Contract Balances &amp; IFRS 15 Disclosures</title>
+      <link>https://bcforfinance.com/post/business-central-general-journals-deferral-templates-dimensions-ssp-allocation-contract-balances-ifrs-15-disclosures</link>
+      <guid isPermaLink="false">7e6932fc0c3961e3294cfd3d73dbbead91823d87</guid>
+      <pubDate>Mon, 21 Dec 2026 12:54:00 GMT</pubDate>
+      <description>IFRS 15 &amp; Business Central series | Part 5 of 5</description>
+      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
+    </item>
+    <item>
+      <title>Copilot Studio | Your Agent's Model Has an Expiry Date</title>
+      <link>http://www.theworkbench.blog/2026/12/copilot-studio-your-agents-model-has.html</link>
+      <guid isPermaLink="false">28b9b1cf99fc8ff9c09095dc6c5f9beaf69c9143</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>On February 15, 2027, four of the models you can pick for a Copilot Studio agent stop being available. A fifth goes two weeks earlier, on February 1. If you built an agent in August and have not thought about the model since, there is a fair chance it is one of those five. Microsoft published a…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
     <item>
       <title>Can you use Mistral 5 Nano to code AL for Business Central?</title>
       <link>https://www.hougaard.com/can-you-use-mistral-5-nano-to-code-al-for-business-central/</link>
