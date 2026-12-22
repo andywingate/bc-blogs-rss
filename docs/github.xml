@@ -368,21 +368,5 @@
       <description>Update News.md</description>
       <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
     </item>
-    <item>
-      <title>Update News.md</title>
-      <link>https://github.com/microsoft/AL/commit/9b999b482bbc3aa7ca51b5fd66581c644c70c120</link>
-      <guid isPermaLink="false">95bd8f6caeea339f94aeae84333f377aeeeceed5</guid>
-      <pubDate>Tue, 01 Dec 2026 11:39:40 GMT</pubDate>
-      <description>Update News.md</description>
-      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
-    </item>
-    <item>
-      <title>Update News.md</title>
-      <link>https://github.com/microsoft/AL/commit/4c04d2a647f9b6baa14b58682f06390caba93b09</link>
-      <guid isPermaLink="false">c0e7ced56f84752cf70d2302ee6837238b36216a</guid>
-      <pubDate>Tue, 01 Dec 2026 11:38:55 GMT</pubDate>
-      <description>Update News.md</description>
-      <source url="https://github.com/microsoft/AL/commits/master.atom">Recent Commits to AL:master</source>
-    </item>
   </channel>
 </rss>
