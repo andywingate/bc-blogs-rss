@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:54 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Cómo revisar un plan de desarrollo en AL con BCQuality</title>
+      <link>https://javiarmesto.substack.com/p/como-revisar-un-plan-de-desarrollo</link>
+      <guid isPermaLink="false">2160afa41ccd34ace0843d2f3ffc30c9fa8bdacd</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:54 GMT</pubDate>
+      <description>Un ejercicio de 20 minutos para detectar qué requisito se quedaría sin probar antes de escribir código en Business Central.</description>
+      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
+    </item>
     <item>
       <title>BCQuality in Action – Four hands-on labs for Business Central developers</title>
       <link>https://techspheredynamics.com/2026/12/22/bcquality-in-action-business-central-al-labs/</link>

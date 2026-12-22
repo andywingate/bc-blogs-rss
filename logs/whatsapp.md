@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 300 of 452 (452 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 300 of 453 (453 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22 10:48 | live | blogs | D365 Business Central | ✅ sent | [Cómo revisar un plan de desarrollo en AL con BCQuality](https://javiarmesto.substack.com/p/como-revisar-un-plan-de-desarrollo) (English: How to Review an AL Development Plan with BCQuality) | [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | `1cea065c-f573-470c-9e94-87c84b38260b` |
 | 2026-12-22 09:14 | live | blogs | D365 Business Central | ✅ sent | [BCQuality in Action – Four hands-on labs for Business Central developers](https://techspheredynamics.com/2026/12/22/bcquality-in-action-business-central-al-labs/) | [Tech Sphere Dynamics](https://techspheredynamics.com/feed/) | `16a714cb-192c-4351-bd4b-6da8e5241582` |
 | 2026-12-22 07:47 | live | blogs | D365 Business Central | ✅ sent | [Copilots & Agents for BC #8: who’s in charge here?](https://demiliani.com/2026/12/22/copilots-agents-for-bc-8-whos-in-charge-here/) | [Stefano Demiliani](https://demiliani.com/feed/) | `f1cabc19-e6d8-4cd8-a566-d1f51abc338a` |
 | 2026-12-22 03:57 | live | blogs | D365 Business Central | ✅ sent | [Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins](https://yzhums.com/77996/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `5df9453e-99fd-47c0-a062-9adb77f1bf1a` |
@@ -303,4 +304,3 @@ Every attempt to send a message through the 360messenger API, newest first. Last
 | 2026-12-02 13:39 | live | blogs | D365 Business Central | ✅ sent | [Autofill - Auto paste in Business Central online update 29](https://www.youtube.com/watch?v=7SezOKelI7k) | [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | `7c3fac76-79ad-4852-998f-b4afd84b51d1` |
 | 2026-12-02 13:38 | live | blogs | D365 Business Central | ✅ sent | [Edit data with Copilot - an Early Access Preview for partners](https://www.youtube.com/watch?v=RtG0l-4zlCI) | [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | `40ba5df7-f72b-4b11-844f-c2afeca413c1` |
 | 2026-12-02 13:02 | live | blogs | D365 Business Central | ✅ sent | [#HumpDayHacks: Stop Hardcoding Object IDs in Business Central AL Code](https://bcdevnotebook.com/2026/12/02/humpdayhacks-stop-hardcoding-object-ids-in-business-central-al-code/) | [BC Development Notebook](https://bcdevnotebook.com/feed/) | `33ef5c51-8441-4e4c-8609-311cbc83e996` |
-| 2026-12-02 12:27 | live | learn | MS Learn Updates | ✅ sent | [RecordRef.FieldExist(Integer) Method - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/recordref/recordref-fieldexist-method) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `d7ffa92a-01ee-408a-9354-981591b41f47` |
