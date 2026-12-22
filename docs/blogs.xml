@@ -768,13 +768,5 @@
       <description>Your accountant just got an AI sidekick 👀 3 steps to add the Accounting agent in Microsoft 365 Copilot, then connect it to your ERP data. Which task would you hand off first? #TipsForTuesday #Microsoft365Copilot #AccountingTok #SmallBusinessTips #BusinessCentral</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
     </item>
-    <item>
-      <title>Default Interface Methods in AL 18.0</title>
-      <link>https://ssosic.com/development/default-interface-methods-in-al-18-0/</link>
-      <guid isPermaLink="false">efb2be609e0075ad28a86f33264cbcdb6f6023d4</guid>
-      <pubDate>Tue, 01 Dec 2026 13:30:00 GMT</pubDate>
-      <description>AL interfaces can finally carry method bodies. What a default implementation is, the call that stops compiling, and what AppSourceCop actually says when you evolve an interface - tested against real BC 29 symbols.</description>
-      <source url="https://ssosic.com/feed/">Stefan’s BC Blog</source>
-    </item>
   </channel>
 </rss>
