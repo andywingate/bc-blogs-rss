@@ -437,11 +437,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 20,
+  "consecutive_failures": 21,
   "item_count": 20,
-  "last_attempt": "2026-12-22T09:38:39Z",
+  "last_attempt": "2026-12-22T09:47:40Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-22T09:38:39Z",
+  "last_error_at": "2026-12-22T09:47:40Z",
   "last_status": "403",
   "last_success": "2026-12-22",
   "name": "JAVIER ARMESTO",
@@ -1095,12 +1095,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-22T09:38:39Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x7fed71e439b0>, 'Co",
   "last_error_at": "2026-12-22T09:38:39Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-22",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
