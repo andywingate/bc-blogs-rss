@@ -6,8 +6,96 @@
     <description>D365 BC Learn Updates: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/learn.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:04:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Setting Table Relationships in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-set-relationships-between-tables</link>
+      <guid isPermaLink="false">ff0511ded96e5ed7b2d399559d527e6f60ba6df3</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Define table relationships in Business Central with the TableRelation property. Learn about conditional relations, lookups, validation, and renaming.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Troubleshooting Printing Payloads in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-reports-troubleshoot-printing</link>
+      <guid isPermaLink="false">e5dd202b18ee5603751fe6bb80bd93c2a2dc1b5a</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Diagnose printer and report payload errors in Business Central. Inspect printer definitions, use server diagnostics, and display report filter views.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>SumIndexField Technology (SIFT) in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-sift-technology</link>
+      <guid isPermaLink="false">e34f1076cefaf617cc0d91c87a11c0b31c994361</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn how SumIndexField Technology speeds up eligible FlowField calculations and query aggregate results in Business Central by maintaining totals.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Create a Printer Extension in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-reports-create-printer-extension</link>
+      <guid isPermaLink="false">d04ce6f70e73bbe6059fa7145c751d14d7ec577e</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Create a Business Central printer extension that registers paper trays and sends PDF reports to an email printer by using supported email codeunits.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>SIFT Tuning and Tracing in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-sift-tuning-and-tracing</link>
+      <guid isPermaLink="false">8a4e9d35b432279e95dd0ec75100233c4e329181</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Assess SIFT read performance and maintenance costs in Business Central. Compare combined keys and use tracing tools suited to your deployment.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>SIFT and SQL Server in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-sift-and-sql-server</link>
+      <guid isPermaLink="false">752c37778ff6b0ee0fb344c4ad170ef141e71e90</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn how Business Central uses indexed views to maintain SIFT totals in SQL Server, how key settings affect maintenance, and how to query aggregates.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Using HTTPS and Certificates in Business Central Mobile App - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-https-and-certificates-mobile-app</link>
+      <guid isPermaLink="false">65afa019212151dfa629b613177a7adf9d3faa4d</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Configure HTTPS and certificate trust for the Business Central mobile app. Learn which web endpoint to secure and when device trust needs attention.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Translations Overview for Business Central Apps - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-translations-overview</link>
+      <guid isPermaLink="false">4249b9e420cd18e687b782f951e8e02daef7d2bd</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Understand how Business Central combines translations from apps and extensions, resolves caption overrides, and selects language fallbacks.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Adding Power BI Report Parts to Pages (Legacy) - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-power-bi-report-parts-legacy</link>
+      <guid isPermaLink="false">332938cbdacc84441f0a15e25d8fc14e99f24841</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Add legacy Power BI report parts to Business Central pages in version 20 and earlier, with examples for FactBoxes, shared contexts, and Role Centers.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Report Extension Example in Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-report-ext-example</link>
+      <guid isPermaLink="false">15632f4363414b935e34ae6c6b9616565ab37845</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Extend a Business Central report with columns from a table extension and a related table. Use this AL example to understand dataset and layout changes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Adding Barcodes to Business Central Reports - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-report-add-barcodes</link>
+      <guid isPermaLink="false">016846150bd8c1d1e6b6d818ea12d6816cac7ea4</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Add Code39 and QR barcodes to Business Central report datasets, apply fonts in Word and RDLC layouts, and prepare online or on-premises environments.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
     <item>
       <title>Prepare migration environments - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/implement/prepare-migration-environments</link>
@@ -713,100 +801,12 @@
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
     <item>
-      <title>Business Central Online Data Migration Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/migrate-data</link>
-      <guid isPermaLink="false">c66ab3ae23cd250e8f5e912b4a05ae7b8e0e639a</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn to set up cloud data migration to Business Central online from supported Dynamics versions and Business Central on-premises, managed by Azure Data Factory.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
       <title>Reconcile bank accounts - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately</link>
       <guid isPermaLink="false">1c6afab4c3d7c21d6b042a68fd1a61f40a14f6aa</guid>
       <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
       <description>Learn how to reconcile transactions in Business Central with transactions in statements from your bank.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Page Background Tasks in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-page-background-tasks</link>
-      <guid isPermaLink="false">ecaefae9e223bef315e6d13b6c1c4a5c1034138a</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Create page background tasks in Business Central to run read-only calculations, handle results and errors, and keep pages responsive.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Subscribing to events - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-subscribing-to-events</link>
-      <guid isPermaLink="false">d991af99a9e062e6da68381351b0daab7b885ec0</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Designing event subscribers in AL for Business Central.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Using Queries Instead of Record Variables - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-using-instead-record-variables</link>
-      <guid isPermaLink="false">b6a07fca4e9e7f87384dff5949d00b25070a8556</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to replace nested record reads with a query in Business Central while preserving filters, grouped quantities, sort order, and row limits.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Link to the Business Central Mobile App - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-link-to-mobile-app</link>
-      <guid isPermaLink="false">a71db769d7015fcb678fd7d84110cd767f0c949a</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to construct a URL that opens the Business Central mobile app on a phone or tablet, and distribute the link to your users.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Raising Events in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-raising-events</link>
-      <guid isPermaLink="false">9bf2295d34e685574b3d88361e77618f408f4cb9</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to raise events in Business Central, understand subscriber execution, and call an event publisher when a customer address is validated.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Publishing Events in AL for Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-publishing-events</link>
-      <guid isPermaLink="false">840c156c30b55eddb93658bb94fdb77089bb6964</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Create business and integration event publishers in AL for Business Central, choose attribute values, and make events available to subscribers.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Query Objects in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-overview</link>
-      <guid isPermaLink="false">702c6520edc1ff1b180d647038a7de8162c813cd</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Choose normal or API query objects in Business Central. Learn how to filter results, read rows in AL, publish endpoints, and export data.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Deciding on Your Tablet and Phone Strategy - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-deciding-on-tablet-and-phone-strategy</link>
-      <guid isPermaLink="false">63e64a2d379ec5a87c93c711a602ef9ec72bdb7b</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Compare the options for delivering a Business Central mobile experience, including extending the tablet and phone clients, Power Apps, and connected apps.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Query Data Item Links and Joins in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-query-links-joins</link>
-      <guid isPermaLink="false">2909f84058c4e122fbbecacffa203c545381e1c6</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Link and join data items in Business Central AL queries, compare five join types, and understand their datasets with SQL examples.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
-    <item>
-      <title>Business Central Mobile App Development Overview - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-introducing-business-central-mobile-app</link>
-      <guid isPermaLink="false">22dac9f7d48137b8010b9b9e5de3e7c1e6633309</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Learn how to design Business Central mobile experiences for phones and tablets, choose suitable tasks, and plan page layouts and authentication.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
       <title>Payables Agent Frequently Asked Questions - Business Central</title>
