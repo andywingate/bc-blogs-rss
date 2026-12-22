@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:26:42 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>20261221 - Your Copilot Bill Is About to Explode Choose Wisely</title>
+      <link>https://www.youtube.com/watch?v=VRX0iXmzm2M</link>
+      <guid isPermaLink="false">97853b0c8558d358e5d6a5c69f4c9ced9ebedadc</guid>
+      <pubDate>Tue, 22 Dec 2026 19:26:42 GMT</pubDate>
+      <description>Since June, GitHub Copilot bills by usage. Every seat brings a little credit into a shared pool, and in most companies nobody has noticed yet: a couple of colleagues run agents on the allowance everyone else leaves untouched. Then you roll out AI properly, and the pool stops covering it. Most of…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
+    </item>
     <item>
       <title>Cómo revisar un plan de desarrollo en AL con BCQuality</title>
       <link>https://javiarmesto.substack.com/p/como-revisar-un-plan-de-desarrollo</link>
