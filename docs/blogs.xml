@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 17:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:47:49 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins</title>
+      <link>https://yzhums.com/77996/</link>
+      <guid isPermaLink="false">062a45d8bff4d7c4dda203c47d83fe892060a9a1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:47:49 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another collection of articles about Business Central. Over the past few months, I have shared several practical examples of using JavaScript Control Add-ins to extend the Business Central user interface.As you might know, Control Add-ins allow developers to…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Before you blame AI, look at the consultant</title>
       <link>https://aimeetsbc.com/posts/before-you-blame-ai-look-at-the-consultant/</link>
@@ -567,14 +575,6 @@
       <pubDate>Mon, 07 Dec 2026 04:36:02 GMT</pubDate>
       <description>A user opens the Item Substitution Entry page expecting Business Central to recommend alternatives with Copilot. The action is no longer there.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central Blog Series: Word Add-in</title>
-      <link>https://yzhums.com/77067/</link>
-      <guid isPermaLink="false">5cbc5a425c77d83269e6081cdd57a45dbafdbf7d</guid>
-      <pubDate>Mon, 07 Dec 2026 00:31:20 GMT</pubDate>
-      <description>Articles in this series: Use improved features for report documents (New Word add-in……) Use improved features for report documents (New Word add-in……) Access report and request metadata in Word layouts Access report and request metadata in Word layouts Add data fields to report layouts using Word…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.</title>
