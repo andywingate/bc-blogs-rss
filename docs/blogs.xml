@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 03:47:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:42:17 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #8: who’s in charge here?</title>
+      <link>https://demiliani.com/2026/12/22/copilots-agents-for-bc-8-whos-in-charge-here/</link>
+      <guid isPermaLink="false">197235273793802b89e5957f0a1d52236f820811</guid>
+      <pubDate>Tue, 22 Dec 2026 07:42:17 GMT</pubDate>
+      <description>Handing off customer requests between AI agents with Azure Logic Apps Agent Loop and Business Central. 🎪 The CronusConf Chronicles, … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central Blog Series: JavaScript Control Add-ins</title>
       <link>https://yzhums.com/77996/</link>
