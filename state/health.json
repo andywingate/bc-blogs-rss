@@ -105,12 +105,11 @@
   "site": "https://bcdevnotebook.com"
  },
  "https://bcforfinance.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 19,
-  "last_attempt": "2026-12-23T18:30:24Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='bcforfinance.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-12-23T18:30:24Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-23",
   "name": "Business Central For Finance",
   "newest_item": "2026-12-21",
@@ -440,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-23T18:30:24Z",
+  "last_attempt": "2026-12-23T18:39:29Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-23T18:30:24Z",
+  "last_error_at": "2026-12-23T18:39:29Z",
   "last_status": "403",
   "last_success": "2026-12-23",
   "name": "JAVIER ARMESTO",
