@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 13:14:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:29:02 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Financial Reporting and Audit Reporting</title>
+      <link>https://www.linkedin.com/pulse/kennie-business-central-financial-reporting-audit-pontoppidan-ks5de</link>
+      <guid isPermaLink="false">2d2a634e434ae64e2dfe3b560293c4fb5c6e84f6</guid>
+      <pubDate>Wed, 23 Dec 2026 15:29:02 GMT</pubDate>
+      <description>Just realized that I had neglected to do any newsletters for 6 (!) months. Oh no.</description>
+      <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
     <item>
       <title>Construir ya es más rápido que decidir</title>
       <link>https://javiarmesto.substack.com/p/construir-ya-es-mas-rapido-que-decidir</link>
@@ -23,6 +31,14 @@
       <pubDate>Wed, 23 Dec 2026 12:15:18 GMT</pubDate>
       <description>Just realized that I had neglected to do any newsletters for 6 (!) months. Oh no.</description>
       <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
+    <item>
+      <title>Happy Holidays from The Workbench!!</title>
+      <link>http://www.theworkbench.blog/2026/12/happy-holidays-from-workbench.html</link>
+      <guid isPermaLink="false">71fc81f4010bd5a1d2eef9a2b8849392649d50ef</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <description>For eighteen years, I was The Dynamics GP Blogster. Not the author of a blog that happened to carry that name. That was me, at conferences, in forums, in inboxes, in the small mental index people keep of who to ask about what, and on August 6 of this year I took it down and put up a different one.…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
     <item>
       <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Fabric and Power BI updates</title>
