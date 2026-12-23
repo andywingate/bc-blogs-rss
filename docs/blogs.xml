@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 15:29:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:19:48 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Fall 2026 updates on this and that (General topics)</title>
+      <link>https://www.linkedin.com/pulse/kennie-business-central-fall-2026-updates-general-pontoppidan-ch12e</link>
+      <guid isPermaLink="false">abc6dc3e80898cfcb20e5c51630c8800ba83bdd6</guid>
+      <pubDate>Wed, 23 Dec 2026 16:19:48 GMT</pubDate>
+      <description>Just realized that I had neglected to do any newsletters for 6 (!) months. Oh no.</description>
+      <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
     <item>
       <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Financial Reporting and Audit Reporting</title>
       <link>https://www.linkedin.com/pulse/kennie-business-central-financial-reporting-audit-pontoppidan-ks5de</link>
@@ -799,14 +807,6 @@
       <pubDate>Thu, 03 Dec 2026 03:34:00 GMT</pubDate>
       <description>IFRS 18 &amp; Business Central series | Part 4 of 5</description>
       <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
-    </item>
-    <item>
-      <title>Teams changed how we work</title>
-      <link>https://www.youtube.com/shorts/cv3hChrq7sM</link>
-      <guid isPermaLink="false">24a635aa605a59f37ce3972cfae7f42639e391f8</guid>
-      <pubDate>Wed, 02 Dec 2026 23:47:29 GMT</pubDate>
-      <description>Teams changed how we work. Copilot is the next evolution, and it's coming faster than most companies are ready for. Microsoft MVP take. Tell me I'm wrong #Copilot #MicrosoftTeams #Microsoft365 #AI #FutureOfWork</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
     </item>
   </channel>
 </rss>
