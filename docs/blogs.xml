@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 19:26:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:59:05 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)</title>
+      <link>https://yzhums.com/78009/</link>
+      <guid isPermaLink="false">c1dd3b001c0ab1eda3440a5be09dc5be8a3267e9</guid>
+      <pubDate>Wed, 23 Dec 2026 01:59:05 GMT</pubDate>
+      <description>Hi, Readers.Today I would like to share another interesting customization example in Business Central. Recently, I came across a customer requirement: Is it possible to export the Item List to Excel, including the item pictures? For example, As you might know, Business Central provides the…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>20261221 - Your Copilot Bill Is About to Explode Choose Wisely</title>
       <link>https://www.youtube.com/watch?v=VRX0iXmzm2M</link>
@@ -575,14 +583,6 @@
       <pubDate>Tue, 08 Dec 2026 03:48:04 GMT</pubDate>
       <description>An AI action in Business Central may perform several steps before it calls the model. It might collect document lines, remove sensitive fields, assemble instructions and prepare the response page.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Dynamics 365 Business Central: New filtering options in the Admin Center (Environments)</title>
-      <link>https://yzhums.com/77813/</link>
-      <guid isPermaLink="false">e2955f5e4a04cb9eac42c291f74de1e6ec748cf3</guid>
-      <pubDate>Mon, 07 Dec 2026 23:38:54 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share a small update to the Business Central Admin Center, new filtering options in the Admin Center (Environments) As you might know, we can manage our Business Central environments from the Business Central Admin Center, such as creating new environments,…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
     <item>
       <title>What happens if you install all the apps in Business Central?</title>
