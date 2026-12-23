@@ -41,6 +41,22 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>Report Triggers and Runtime Operations in AL - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-report-triggers</link>
+      <guid isPermaLink="false">a381e73474bdcb78bd04e444f3fbc242fe352670</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Understand Business Central report triggers, request page preview modes, child instances, and layout operations so your AL reports run as expected.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Write, WriteText, Read, and ReadText Method Behavior - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-write-read-methods-line-break-behavior</link>
+      <guid isPermaLink="false">9b8909f118056846ba8f5e516eed9f0eedbcde3c</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Understand how AL stream methods handle line endings and null terminators. Compare Write, WriteText, Read, and ReadText in a complete BLOB example.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>SIFT Tuning and Tracing in Business Central - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-sift-tuning-and-tracing</link>
       <guid isPermaLink="false">8a4e9d35b432279e95dd0ec75100233c4e329181</guid>
@@ -57,11 +73,27 @@
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
+      <title>Supported Cipher Suites for Outgoing HTTPS Calls - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-supported-cipher-suites</link>
+      <guid isPermaLink="false">749341a5bf962a978a5a1876995da22c04b07a2f</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Learn which TLS cipher suites Business Central online documents for outgoing HTTPS calls and how server certificates differ from client certificates.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
       <title>Using HTTPS and Certificates in Business Central Mobile App - Business Central</title>
       <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-using-https-and-certificates-mobile-app</link>
       <guid isPermaLink="false">65afa019212151dfa629b613177a7adf9d3faa4d</guid>
       <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
       <description>Configure HTTPS and certificate trust for the Business Central mobile app. Learn which web endpoint to secure and when device trust needs attention.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Simple List Page Code Example in AL - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-simple-list-page-example</link>
+      <guid isPermaLink="false">559c30c560e8c1982a4c1ddf1c3bbdf0ba4c395b</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Create a customer list page in AL with four columns, a companion card page, and actions for ledger entries, sales quotes, and customer ranking.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
@@ -86,6 +118,14 @@
       <guid isPermaLink="false">15632f4363414b935e34ae6c6b9616565ab37845</guid>
       <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
       <description>Extend a Business Central report with columns from a table extension and a related table. Use this AL example to understand dataset and layout changes.</description>
+      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
+    </item>
+    <item>
+      <title>Simple Card Page Example for Business Central - Business Central</title>
+      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-simple-card-page-example</link>
+      <guid isPermaLink="false">14cae7d2a04b22d94304fcd739f2097547e494b3</guid>
+      <pubDate>Tue, 22 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Build a simple Business Central card page in AL. Display customer details in FastTabs and add actions for sales quotes, bank accounts, and statements.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
     <item>
