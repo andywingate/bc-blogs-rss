@@ -25,6 +25,14 @@
       <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
     </item>
     <item>
+      <title>Claude and Business Central Governance: Decide Who Can Connect</title>
+      <link>https://rcorella.github.io/LearningBusinessCentral/posts/claude-and-business-central-governance.html</link>
+      <guid isPermaLink="false">248e0fb1597c04ae056662cf4f9bc00ca69684e8</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Claude can connect to Business Central through MCP. Covers read-only access, write permissions, rollout decisions, and the governance trade-offs.</description>
+      <source url="https://rcorella.github.io/LearningBusinessCentral/feed.xml">Learning Business Central by Roberto Corella</source>
+    </item>
+    <item>
       <title>Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)</title>
       <link>https://yzhums.com/78009/</link>
       <guid isPermaLink="false">c1dd3b001c0ab1eda3440a5be09dc5be8a3267e9</guid>
