@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 08:23:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:33:21 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Fabric and Power BI updates</title>
+      <link>https://www.linkedin.com/pulse/kennie-business-central-fabric-power-bi-updates-pontoppidan-qdnue</link>
+      <guid isPermaLink="false">55a93974b65ec765e233b46dc54fcf5aeb399d66</guid>
+      <pubDate>Wed, 23 Dec 2026 09:33:21 GMT</pubDate>
+      <description>Just realized that I had neglected to do any newsletters for 6 (!) months. Oh no.</description>
+      <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
     <item>
       <title>Copilots &amp; Agents for BC #9: The conference is over. The learning isn’t.</title>
       <link>https://demiliani.com/2026/12/23/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt/</link>
