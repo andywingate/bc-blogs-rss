@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 16:19:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:36:22 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Kennie Nybo Pontoppidan - Kennie learns math: you may skip this edition of my newsletter...</title>
+      <link>https://www.linkedin.com/pulse/kennie-learns-math-you-may-skip-edition-my-newsletter-pontoppidan-5lyee</link>
+      <guid isPermaLink="false">aa911c829140e9243020583db35bd1b40dc58445</guid>
+      <pubDate>Wed, 23 Dec 2026 17:36:22 GMT</pubDate>
+      <description>Warning!!! This is not about Business Central, but on me finding back with an old love of mine: mathematics and physics. Post are mentioned with the newest first.</description>
+      <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
     <item>
       <title>Kennie Nybo Pontoppidan - Kennie on Business Central - Fall 2026 updates on this and that (General topics)</title>
       <link>https://www.linkedin.com/pulse/kennie-business-central-fall-2026-updates-general-pontoppidan-ch12e</link>
@@ -799,14 +807,6 @@
       <pubDate>Thu, 03 Dec 2026 08:19:27 GMT</pubDate>
       <description>Agents and a growing set of AI features in Business Central are no longer free to run without limits. They … More</description>
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
-    <item>
-      <title>Business Central Financial Reports for Management-Defined Performance Measures: Reconciling Adjusted Operating Profit</title>
-      <link>https://bcforfinance.com/post/business-central-financial-reports-for-management-defined-performance-measures-reconciling-adjusted-operating-profit-ifrs-18-business-central-series-part-4-of-5</link>
-      <guid isPermaLink="false">5ebf50ca981941fe46300ec8a863443c05890f6c</guid>
-      <pubDate>Thu, 03 Dec 2026 03:34:00 GMT</pubDate>
-      <description>IFRS 18 &amp; Business Central series | Part 4 of 5</description>
-      <source url="https://bcforfinance.com/feed">Business Central For Finance</source>
     </item>
   </channel>
 </rss>
