@@ -320,13 +320,5 @@
       <description>Admin API for PTE publishing/installing for BC29 and later (#2425) ### ❔What, Why &amp; How Moves PTE deployment to the Admin Center API while retaining Automation API compatibility for older environments and deployments without Admin Center authorization. The Automation API's PTE upload endpoint is…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Bump the external-dependencies group across 3 directories with 4 upda…</title>
-      <link>https://github.com/microsoft/AL-Go/commit/a9095c9ef4bb2dd52ca25ad06d3b0317fedf199e</link>
-      <guid isPermaLink="false">ea3d6a74956d0a3f4a9ea629b728a6ac50b91958</guid>
-      <pubDate>Wed, 02 Dec 2026 09:16:56 GMT</pubDate>
-      <description>Bump the external-dependencies group across 3 directories with 4 updates (#2482) Bumps the external-dependencies group with 4 updates in the /.github/workflows directory: [step-security/harden-runner](https://github.com/step-security/harden-runner),…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
