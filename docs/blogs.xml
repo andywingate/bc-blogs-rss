@@ -6,8 +6,24 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 01:59:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:23:24 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilots &amp; Agents for BC #9: The conference is over. The learning isn’t.</title>
+      <link>https://demiliani.com/2026/12/23/copilots-agents-for-bc-9-the-conference-is-over-the-learning-isnt/</link>
+      <guid isPermaLink="false">bf5413e2d42081944dc5719f916606e89f4f458f</guid>
+      <pubDate>Wed, 23 Dec 2026 08:23:24 GMT</pubDate>
+      <description>Building a post-event AI agent with .NET, Microsoft Agent Framework, and Azure AI Search, on the web and in Business … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
+    <item>
+      <title>📝 Why Changed? Capturing the reason behind a setup change in Business Central</title>
+      <link>https://gerardorenteria.blog/2026/12/23/%f0%9f%93%9d-why-changed-capturing-the-reason-behind-a-setup-change-in-business-central/</link>
+      <guid isPermaLink="false">eb494abf4394febe4ae102c18b4fa606a59feb38</guid>
+      <pubDate>Wed, 23 Dec 2026 08:18:52 GMT</pubDate>
+      <description>📝 Why Changed? Capturing the reason behind a setup change in Business Central (English version) 📝 Why Changed? Capturando el motivo detrás de un cambio de configuración en Business Central Seguro te ha pasado, a mí muchas veces: abres una configuración y ves un valor que no esperabas, por ejemplo…</description>
+      <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
+    </item>
     <item>
       <title>Dynamics 365 Business Central: How to export Item List to Excel with pictures (Using JavaScript Control Add-in and ExcelJS)</title>
       <link>https://yzhums.com/78009/</link>
