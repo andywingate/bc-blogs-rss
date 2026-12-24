@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 02:02:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Copilot vs Agents vs Automation in Business Central</title>
+      <link>https://oussamasabbouh.com/2026/12/24/copilot-vs-agents-vs-traditional-automation/</link>
+      <guid isPermaLink="false">0a012a7ad71178b82be08419ef193706c7af55a7</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Copilot vs agents vs traditional automation: 20 sandbox tests on Business Central sales quotes, with real results, limits and Copilot Credit use.</description>
+      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
+    </item>
     <item>
       <title>My Dynamics 365 Community life in 2026</title>
       <link>https://yzhums.com/78063/</link>
@@ -775,14 +783,6 @@
       <pubDate>Thu, 03 Dec 2026 22:44:57 GMT</pubDate>
       <description>If you’re looking to get started with Microsoft Copilot, I don’t know where to start. I always suggest the basics and check out learned that microsoft.com/copilot #Microsoft #Copilot #PowerPlatformPartner.</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
-    </item>
-    <item>
-      <title>Should You Build Your Finance System With AI?</title>
-      <link>https://www.smarterd365.com/blog/build-finance-system-with-ai-or-business-central</link>
-      <guid isPermaLink="false">84a85c15b0077f0706c3bf1418c27a3113ef1312</guid>
-      <pubDate>Thu, 03 Dec 2026 12:52:29 GMT</pubDate>
-      <description>Would your auditor sign off your books, if it is AI built? AI can build you a finance system before your coffee goes cold. It will look good too. Five questions tell you whether you should trust it with your books. Grab a brew and read on 👇</description>
-      <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
     </item>
   </channel>
 </rss>
