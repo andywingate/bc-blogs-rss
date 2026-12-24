@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 130 sources in 9.2s.
+Fetched 130 sources in 15.8s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 97 | 121/123 |
+| blogs | 97 | 120/123 |
 | learn | 108 | 2/2 |
 | github | 39 | 6/6 |
 
@@ -14,6 +14,7 @@ Fetched 130 sources in 9.2s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 64 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 6 | HTTP 403 | 2026-12-24 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 7 | HTTP 403 | 2026-12-24 |
+| [fajdiga.info](https://www.fajdiga.info/feed/) | 1 | ConnectTimeout: HTTPSConnectionPool(host='www.fajdiga.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fajdiga.info', port=443) at 0x7fc674658200>, 'Co | 2026-12-24 |
 
 1 source(s) auto-skipped this run (retry every 24h).
