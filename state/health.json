@@ -439,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-25T17:20:18Z",
+  "last_attempt": "2026-12-25T17:29:34Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-25T17:20:18Z",
+  "last_error_at": "2026-12-25T17:29:34Z",
   "last_status": "403",
   "last_success": "2026-12-25",
   "name": "JAVIER ARMESTO",
@@ -857,7 +857,7 @@
   "last_status": "ok",
   "last_success": "2026-12-25",
   "name": "Kennie on Business Central | LinkedIn",
-  "newest_item": "2026-12-23",
+  "newest_item": "2026-12-25",
   "site": "https://www.linkedin.com/newsletters/kennie-on-business-central-6981923051273658368/"
  },
  "https://rss.app/feeds/g0N6Qlm4i3tqT6Hf.xml": {
