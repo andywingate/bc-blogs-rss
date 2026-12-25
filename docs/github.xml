@@ -304,13 +304,5 @@
       <description>Merge pull request #299 from microsoft/nav-history-page-fixes NAV History Page Fixes</description>
       <source url="https://github.com/microsoft/alguidelines/commits/main.atom">Recent Commits to alguidelines:main</source>
     </item>
-    <item>
-      <title>NAV History Page Fixes</title>
-      <link>https://github.com/microsoft/alguidelines/commit/7f64347022385f951e45726968a9a709e1efaef3</link>
-      <guid isPermaLink="false">8837c1248be69befcbb5d3ec5749d514a212768f</guid>
-      <pubDate>Fri, 04 Dec 2026 10:46:21 GMT</pubDate>
-      <description>NAV History Page Fixes Update author references and fix author list formatting on the Patterns Authors page and the Journal Template-Batch-Line pattern page. Co-Authored-By: Claude Haiku 5.5 &lt;noreply@anthropic.com&gt;</description>
-      <source url="https://github.com/microsoft/alguidelines/commits/main.atom">Recent Commits to alguidelines:main</source>
-    </item>
   </channel>
 </rss>
