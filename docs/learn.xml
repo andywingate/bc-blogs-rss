@@ -848,29 +848,5 @@
       <description>Learn how to reconcile transactions in Business Central with transactions in statements from your bank.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
-    <item>
-      <title>Payables Agent Frequently Asked Questions - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-payables-agent</link>
-      <guid isPermaLink="false">8b1270510382844740fd5fbd627b8849e3b75372</guid>
-      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Learn how Payables Agent creates purchase invoices and credit memos in Business Central, including review controls, limitations, and responsible use.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Payables Agent Overview in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent</link>
-      <guid isPermaLink="false">4f1966ad3708d9f518ee70161841a7b406930965</guid>
-      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Payables Agent automates vendor invoice and credit note processing in Business Central. Review purchase drafts and prepare invoices and credit memos for posting.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Set Up Payables Agent in Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup</link>
-      <guid isPermaLink="false">1d97c19ef495daf32984bfa355d87bfbbbb906e6</guid>
-      <pubDate>Fri, 04 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Set up Payables Agent to process vendor invoices and credit notes in Business Central. Activate the agent, configure email monitoring, and manage user access.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
   </channel>
 </rss>
