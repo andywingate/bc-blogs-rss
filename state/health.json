@@ -439,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "item_count": 20,
-  "last_attempt": "2026-12-25T02:30:22Z",
+  "last_attempt": "2026-12-25T02:39:00Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-25T02:30:22Z",
+  "last_error_at": "2026-12-25T02:39:00Z",
   "last_status": "403",
   "last_success": "2026-12-25",
   "name": "JAVIER ARMESTO",
@@ -1307,11 +1307,12 @@
   "site": "https://www.youtube.com/channel/UCA21QVzmUFJy0KGDta65jmg"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 15,
+  "last_attempt": "2026-12-25T02:39:00Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-25T02:17:28Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-25T02:39:00Z",
+  "last_status": "503",
   "last_success": "2026-12-25",
   "name": "Microsoft Dynamics 365 Business Central",
   "newest_item": "2026-12-02",
@@ -1329,11 +1330,12 @@
   "site": "https://www.youtube.com/channel/UCMZ2ZkBvwVc0hFXBJs7G36w"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCSECDNqknRGCI2gz4I4IIbA": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 15,
+  "last_attempt": "2026-12-25T02:39:00Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-25T02:17:28Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-25T02:39:00Z",
+  "last_status": "503",
   "last_success": "2026-12-25",
   "name": "B Central with Jenn Claridge",
   "newest_item": "2026-07-27",
@@ -1384,11 +1386,12 @@
   "site": "https://www.youtube.com/channel/UCiC0ZMYcrfBCUIicN1DwbJQ"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 15,
+  "last_attempt": "2026-12-25T02:39:00Z",
   "last_error": "HTTP 503",
-  "last_error_at": "2026-12-25T02:17:28Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-25T02:39:00Z",
+  "last_status": "503",
   "last_success": "2026-12-25",
   "name": "Mary Myers",
   "newest_item": "2026-12-08",
