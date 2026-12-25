@@ -752,13 +752,5 @@
       <description>In Microsoft Dynamics 365 Business Central, Report Selection controls which reports and layouts run by default—and in what order—when you print, send, or generate documents across different modules. In this walkthrough, we cover how Report Selection works in practice, how email body vs. email…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg">Gurdeep Bahra</source>
     </item>
-    <item>
-      <title>AI in Business Central: Copilot, Agents &amp; Architecture</title>
-      <link>https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/</link>
-      <guid isPermaLink="false">1202e95468e95bd7abb19c1216a48dc32a5d7945</guid>
-      <pubDate>Fri, 04 Dec 2026 14:04:54 GMT</pubDate>
-      <description>Understand AI in Business Central, from native Copilot and Microsoft-built agents to AL development, Copilot Studio, MCP and external AI platforms.</description>
-      <source url="https://rss.app/feeds/S3exyAr8By8qjr0l.xml">Oussama Sabbouh - Microsoft Dynamics 365 Business Central</source>
-    </item>
   </channel>
 </rss>
