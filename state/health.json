@@ -439,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "item_count": 20,
-  "last_attempt": "2026-12-25T20:49:34Z",
+  "last_attempt": "2026-12-25T20:58:21Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-25T20:49:34Z",
+  "last_error_at": "2026-12-25T20:58:21Z",
   "last_status": "403",
   "last_success": "2026-12-25",
   "name": "JAVIER ARMESTO",
@@ -1117,12 +1117,11 @@
   "site": "https://www.finnpedersenfrance.com/"
  },
  "https://www.hougaard.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-25T20:49:34Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.hougaard.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2026-12-25T20:49:34Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-25",
   "name": "hougaard.com",
   "newest_item": "2026-12-21",
