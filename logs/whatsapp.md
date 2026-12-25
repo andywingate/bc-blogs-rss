@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 300 of 485 (485 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 300 of 486 (486 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-25 18:47 | live | blogs | D365 Business Central | ✅ sent | [Copilot in Dynamics 365 Business Central: no more an halfway experience.](https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/) | [Stefano Demiliani](https://demiliani.com/feed/) | `90a911f4-c57e-455f-98fb-a236966a0f45` |
 | 2026-12-25 17:29 | live | blogs | D365 Business Central | ✅ sent | [Kennie Nybo Pontoppidan - Kennie on Business Central - updates on Security and Audit Reporting](https://www.linkedin.com/pulse/kennie-business-central-security-audit-reporting-pontoppidan-ryxle) | [Kennie on Business Central \| LinkedIn](https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml) | `8cea24b1-1f43-4c7f-b922-773fa23c56f6` |
 | 2026-12-24 13:00 | live | blogs | D365 Business Central | ✅ sent | [Copilot vs Agents vs Automation in Business Central](https://oussamasabbouh.com/2026/12/24/copilot-vs-agents-vs-traditional-automation/) | [Oussama Sabbouh - Microsoft Dynamics 365 Business Central](https://rss.app/feeds/S3exyAr8By8qjr0l.xml) | `74e9d377-2944-47a7-b73e-9d4d270bfe0b` |
 | 2026-12-24 02:17 | live | blogs | D365 Business Central | ✅ sent | [My Dynamics 365 Community life in 2026](https://yzhums.com/78063/) | [Dynamics 365 Lab](https://yzhums.com/feed/) | `cfe16288-9d85-4181-8c67-591fdd07d674` |
@@ -303,4 +304,3 @@ Every attempt to send a message through the 360messenger API, newest first. Last
 | 2026-12-04 19:12 | live | learn | MS Learn Updates | ✅ sent | [Creating a Word layout report - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-howto-report-layout) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `2405a74e-0b39-4a83-af07-9148de84c8b7` |
 | 2026-12-04 17:13 | live | blogs | D365 Business Central | ✅ sent | [I Need Coffee - Episode 234 - Vibe code by night, push to prod by day](https://www.youtube.com/watch?v=mCKnYgWg4Kg) | [Steve Endow](https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ) | `ffef15ae-7671-4c50-ae88-6861bb1697df` |
 | 2026-12-04 17:12 | live | blogs | D365 Business Central | ✅ sent | [Report Selections in Business Central](https://www.youtube.com/watch?v=A9UJdRpuU5M) | [Gurdeep Bahra](https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg) | `5756c8c1-95c5-41f7-a7ea-9712d1f93b45` |
-| 2026-12-04 14:15 | live | blogs | D365 Business Central | ✅ sent | [AI in Business Central: Copilot, Agents & Architecture](https://oussamasabbouh.com/2026/12/04/business-central-ai-agents-complete-guide/) | [Oussama Sabbouh - Microsoft Dynamics 365 Business Central](https://rss.app/feeds/S3exyAr8By8qjr0l.xml) | `74ca6c1c-a06a-4f39-942a-02946027a6a0` |

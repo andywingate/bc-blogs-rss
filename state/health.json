@@ -227,7 +227,7 @@
   "last_status": "ok",
   "last_success": "2026-12-25",
   "name": "Stefano Demiliani",
-  "newest_item": "2026-12-23",
+  "newest_item": "2026-12-25",
   "site": "https://demiliani.com"
  },
  "https://divyeshchittenavbc.wordpress.com/feed/": {
@@ -439,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 20,
-  "last_attempt": "2026-12-25T18:37:46Z",
+  "last_attempt": "2026-12-25T18:47:28Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-25T18:37:46Z",
+  "last_error_at": "2026-12-25T18:47:28Z",
   "last_status": "403",
   "last_success": "2026-12-25",
   "name": "JAVIER ARMESTO",
