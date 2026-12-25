@@ -768,13 +768,5 @@
       <description>Microsoft is shifting Business Central extension management from the client’s Extension Management page to the Administration Center’s Apps experience. Administrators can centrally manage Microsoft, AppSource, per-tenant, and development extensions, including installations, updates, dependencies,…</description>
       <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
-    <item>
-      <title>Copilot Studio | The Grant Moves to the Server</title>
-      <link>http://www.theworkbench.blog/2026/12/copilot-studio-grant-moves-to-server.html</link>
-      <guid isPermaLink="false">bca28e82111de38e2f5c756ee0323d4141797ed9</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Three weeks ago, in Scoped for the Agent, Open to the URL , I wrote that my eight-tool MCP server had a problem: the agents' tool grants were real and enforced entirely by Copilot Studio, while the server underneath checked nothing. I ended that post by saying that rebuilding the eight tools on…</description>
-      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
-    </item>
   </channel>
 </rss>
