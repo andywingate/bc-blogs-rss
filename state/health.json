@@ -439,11 +439,11 @@
   "site": "https://ivansingleton.dev"
  },
  "https://javiarmesto.substack.com/feed": {
-  "consecutive_failures": 19,
+  "consecutive_failures": 20,
   "item_count": 20,
-  "last_attempt": "2026-12-26T08:14:36Z",
+  "last_attempt": "2026-12-26T08:27:42Z",
   "last_error": "HTTP 403",
-  "last_error_at": "2026-12-26T08:14:36Z",
+  "last_error_at": "2026-12-26T08:27:42Z",
   "last_status": "403",
   "last_success": "2026-12-26",
   "name": "JAVIER ARMESTO",
@@ -652,12 +652,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-26T08:14:36Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-26T08:14:36Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-26",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1098,12 +1097,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-26T08:14:36Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-26T08:14:36Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-26",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
