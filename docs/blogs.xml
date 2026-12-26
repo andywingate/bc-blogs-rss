@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 18:46:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:57:37 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Kennie Nybo Pontoppidan - Kennie on Business Central - updates on implementation/migration projects</title>
+      <link>https://www.linkedin.com/pulse/kennie-business-central-updates-projects-kennie-nybo-pontoppidan-wwpfe</link>
+      <guid isPermaLink="false">56b01495b8402dbf7a6ce53a59e2225a13f65011</guid>
+      <pubDate>Sat, 26 Dec 2026 10:57:37 GMT</pubDate>
+      <description>The last few posts in my newsletter were about FOMO and me not posting anything for 6 (!) months. But this post is different.</description>
+      <source url="https://rss.app/feeds/eGXCBZAvIT2oN3Vc.xml">Kennie on Business Central | LinkedIn</source>
+    </item>
     <item>
       <title>Copilot in Dynamics 365 Business Central: no more an halfway experience.</title>
       <link>https://demiliani.com/2026/12/25/copilot-in-dynamics-365-business-central-no-more-an-halfway-experience/</link>
