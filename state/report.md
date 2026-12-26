@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 130 sources in 17.5s.
+Fetched 130 sources in 20.4s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -14,7 +14,7 @@ Fetched 130 sources in 17.5s.
 |---|---|---|---|
 | [Business Central explained](https://bc365.co/feed/) | 65 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 26 | HTTP 403 | 2026-12-26 |
-| [Business Central - Ivan Singleton](https://ivansingleton.dev/category/business-central/feed/) | 3 | ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15) | 2026-12-26 |
+| [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 27 | HTTP 403 | 2026-12-26 |
+| [Business Central - Ivan Singleton](https://ivansingleton.dev/category/business-central/feed/) | 4 | ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15) | 2026-12-26 |
 
 1 source(s) auto-skipped this run (retry every 24h).
