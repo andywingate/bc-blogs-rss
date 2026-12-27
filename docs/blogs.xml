@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 10:57:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:41:44 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>👀 Watch List: the fields you check every day, one click away</title>
+      <link>https://gerardorenteria.blog/2026/12/27/%f0%9f%91%80-watch-list-the-fields-you-check-every-day-one-click-away/</link>
+      <guid isPermaLink="false">7d547b2aedce61e89492d0eedca2fcf7831377bd</guid>
+      <pubDate>Sun, 27 Dec 2026 12:41:44 GMT</pubDate>
+      <description>👀 Watch List: the fields you check every day, one click away (English version) 👀 Watch List: los campos que miras cada día, a un clic Hay datos que consultamos cada día sin darnos cuenta: el límite de crédito de un cliente de quien desconfiamos, el estado de un pedido que se está haciendo esperar,…</description>
+      <source url="https://gerardorenteria.blog/feed/">Gerardo Rentería Blog</source>
+    </item>
     <item>
       <title>Kennie Nybo Pontoppidan - Kennie on Business Central - updates on implementation/migration projects</title>
       <link>https://www.linkedin.com/pulse/kennie-business-central-updates-projects-kennie-nybo-pontoppidan-wwpfe</link>
