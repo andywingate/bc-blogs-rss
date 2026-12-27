@@ -293,12 +293,11 @@
   "site": "https://dynamicspowerplay.com/"
  },
  "https://fbakkensen.github.io/feed.xml": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-27T12:58:32Z",
   "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
   "last_error_at": "2026-12-27T12:58:32Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2026-12-27",
   "name": "Deep Dive into Business Central Development",
   "newest_item": "2026-07-31",
