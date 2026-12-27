@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 8.4s.
+Fetched 130 sources in 5.7s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 92 | 121/123 |
+| blogs | 92 | 120/123 |
 | learn | 105 | 2/2 |
 | github | 36 | 6/6 |
 
@@ -12,8 +12,9 @@ Fetched 129 sources in 8.4s.
 
 | Source | Failures | Last error | Last success |
 |---|---|---|---|
-| [Business Central explained](https://bc365.co/feed/) | 66 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
+| [Business Central explained](https://bc365.co/feed/) | 67 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 48 (auto-skipped) | HTTP 403 | 2026-12-26 |
+| [Deep Dive into Business Central Development](https://fbakkensen.github.io/feed.xml) | 1 | ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | 2026-12-27 |
 
-2 source(s) auto-skipped this run (retry every 24h).
+1 source(s) auto-skipped this run (retry every 24h).
