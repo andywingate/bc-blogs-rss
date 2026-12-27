@@ -105,11 +105,12 @@
   "site": "https://bcdevnotebook.com"
  },
  "https://bcforfinance.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 19,
-  "last_error": "ReadTimeout: HTTPSConnectionPool(host='bcforfinance.com', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2026-12-23T18:30:24Z",
-  "last_status": "ok",
+  "last_attempt": "2026-12-27T16:58:18Z",
+  "last_error": "ConnectionError: HTTPSConnectionPool(host='bcforfinance.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError(\"HTTPSConnection(host='bcforfinance.com', port=443): Failed to resolve 'bcfo",
+  "last_error_at": "2026-12-27T16:58:18Z",
+  "last_status": "error",
   "last_success": "2026-12-27",
   "name": "Business Central For Finance",
   "newest_item": "2026-12-21",
