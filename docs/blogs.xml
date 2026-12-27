@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 12:41:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:03:24 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dozer: one window for all your Claude Code sessions</title>
+      <link>https://waldo.be/2026/12/27/dozer-one-window-for-all-your-claude-code-sessions/</link>
+      <guid isPermaLink="false">67994a788fbe171a7b7de9c6762e741e4254c298</guid>
+      <pubDate>Sun, 27 Dec 2026 15:03:24 GMT</pubDate>
+      <description>I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the wrong thing: f…</description>
+      <source url="https://rss.app/feeds/OLxPi6Fw5TwXs8YW.xml">waldo.be (via rss.app)</source>
+    </item>
     <item>
       <title>👀 Watch List: the fields you check every day, one click away</title>
       <link>https://gerardorenteria.blog/2026/12/27/%f0%9f%91%80-watch-list-the-fields-you-check-every-day-one-click-away/</link>
@@ -735,14 +743,6 @@
       <pubDate>Mon, 07 Dec 2026 04:36:02 GMT</pubDate>
       <description>A user opens the Item Substitution Entry page expecting Business Central to recommend alternatives with Copilot. The action is no longer there.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>Building always-on agents on Azure: from the Claude blueprint to a Microsoft architecture.</title>
-      <link>https://demiliani.com/2026/12/06/building-always-on-agents-on-azure-from-the-claude-blueprint-to-a-microsoft-architecture/</link>
-      <guid isPermaLink="false">807099e611ed0243a62417649ceb7d4549e5f977</guid>
-      <pubDate>Sun, 06 Dec 2026 15:21:32 GMT</pubDate>
-      <description>This post comes after a talk on this subject I had for AI Lab. Most agents wait for you to … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
     </item>
   </channel>
 </rss>
