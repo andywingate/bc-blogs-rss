@@ -1,9 +1,10 @@
 # WhatsApp send log
 
-Every attempt to send a message through the 360messenger API, newest first. Last 300 of 496 (496 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
+Every attempt to send a message through the 360messenger API, newest first. Last 300 of 497 (497 sent, 0 failed, 0 refused). Full history: `logs/whatsapp-YYYY-MM.jsonl`. Times are UTC.
 
 | Time (UTC) | Mode | Feed | Group | Result | Article | Source | Message id / error |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28 20:41 | live | blogs | D365 Business Central | ✅ sent | [Did I kill my own business?](https://aimeetsbc.com/posts/did-i-kill-my-own-business/) | [ai meets bc](https://aimeetsbc.com/rss.xml) | `528dd349-96ad-45de-ac11-d0d1272f040d` |
 | 2026-12-28 14:14 | live | blogs | D365 Business Central | ✅ sent | [Model routing for LLMs with Azure OpenAI.](https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/) | [Stefano Demiliani](https://demiliani.com/feed/) | `48dc8c22-2c9c-4aac-b42d-b07fb67f4213` |
 | 2026-12-28 11:32 | live | blogs | D365 Business Central | ✅ sent | [Smarter Cookie: Buy Ingredients Straight Onto Your D365 Business Central Project](https://www.youtube.com/watch?v=dbpy_6RrNrQ) | [Smarter D365 (YouTube)](https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g) | `3974591a-c937-4ed6-999c-6ca3d828c971` |
 | 2026-12-28 11:12 | live | blogs | D365 Business Central | ✅ sent | [Dear Microsoft, all I want for Business Central is this :)](https://www.hougaard.com/dear-microsoft-all-i-want-for-business-central-is-this/) | [hougaard.com](https://www.hougaard.com/feed/) | `eea00aca-b8fa-4b5b-a60c-70d6602ae7c8` |
@@ -303,4 +304,3 @@ Every attempt to send a message through the 360messenger API, newest first. Last
 | 2026-12-05 11:51 | live | learn | MS Learn Updates | ✅ sent | [WordMergeDataItem property - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-wordmergedataitem-property) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `db35562e-7042-4d78-81b6-824f4c50fa21` |
 | 2026-12-05 11:51 | live | learn | MS Learn Updates | ✅ sent | [FieldRef.Value([Any]) Method - Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/fieldref/fieldref-value-method) | [Microsoft Learn - in BusinessCentral](https://docs.microsoft.com/api/search/rss?locale=en-us&$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)) | `dc68e158-777e-4ac0-bc58-f8181257e01d` |
 | 2026-12-05 11:41 | live | blogs | D365 Business Central | ✅ sent | [System integration and the limits of technical success](https://www.linkedin.com/pulse/system-integration-limits-technical-success-alfredo-iorio-a9sqe) | [The Architecture of Business \| LinkedIn](https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml) | `78265562-f207-4019-8c75-ae1042f63904` |
-| 2026-12-04 22:57 | live | blogs | D365 Business Central | ✅ sent | [Did you know that you can create Microsoft list from Copilot inside of Business Central](https://www.youtube.com/shorts/zj5YaiCVucQ) | [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | `0aeed623-d282-4a2b-9669-d3ef3986e9d4` |

@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 14:10:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:35:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Did I kill my own business?</title>
+      <link>https://aimeetsbc.com/posts/did-i-kill-my-own-business/</link>
+      <guid isPermaLink="false">2976149ab93b646107e51b123e6b6bf34eb7b21f</guid>
+      <pubDate>Mon, 28 Dec 2026 20:35:00 GMT</pubDate>
+      <description>I built my own photo app instead of using Lightroom. So why wouldn't our customers build their own maintenance app instead of buying ours?</description>
+      <source url="https://aimeetsbc.com/rss.xml">ai meets bc</source>
+    </item>
     <item>
       <title>Model routing for LLMs with Azure OpenAI.</title>
       <link>https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/</link>
