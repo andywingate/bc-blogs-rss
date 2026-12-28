@@ -654,12 +654,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2026-12-28T08:41:52Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-28T08:41:52Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-28",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
@@ -1100,12 +1099,11 @@
   "site": "https://www.dvlprlife.com/"
  },
  "https://www.fajdiga.info/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 4,
-  "last_attempt": "2026-12-28T08:41:52Z",
   "last_error": "HTTP 415",
   "last_error_at": "2026-12-28T08:41:52Z",
-  "last_status": "415",
+  "last_status": "ok",
   "last_success": "2026-12-28",
   "name": "fajdiga.info",
   "newest_item": "2026-10-13",
