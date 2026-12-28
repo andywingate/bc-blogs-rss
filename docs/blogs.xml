@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 11:28:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:10:53 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Model routing for LLMs with Azure OpenAI.</title>
+      <link>https://demiliani.com/2026/12/28/model-routing-for-llms-with-azure-openai/</link>
+      <guid isPermaLink="false">d2f6d23157bdeb296a4f91adf47f21ce5dbb216a</guid>
+      <pubDate>Mon, 28 Dec 2026 14:10:53 GMT</pubDate>
+      <description>When creating real-world AI solutions, not every question needs your most powerful AI model. Model routing is a small decision … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>Smarter Cookie: Buy Ingredients Straight Onto Your D365 Business Central Project</title>
       <link>https://www.youtube.com/watch?v=dbpy_6RrNrQ</link>
