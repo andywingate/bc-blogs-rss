@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 11:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:28:28 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Smarter Cookie: Buy Ingredients Straight Onto Your D365 Business Central Project</title>
+      <link>https://www.youtube.com/watch?v=dbpy_6RrNrQ</link>
+      <guid isPermaLink="false">53fffe16f1e9dd96176923973b2ba7ebb0060bf8</guid>
+      <pubDate>Mon, 28 Dec 2026 11:28:28 GMT</pubDate>
+      <description>Every ingredient bought for the bake should land on the right tray. Buy materials and subcontractor work straight onto a project in Microsoft Dynamics 365 Business Central. Smarter Cookie Series: Projects 04 Recipe card summary: Creating purchase orders from project planning lines, the project…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
     <item>
       <title>Dear Microsoft, all I want for Business Central is this :)</title>
       <link>https://www.hougaard.com/dear-microsoft-all-i-want-for-business-central-is-this/</link>
