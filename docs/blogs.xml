@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 08:58:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:01:11 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Smarter Cookie: Price the Batch, Then Choose What Goes on the D365 Business Central Quote</title>
+      <link>https://www.youtube.com/watch?v=XVHgXmJs8_E</link>
+      <guid isPermaLink="false">423930e34b8a1cf27a9741f2e3929ea330947ed2</guid>
+      <pubDate>Mon, 28 Dec 2026 09:01:11 GMT</pubDate>
+      <description>One price for the whole tray, one per task, or cost plus a markup? Microsoft Dynamics 365 Business Central lets you price a project your way, then choose which lines the customer sees on the quote. Smarter Cookie Series: Projects 02 Recipe card summary: Project resource prices by task and by Unit…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
     <item>
       <title>Smarter Cookie: Three Recipes for Building Project Tasks in D365 Business Central</title>
       <link>https://www.youtube.com/watch?v=-2teX-Mc-Eg</link>
