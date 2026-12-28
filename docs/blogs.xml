@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 10:43:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:01:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Dear Microsoft, all I want for Business Central is this :)</title>
+      <link>https://www.hougaard.com/dear-microsoft-all-i-want-for-business-central-is-this/</link>
+      <guid isPermaLink="false">b8b87d33d51fed6bb32c6aa1fdb8429bf9c8156f</guid>
+      <pubDate>Mon, 28 Dec 2026 11:01:00 GMT</pubDate>
+      <description>It’s that time of year when kids are allowed to wish for things, so following that tradition, here are some of my wishes for Business Central. Check out the video:</description>
+      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
+    </item>
     <item>
       <title>Smarter Cookie: From Time Sheet to Invoice, Fresh Out of the D365 Business Central Oven</title>
       <link>https://www.youtube.com/watch?v=OmZQ2x5t_s8</link>
@@ -735,14 +743,6 @@
       <pubDate>Tue, 08 Dec 2026 03:48:04 GMT</pubDate>
       <description>An AI action in Business Central may perform several steps before it calls the model. It might collect document lines, remove sensitive fields, assemble instructions and prepare the response page.</description>
       <source url="https://rss.app/feeds/Er0fCokWibhzjMMt.xml">BCAIHUB (LinkedIn)</source>
-    </item>
-    <item>
-      <title>What happens if you install all the apps in Business Central?</title>
-      <link>https://www.hougaard.com/what-happens-if-you-install-all-the-apps-in-business-central/</link>
-      <guid isPermaLink="false">e4a77a5239b6ef73229f9529cbef0a9704a66984</guid>
-      <pubDate>Mon, 07 Dec 2026 11:01:00 GMT</pubDate>
-      <description>Do you know the little voice in the back of your head, that asks weird questions? This weekend my little voice asked “What happens if you install all the apps in Business Central”? I decided to try an the question, so I built a auto-app-installer that just kept installing apps. How this turned out…</description>
-      <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
   </channel>
 </rss>
