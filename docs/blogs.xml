@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 09:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:43:33 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Smarter Cookie: From Time Sheet to Invoice, Fresh Out of the D365 Business Central Oven</title>
+      <link>https://www.youtube.com/watch?v=OmZQ2x5t_s8</link>
+      <guid isPermaLink="false">8255eb9fe223c046aaf6ed91d4e12d6f05938204</guid>
+      <pubDate>Mon, 28 Dec 2026 10:43:33 GMT</pubDate>
+      <description>Every hour worked and every ingredient used should end up on the bill. Follow a batch of project work from time sheet to invoice in Microsoft Dynamics 365 Business Central. Smarter Cookie Series: Projects 03 Recipe card summary: Creating time sheets from project planning, submitting and approving…</description>
+      <source url="https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g">Smarter D365 (YouTube)</source>
+    </item>
     <item>
       <title>Smarter Cookie: Price the Batch, Then Choose What Goes on the D365 Business Central Quote</title>
       <link>https://www.youtube.com/watch?v=XVHgXmJs8_E</link>
