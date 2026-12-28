@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 129 sources in 24.0s.
+Fetched 129 sources in 19.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -15,6 +15,6 @@ Fetched 129 sources in 24.0s.
 | [Business Central explained](https://bc365.co/feed/) | 68 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 50 (auto-skipped) | HTTP 403 | 2026-12-26 |
-| [MSDyn365BC Archives - Never Stop Learning](https://never-stop-learning.de/category/microsoft/msdyn365bc/feed/) | 1 | ReadTimeout: HTTPSConnectionPool(host='never-stop-learning.de', port=443): Read timed out. (read timeout=15) | 2026-12-28 |
+| [SimonOfHH](https://simonofhh.tech/feed/) | 1 | ReadTimeout: HTTPSConnectionPool(host='simonofhh.tech', port=443): Read timed out. (read timeout=15) | 2026-12-28 |
 
 2 source(s) auto-skipped this run (retry every 24h).
