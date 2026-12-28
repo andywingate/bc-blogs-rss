@@ -736,13 +736,5 @@
       <description>Do you know the little voice in the back of your head, that asks weird questions? This weekend my little voice asked “What happens if you install all the apps in Business Central”? I decided to try an the question, so I built a auto-app-installer that just kept installing apps. How this turned out…</description>
       <source url="https://www.hougaard.com/feed/">hougaard.com</source>
     </item>
-    <item>
-      <title>Copilots &amp; Agents for BC #1: The CronusConf Chronicles – The Whole Story in 8 Agents.</title>
-      <link>https://demiliani.com/2026/12/07/copilots-agents-for-bc-1-the-cronusconf-chronicles-the-whole-story-in-8-agents/</link>
-      <guid isPermaLink="false">b453a2d1c8efd00bf02a3bfdad9bba7c78e07a79</guid>
-      <pubDate>Mon, 07 Dec 2026 08:27:07 GMT</pubDate>
-      <description>From large language models and Copilot Studio to production AI agents in Business Central. 🎪 The CronusConf Chronicles, part 1 … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
   </channel>
 </rss>
