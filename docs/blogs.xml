@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 11:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:47:01 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>How Do I: Automate Business Central Tasks with Copilot Studio Workflows?</title>
+      <link>https://thinkaboutit.be/2026/12/how-do-i-automate-business-central-tasks-with-copilot-studio-workflows/</link>
+      <guid isPermaLink="false">4995592856478fdf47fae63eb2da7a726443ed3b</guid>
+      <pubDate>Tue, 29 Dec 2026 11:47:01 GMT</pubDate>
+      <description>Recently, while preparing an Expert Session about the Business Central MCP Server, I started experimenting with automating recurring tasks using Microsoft Copilot. Most demonstrations of the Business Central MCP Server start with a user asking a question. But what if you find yourself asking the…</description>
+      <source url="https://thinkaboutit.be/feed/">think about IT</source>
+    </item>
     <item>
       <title>Sharing to learn. A test that passes even when Cancel saves the note</title>
       <link>https://techspheredynamics.com/2026/12/29/sharing-to-learn-business-central-wrapped-2026/</link>
