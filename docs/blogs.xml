@@ -792,13 +792,5 @@
       <description>If you only work with 1099s once a year, bookmark this one. Here’s what’s different for the 2026 forms you’ll send in January 2027, in plain language: The update matters to everyone, not just those paying tips. Microsoft has confirmed that its tax year 2026 regulatory update is coming in version…</description>
       <source url="https://cynthiapriebe.com/feed/">Sharing The Righter Way Cynthiapriebe.com</source>
     </item>
-    <item>
-      <title>Copilot Studio | The Switch That Breaks Environment Copy</title>
-      <link>http://www.theworkbench.blog/2026/12/copilot-studio-switch-that-breaks.html</link>
-      <guid isPermaLink="false">2af12c96aaef19f9a8f4e4bfd4ed68b1c216b4df</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>There is a switch in Microsoft Entra that will stop you from copying a Copilot Studio environment. It stops restores as well. It also stops brand new agents from getting an identity at all. You did not create the thing that switch belongs to, you have probably never opened it, and the error it…</description>
-      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
-    </item>
   </channel>
 </rss>
