@@ -752,13 +752,5 @@
       <description>There is a switch in Microsoft Entra that will stop you from copying a Copilot Studio environment. It stops restores as well. It also stops brand new agents from getting an identity at all. You did not create the thing that switch belongs to, you have probably never opened it, and the error it…</description>
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
-    <item>
-      <title>Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super</title>
-      <link>https://www.youtube.com/shorts/8624QSsJXWA</link>
-      <guid isPermaLink="false">5d6c55d15c03bb17f4197ea2374eeb50c3f0e215</guid>
-      <pubDate>Tue, 08 Dec 2026 05:48:10 GMT</pubDate>
-      <description>Use Copilot to get ready for your meetings and allow Work IQ and Business Central to get super specific in the information #Microsoft #Copilot#BusinessCentral #D365 #PowerPlatformPartner</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug">Mary Myers</source>
-    </item>
   </channel>
 </rss>
