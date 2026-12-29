@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 20:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:45:01 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>I Built a Business Central Agent — And Tried to Trick It</title>
+      <link>https://lubenheimer.com/business-central-custom-agent-price-increase-letters/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=business-central-custom-agent-price-increase-letters</link>
+      <guid isPermaLink="false">66a5077f2cd4c11a7f159eeccde4258fe341c08d</guid>
+      <pubDate>Tue, 29 Dec 2026 04:45:01 GMT</pubDate>
+      <description>Build a custom agent in Business Central that checks vendor price increase letters: agent screen explained, setup, a real test run and what it cost in credits.</description>
+      <source url="https://lubenheimer.com/feed/">Lubenheimer</source>
+    </item>
     <item>
       <title>Did I kill my own business?</title>
       <link>https://aimeetsbc.com/posts/did-i-kill-my-own-business/</link>
