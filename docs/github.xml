@@ -216,13 +216,5 @@
       <description>Fix pre-commit workflow action pinning compliance (#2496) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Replace `pre-commit/action` with direct installation and execution of pre-commit. Its composite action internally references…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Restore filename labels for inherent-permissions samples (#311)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/42c14dbbc3d09fed5bd174e79d92660ba738cb97</link>
-      <guid isPermaLink="false">3ad897e72c0003c0cb8ef4a99280a6897b2ad260</guid>
-      <pubDate>Tue, 08 Dec 2026 15:52:50 GMT</pubDate>
-      <description>Restore filename labels for inherent-permissions samples (#311) Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by: Copilot App &lt;223556219+Copilot@users.noreply.github.com&gt;</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
