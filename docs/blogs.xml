@@ -784,13 +784,5 @@
       <description>Hi, Readers.Today I would like to share an important update about Copilot in Business Central, as you might know, Microsoft introduced Suggest item substitutions with Copilot in Business Central 2024 release wave 2 (BC25). I also shared this feature in a previous post: Business Central 2024 wave 2…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
-    <item>
-      <title>Michael Irwin - What's new with Docker</title>
-      <link>https://www.buzzsprout.com/2032825/episodes/20241994-michael-irwin-what-s-new-with-docker</link>
-      <guid isPermaLink="false">374f178c2515ad642b921168e2c15556813aabd7</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
-      <description>Send us Fan Mail Michael Irwin, Principal Engineer on the DevRel team at Docker, explains what happened recently om the company. We dive into the trust-focused repositioning, going from agent isolation with Docker Sandboxes to trusted supply chains with Docker Hardened Images and a trusted…</description>
-      <source url="https://feeds.buzzsprout.com/2032825.rss">Window on Technology - Tobias Fenster (Podcast)</source>
-    </item>
   </channel>
 </rss>
