@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 16:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:16:42 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>2026 in Business Central: A Year of Learning, Discovery and Sharing the Righter Way</title>
+      <link>https://cynthiapriebe.com/2026-in-business-central-a-year-of-learning-discovery-and-sharing-the-righter-way/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=2026-in-business-central-a-year-of-learning-discovery-and-sharing-the-righter-way</link>
+      <guid isPermaLink="false">40ec5d422bc2405f36e0369342582375b595e515</guid>
+      <pubDate>Tue, 29 Dec 2026 17:16:42 GMT</pubDate>
+      <description>For me, 2026 was a year of downsizing space and up-sizing perspective. Moving to a new home on Lake Erie’s Catawba Island has given me a new view, both literally and figuratively. It’s a fitting backdrop for reflecting on another year of learning, discovery and Sharing the Righter Way™. You might…</description>
+      <source url="https://cynthiapriebe.com/feed/">Sharing The Righter Way Cynthiapriebe.com</source>
+    </item>
     <item>
       <title>The New Subcontracting Functionality in Business Central Version 29</title>
       <link>https://www.olofsimren.com/the-new-subcontracting-functionality-in-business-central-version-29/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-new-subcontracting-functionality-in-business-central-version-29</link>
