@@ -264,13 +264,5 @@
       <description>Add AL guidance for Service, Subscription Billing and Shopify (#294) * Add Business Central guidance for application-extensions Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Keep contract invoice guidance focused on sales headers Co-authored-by: Copilot…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>Add AL review guidance for Finance extensions (#299)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/4602762aa0af56b6495576741b6a20b6b3c5db25</link>
-      <guid isPermaLink="false">c63067e7bb4d6af6a3bae843f8695a1f29ad7d32</guid>
-      <pubDate>Tue, 08 Dec 2026 14:16:39 GMT</pubDate>
-      <description>Add AL review guidance for Finance extensions (#299) * Add Business Central guidance for finance-extensions Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Clarify Finance fixture worklist checks Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; ---------…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
