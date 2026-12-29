@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:35:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Sharing to learn. A test that passes even when Cancel saves the note</title>
+      <link>https://techspheredynamics.com/2026/12/29/sharing-to-learn-business-central-wrapped-2026/</link>
+      <guid isPermaLink="false">d03e03610654d8dc70b03a59853c5a4d3c45eda6</guid>
+      <pubDate>Tue, 29 Dec 2026 11:35:00 GMT</pubDate>
+      <description>On 3 May I wrote about how AI agents can use BCQuality, Microsoft’s collection of development practices for Business Central. It became the most viewed article on TechSphere Dynamics this year, with 1,458 views by 28 December. In December I wanted to take that idea into a workshop. What would you…</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
     <item>
       <title>Isolation Levels Reach IsolatedStorage and Queries in AL 18.0</title>
       <link>https://ssosic.com/ai-claude-and-copilot/isolation-levels-reach-isolatedstorage-and-queries-in-al-18-0/</link>
