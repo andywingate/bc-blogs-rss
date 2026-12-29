@@ -272,13 +272,5 @@
       <description>Add AL review guidance for Finance extensions (#299) * Add Business Central guidance for finance-extensions Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Clarify Finance fixture worklist checks Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; ---------…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>Add AL guidance for data imports and document integrations (#298)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/cbf371a42b77885dc7d5faa64a4d7af61fffb465</link>
-      <guid isPermaLink="false">e0ef955527bfb3d3af20571d2c3ec136013ad505</guid>
-      <pubDate>Tue, 08 Dec 2026 14:04:16 GMT</pubDate>
-      <description>Add AL guidance for data imports and document integrations (#298) * Add Business Central guidance for document-integrations Co-authored-by: Copilot &lt;223556219+Copilot@users.noreply.github.com&gt; * Address document integration review feedback Co-authored-by: Copilot…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
