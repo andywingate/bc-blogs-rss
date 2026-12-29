@@ -6,13 +6,13 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:57:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:23:03 GMT</lastBuildDate>
     <ttl>30</ttl>
     <item>
-      <title>D365 Business Central Smarter Cookie: Can AI Map Your Chart of Accounts?</title>
+      <title>D365 Business Central Smarter Cookie: AI Prompts to Copy for Your Chart of Accounts</title>
       <link>https://www.smarterd365.com/blog/d365-business-central-smarter-cookie-can-ai-map-your-chart-of-accounts</link>
-      <guid isPermaLink="false">ac936ada28193e896703834060633622448b866c</guid>
-      <pubDate>Tue, 29 Dec 2026 09:57:03 GMT</pubDate>
+      <guid isPermaLink="false">7bb465ff698f3b6ea8ed884d6e6c8ccdc511818b</guid>
+      <pubDate>Tue, 29 Dec 2026 10:23:03 GMT</pubDate>
       <description>I gave AI an old chart of accounts and asked for a smarter batch for Business Central. It came back with 82. The totals matched to the pound. It looked perfectly baked. Then the accountant in me took a bite.</description>
       <source url="https://www.smarterd365.com/rss.xml">Smarter D365 Blog</source>
     </item>
