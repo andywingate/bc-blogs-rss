@@ -49,6 +49,14 @@
       <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
     </item>
     <item>
+      <title>Running llmman locally on a MacBook with GitHub Copilot and Claude Code, even behind Zscaler</title>
+      <link>https://tobiasfenster.io/running-llmman-locally-on-a-macbook-with-github-copilot-and-claude-code</link>
+      <guid isPermaLink="false">cb36c4d8617e92b49764ac0c269d68da7c1dd80e</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      <description>At the beginning of the year, I shared some lessons about using a local model with an AI coding assistant on an ARM-based Windows laptop. This time, I am on a MacBook and the tool is llmman , which downloads models, runs them locally and offers them through an API that speaks the Ollama, OpenAI…</description>
+      <source url="https://tobiasfenster.io/feed.xml">Tobias Fenster (Blog)</source>
+    </item>
+    <item>
       <title>Smarter Cookie: Buy Ingredients Straight Onto Your D365 Business Central Project</title>
       <link>https://www.youtube.com/watch?v=dbpy_6RrNrQ</link>
       <guid isPermaLink="false">53fffe16f1e9dd96176923973b2ba7ebb0060bf8</guid>
