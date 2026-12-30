@@ -168,13 +168,5 @@
       <description>Update signing tool and log its exit code (#2492) &lt;!-- copilot-assessment:v1 --&gt; ### Agent assessment Self-reported assessment, not an independent review. Assessed revision: `898db75b364ddb926c5e3028ee6e3fc8e89a0f1b` | Dimension | Assessment | Rationale | |---|---|---| | Change confidence | 9/10 |…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Update default BCQuality content to v1.11 (#2500)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/fb2ab1718b1918283f68dd551bd2087b504be27b</link>
-      <guid isPermaLink="false">677a1b290425b51e0ac956d098f0f5c5a42f25be</guid>
-      <pubDate>Wed, 09 Dec 2026 10:45:03 GMT</pubDate>
-      <description>Update default BCQuality content to v1.11 (#2500) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Bump the centralized `BCQuality.version` default from `1.7` to `1.11`, so AL-Go uses the fixed [BCQuality `v1.11`…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
