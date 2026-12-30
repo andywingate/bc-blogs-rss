@@ -200,13 +200,5 @@
       <description>Bump the external-dependencies group across 3 directories with 3 updates (#2499) Bumps the external-dependencies group with 3 updates in the /.github/workflows directory: [actions/setup-node](https://github.com/actions/setup-node),…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Isolate build resources and cleanup on shared Docker hosts (#2483)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/1d518d97b613d54359b0f78ad75e8608931d5d83</link>
-      <guid isPermaLink="false">cdcef76079d28564972aefbd772ef2d8bbd1aca0</guid>
-      <pubDate>Wed, 09 Dec 2026 08:29:17 GMT</pubDate>
-      <description>Isolate build resources and cleanup on shared Docker hosts (#2483) ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Give each build job a unique GUID-based container/compiler-folder name, persisted across its steps, so parallel build modes no…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
