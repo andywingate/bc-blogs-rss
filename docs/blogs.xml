@@ -784,13 +784,5 @@
       <description>For a long time, working with agents in AL has meant having a person next to every step: to launch them, to validate what they did, and to review the result. With ALDC on Claude Code I wanted to take another step: from a set of assisted agents to an agent factory. A factory that […]</description>
       <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
     </item>
-    <item>
-      <title>Dynamics 365 Business Central: Item substitution suggestions with Copilot are no longer available (Starting December 2, 2026)</title>
-      <link>https://yzhums.com/77838/</link>
-      <guid isPermaLink="false">ebcaf016e234d498f79abbf2ac38331d15de94a5</guid>
-      <pubDate>Wed, 09 Dec 2026 07:17:09 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share an important update about Copilot in Business Central, as you might know, Microsoft introduced Suggest item substitutions with Copilot in Business Central 2024 release wave 2 (BC25). I also shared this feature in a previous post: Business Central 2024 wave 2…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
   </channel>
 </rss>
