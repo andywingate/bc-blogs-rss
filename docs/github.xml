@@ -152,13 +152,5 @@
       <description>knowledge(sales-purchase): posting checks must accept credit documents the system creates (#312) * knowledge(sales-purchase): posting checks must accept credit documents the system creates (Cancel/Correct) * knowledge(sales-purchase): admit E-Document Check helpers with credit-document rules into…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>Add missing settings to JSON schema (#2451)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/da51dc4cc0dfc1b0eea35ab154cfb29196022220</link>
-      <guid isPermaLink="false">9a56f1b75fd1c2cf1c50c0b6d87792feb156ab18</guid>
-      <pubDate>Wed, 09 Dec 2026 13:53:57 GMT</pubDate>
-      <description>Add missing settings to JSON schema (#2451) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Several supported settings were documented but absent from the JSON schema. Add definitions for the analyzer flags, CI/CD branch filters,…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
