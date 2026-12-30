@@ -6,8 +6,24 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 17:16:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:35:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>My 2026 in 70 seconds</title>
+      <link>https://techspheredynamics.com/2026/12/30/my-2026-in-70-seconds/</link>
+      <guid isPermaLink="false">a4bad2653a148e1f38751497f48b49d3280bc563</guid>
+      <pubDate>Wed, 30 Dec 2026 07:35:00 GMT</pubDate>
+      <description>In January we opened the first BC Winter Fest in Valencia. In October I was in Paris for Directions EMEA. This video covers what happened in between, and a little more: 25 milestones, with a short stop at the ones I want to remember. Thirteen stages The list goes from local meetups to…</description>
+      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
+    </item>
+    <item>
+      <title>Installment Payments in Business Central Shouldn’t Require a Spreadsheet</title>
+      <link>https://www.apcdynamics.com/articles/installment-payments-in-business-central-shouldnt-require-a-spreadsheet/</link>
+      <guid isPermaLink="false">53cecafb0fe35a5611ae5f19f81e119e242782ba</guid>
+      <pubDate>Wed, 30 Dec 2026 07:33:31 GMT</pubDate>
+      <description>Written by Alex Chow of APC Dynamics Overview If you’ve ever had to manage a 30/30/40 payment plan for a single invoice in Business Central, you already know the problem. Business Central only lets you assign one payment term to a transaction. One invoice, one due date. That’s it. When a customer…</description>
+      <source url="https://www.apcdynamics.com/articles/feed/">Confessions of a Dynamics 365 Business Central Consultant</source>
+    </item>
     <item>
       <title>2026 in Business Central: A Year of Learning, Discovery and Sharing the Righter Way</title>
       <link>https://cynthiapriebe.com/2026-in-business-central-a-year-of-learning-discovery-and-sharing-the-righter-way/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=2026-in-business-central-a-year-of-learning-discovery-and-sharing-the-righter-way</link>
