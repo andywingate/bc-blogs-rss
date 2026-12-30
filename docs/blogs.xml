@@ -784,13 +784,5 @@
       <description>Business Central now ships with a […]</description>
       <source url="https://msdynamicsblogs.com/feed/">MS Dynamics Blogs (Dynamics Insights)</source>
     </item>
-    <item>
-      <title>Extension Management Gets Two Practical Upgrades in Business Central</title>
-      <link>http://mohana-dynamicsnav.blogspot.com/2026/12/extension-management-gets-two-practical.html</link>
-      <guid isPermaLink="false">e9238ae17bc6ce6c861223cc81d346e56356fd51</guid>
-      <pubDate>Wed, 09 Dec 2026 10:00:18 GMT</pubDate>
-      <description>Microsoft has shipped two changes to extension management in Business Central online. Both are live in production globally, and both came out of partner and customer feedback. The first shortens the wait when you are stuck behind a product bug. Application hotfixes now appear as an available app…</description>
-      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
-    </item>
   </channel>
 </rss>
