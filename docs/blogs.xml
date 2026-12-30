@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 07:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:10:18 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>What a year of AI projects taught me.</title>
+      <link>https://demiliani.com/2026/12/30/what-a-year-of-ai-projects-taught-me/</link>
+      <guid isPermaLink="false">f186effbd7a203346168031659a7a45edfa86019</guid>
+      <pubDate>Wed, 30 Dec 2026 09:10:18 GMT</pubDate>
+      <description>The end of the year is a good moment to stop and look back. In 2026 I analyzed and worked … More</description>
+      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
+    </item>
     <item>
       <title>My 2026 in 70 seconds</title>
       <link>https://techspheredynamics.com/2026/12/30/my-2026-in-70-seconds/</link>
