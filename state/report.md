@@ -1,6 +1,6 @@
 # Aggregator run
 
-Fetched 129 sources in 8.0s.
+Fetched 129 sources in 7.7s.
 
 | Output | Items | Sources OK |
 |---|---|---|
@@ -15,18 +15,18 @@ Fetched 129 sources in 8.0s.
 | [Business Central explained](https://bc365.co/feed/) | 69 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
 | [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 51 (auto-skipped) | HTTP 403 | 2026-12-26 |
-| [Gurdeep Bahra](https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg) | 4 | HTTP 503 | 2026-12-30 |
-| [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | 4 | HTTP 503 | 2026-12-30 |
-| [Tek Na Msangi](https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w) | 4 | HTTP 503 | 2026-12-30 |
-| [B Central with Jenn Claridge](https://www.youtube.com/feeds/videos.xml?channel_id=UCSECDNqknRGCI2gz4I4IIbA) | 4 | HTTP 503 | 2026-12-30 |
-| [Areopa webinars](https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ) | 4 | HTTP 503 | 2026-12-30 |
-| [Mariano Gomez](https://www.youtube.com/feeds/videos.xml?channel_id=UCWrnDvyh6bgqmXFPRkhYT9g) | 4 | HTTP 503 | 2026-12-30 |
-| [I use dynamics](https://www.youtube.com/feeds/videos.xml?channel_id=UCh_cFVrtqXrO23nq-geNV1Q) | 4 | HTTP 503 | 2026-12-30 |
-| [Dynamics Corner (Videos)](https://www.youtube.com/feeds/videos.xml?channel_id=UCiC0ZMYcrfBCUIicN1DwbJQ) | 4 | HTTP 503 | 2026-12-30 |
-| [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | 4 | HTTP 503 | 2026-12-30 |
-| [Smarter D365 (YouTube)](https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g) | 4 | HTTP 503 | 2026-12-30 |
-| [saurav dhyani](https://www.youtube.com/feeds/videos.xml?channel_id=UC2SnEeamdCLN98MXFprKd_w) | 2 | HTTP 503 | 2026-12-30 |
-| [Steve Endow](https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ) | 2 | HTTP 503 | 2026-12-30 |
-| [Stefan Maron (Videos)](https://www.youtube.com/feeds/videos.xml?channel_id=UC96RLsspoArRJu6dhwkOsWQ) | 1 | HTTP 503 | 2026-12-30 |
+| [Gurdeep Bahra](https://www.youtube.com/feeds/videos.xml?channel_id=UCA21QVzmUFJy0KGDta65jmg) | 5 | HTTP 503 | 2026-12-30 |
+| [Microsoft Dynamics 365 Business Central](https://www.youtube.com/feeds/videos.xml?channel_id=UCLErzd6kpQ0DAJSGsGjtxbA) | 5 | HTTP 503 | 2026-12-30 |
+| [Tek Na Msangi](https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w) | 5 | HTTP 503 | 2026-12-30 |
+| [B Central with Jenn Claridge](https://www.youtube.com/feeds/videos.xml?channel_id=UCSECDNqknRGCI2gz4I4IIbA) | 5 | HTTP 503 | 2026-12-30 |
+| [Areopa webinars](https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ) | 5 | HTTP 503 | 2026-12-30 |
+| [Mariano Gomez](https://www.youtube.com/feeds/videos.xml?channel_id=UCWrnDvyh6bgqmXFPRkhYT9g) | 5 | HTTP 503 | 2026-12-30 |
+| [I use dynamics](https://www.youtube.com/feeds/videos.xml?channel_id=UCh_cFVrtqXrO23nq-geNV1Q) | 5 | HTTP 503 | 2026-12-30 |
+| [Dynamics Corner (Videos)](https://www.youtube.com/feeds/videos.xml?channel_id=UCiC0ZMYcrfBCUIicN1DwbJQ) | 5 | HTTP 503 | 2026-12-30 |
+| [Mary Myers](https://www.youtube.com/feeds/videos.xml?channel_id=UCm3J0j9IPJAyfBzTVd795ug) | 5 | HTTP 503 | 2026-12-30 |
+| [Smarter D365 (YouTube)](https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXk7OWUySqky2XbZXaVf00g) | 5 | HTTP 503 | 2026-12-30 |
+| [saurav dhyani](https://www.youtube.com/feeds/videos.xml?channel_id=UC2SnEeamdCLN98MXFprKd_w) | 3 | HTTP 503 | 2026-12-30 |
+| [Steve Endow](https://www.youtube.com/feeds/videos.xml?channel_id=UCsP1S8tZ1qZX8PJTubGIDVQ) | 3 | HTTP 503 | 2026-12-30 |
+| [Stefan Maron (Videos)](https://www.youtube.com/feeds/videos.xml?channel_id=UC96RLsspoArRJu6dhwkOsWQ) | 2 | HTTP 503 | 2026-12-30 |
 
 2 source(s) auto-skipped this run (retry every 24h).
