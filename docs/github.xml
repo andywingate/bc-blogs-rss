@@ -160,13 +160,5 @@
       <description>Add missing settings to JSON schema (#2451) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Several supported settings were documented but absent from the JSON schema. Add definitions for the analyzer flags, CI/CD branch filters,…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Add top-level token permissions to issue workflows (#2446)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/e424a39f3015870f95841f0ef708ece68f7a11c1</link>
-      <guid isPermaLink="false">764f07ce0637961be5d22ab431cefe322bf1cd4c</guid>
-      <pubDate>Wed, 09 Dec 2026 13:28:31 GMT</pubDate>
-      <description>Add top-level token permissions to issue workflows (#2446) ### ❔What, Why &amp; How Fixes the Scorecard **Token-Permissions** code scanning alerts [#2264](https://github.com/microsoft/AL-Go/security/code-scanning/2264) (`AiIssueTriager.yml`) and…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
