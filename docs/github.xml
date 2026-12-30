@@ -192,13 +192,5 @@
       <description>Bump @github/copilot from 1.0.114 to 1.0.118 in /Actions (#2494) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.114 to 1.0.118. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Bump the external-dependencies group across 3 directories with 3 upda…</title>
-      <link>https://github.com/microsoft/AL-Go/commit/76f6226a31d1fcc2893b217d150320d8300495b6</link>
-      <guid isPermaLink="false">a0401d16cf36c19b9e16ad4b80013d731e1c8ec0</guid>
-      <pubDate>Wed, 09 Dec 2026 08:39:36 GMT</pubDate>
-      <description>Bump the external-dependencies group across 3 directories with 3 updates (#2499) Bumps the external-dependencies group with 3 updates in the /.github/workflows directory: [actions/setup-node](https://github.com/actions/setup-node),…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
