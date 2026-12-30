@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 13:08:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:03:14 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Blog Posts for 2026 (Dynamics 365 Lab)</title>
+      <link>https://yzhums.com/78094/</link>
+      <guid isPermaLink="false">15bb0df8881b8e312f69dbabf6cb55c628d909ab</guid>
+      <pubDate>Wed, 30 Dec 2026 23:03:14 GMT</pubDate>
+      <description>Another year, another collection of Business Central blog posts!2026 has been a busy but rewarding year. I’ve continued exploring Microsoft Dynamics 365 Business Central, testing new features, trying out different development approaches, and sharing what I’ve learned along the way. I hope some of…</description>
+      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
+    </item>
     <item>
       <title>Copilot Credit Packs Lose Their Discount on January 1</title>
       <link>https://lubenheimer.com/copilot-credit-pack-price-january-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilot-credit-pack-price-january-2027</link>
