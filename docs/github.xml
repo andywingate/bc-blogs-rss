@@ -176,13 +176,5 @@
       <description>Update default BCQuality content to v1.11 (#2500) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Bump the centralized `BCQuality.version` default from `1.7` to `1.11`, so AL-Go uses the fixed [BCQuality `v1.11`…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Prepare BCQuality v1.11 content release (#313)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/39daa488c3eb2bb5ecf90df519a3768d8abe69ec</link>
-      <guid isPermaLink="false">dd955133aecbb041ff69684be9987d057d7ffc5f</guid>
-      <pubDate>Wed, 09 Dec 2026 09:16:07 GMT</pubDate>
-      <description>Prepare BCQuality v1.11 content release (#313) Align shipped coverage and routing, reconcile contributor credits, and document the pre-bump release checklist before setting both plugin manifests to 1.11.0. Co-authored-by: Jesper Schulz-Wedde &lt;jesper.schulzwedde@microsoft.com&gt; Co-authored-by:…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
