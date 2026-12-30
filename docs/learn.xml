@@ -840,13 +840,5 @@
       <description>Responsible AI FAQs provide information about the AI technology used in Business Central, along with key considerations and details about how the AI is used, how it was tested and evaluated, and any specific limitations.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
-    <item>
-      <title>Reconcile bank accounts - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately</link>
-      <guid isPermaLink="false">1c6afab4c3d7c21d6b042a68fd1a61f40a14f6aa</guid>
-      <pubDate>Wed, 09 Dec 2026 19:04:00 GMT</pubDate>
-      <description>Learn how to reconcile transactions in Business Central with transactions in statements from your bank.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
   </channel>
 </rss>
