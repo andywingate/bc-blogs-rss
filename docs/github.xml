@@ -168,13 +168,5 @@
       <description>Add top-level token permissions to issue workflows (#2446) ### ❔What, Why &amp; How Fixes the Scorecard **Token-Permissions** code scanning alerts [#2264](https://github.com/microsoft/AL-Go/security/code-scanning/2264) (`AiIssueTriager.yml`) and…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Improve file handling in Update AL-Go System Files (#2273)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/540b9d005fc61ad35db5640110fa051dbe9d8143</link>
-      <guid isPermaLink="false">f670c1fdd3f25cf35b31687f94c9944bbfc6e583</guid>
-      <pubDate>Wed, 09 Dec 2026 13:13:52 GMT</pubDate>
-      <description>Improve file handling in Update AL-Go System Files (#2273) ### What, Why &amp; How Custom-template `customALGoFiles` settings previously took effect in consumer repositories only after a later update. Also, files present in the original AL-Go template but absent from the custom template were not…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
