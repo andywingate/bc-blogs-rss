@@ -6,8 +6,16 @@
     <description>D365 BC Repo Commits: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/github.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 10:52:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:59:02 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bump @github/copilot from 1.0.122 to 1.0.129 in /Actions (#2522)</title>
+      <link>https://github.com/microsoft/AL-Go/commit/32c12642d0d3d87a61f579a35afbaceff6a4ca6b</link>
+      <guid isPermaLink="false">95b0fb295ed8f9bda2d2f5ac5faa6679e7aa7657</guid>
+      <pubDate>Wed, 30 Dec 2026 10:59:02 GMT</pubDate>
+      <description>Bump @github/copilot from 1.0.122 to 1.0.129 in /Actions (#2522) Bumps [@github/copilot](https://github.com/github/copilot-cli) from 1.0.122 to 1.0.129. &lt;details&gt; &lt;summary&gt;Release notes&lt;/summary&gt; &lt;p&gt;&lt;em&gt;Sourced from &lt;a href="https://github.com/github/copilot-cli/releases"&gt;@​github/copilot's…</description>
+      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
+    </item>
     <item>
       <title>Bump the external-dependencies group across 3 directories with 4 upda…</title>
       <link>https://github.com/microsoft/AL-Go/commit/77956814458469dd4bb60c51ff301e5ef6e8a426</link>
