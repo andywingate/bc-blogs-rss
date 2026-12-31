@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:05:08 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Happy New Year 2027</title>
+      <link>http://mohana-dynamicsnav.blogspot.com/2026/12/happy-new-year-2027.html</link>
+      <guid isPermaLink="false">bc4202077b020bd1173018061050c4ee892a2108</guid>
+      <pubDate>Thu, 31 Dec 2026 18:05:08 GMT</pubDate>
+      <description>What 2026 looked like from here Three things stood out this year, and none of them were features. AI stopped being a demo topic. For a while, the conversation about AI in Business Central was mostly “look what it can do.” This year the questions got harder and better. Where does the data come…</description>
+      <source url="https://mohana-dynamicsnav.blogspot.com/feeds/posts/default?alt=rss">Mohana's D365 Business Central &amp; NAV Blog</source>
+    </item>
     <item>
       <title>Business Central Trivia: What’s New for 2027</title>
       <link>https://www.dvlprlife.com/2026/12/business-central-trivia-whats-new-for-2027/</link>
