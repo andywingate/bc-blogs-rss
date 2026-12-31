@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 23:03:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>2026 in Review: Six Rooms, Thirty-Two Posts, and a big THANK YOU!</title>
+      <link>http://www.theworkbench.blog/2026/12/2026-in-review-six-rooms-thirty-two.html</link>
+      <guid isPermaLink="false">44990f7f6c718df201aada2e47b1bd6d3e9f6be5</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Somewhere over the Atlantic at the end of April, on my way from Spain to Orlando, I finally did the arithmetic on what I'd signed myself up for this year, and the numbers were not reassuring. Two conferences, two continents, a birthday dinner in Budapest, and more hours over the Atlantic than I…</description>
+      <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
+    </item>
     <item>
       <title>Blog Posts for 2026 (Dynamics 365 Lab)</title>
       <link>https://yzhums.com/78094/</link>
