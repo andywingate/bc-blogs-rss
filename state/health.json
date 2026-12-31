@@ -872,11 +872,12 @@
   "site": "https://www.linkedin.com/newsletters/d365bc-sustainability-7051195642722885632/"
  },
  "https://shawnblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2026-12-31T08:30:24Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='shawnblogs.com', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2026-12-23T22:57:17Z",
-  "last_status": "ok",
+  "last_error_at": "2026-12-31T08:30:24Z",
+  "last_status": "error",
   "last_success": "2026-12-31",
   "name": "Shawn Sissenwein",
   "newest_item": "2025-08-20",
