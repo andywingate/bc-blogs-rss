@@ -784,13 +784,5 @@
       <description>💡 What Really Powers Business Central Online 💡 Business Central Online is often seen as a black box. You don't worry about the infrastructure, Microsoft does. But what is inside that box, and why does it matter for your development, your migrations and your cloud readiness? Duilio Tacconi and…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
     </item>
-    <item>
-      <title>CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.</title>
-      <link>https://demiliani.com/2026/12/10/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises/</link>
-      <guid isPermaLink="false">a339bfa92f6dec9a07c646e597cbcc96546b8e93</guid>
-      <pubDate>Thu, 10 Dec 2026 07:01:12 GMT</pubDate>
-      <description>On December 8, 2026, as part of the December Patch Tuesday, Microsoft released a fix for CVE-2026-142748, a critical remote … More</description>
-      <source url="https://demiliani.com/feed/">Stefano Demiliani</source>
-    </item>
   </channel>
 </rss>
