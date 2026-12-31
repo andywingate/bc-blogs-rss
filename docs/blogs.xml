@@ -776,13 +776,5 @@
       <description>Four AL copilots that turn the Cronus Events brief into projects, sessions and an agenda in Business Central, with structured output and tool calling. The post Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself first appeared on Katson.com | MVP .</description>
       <source url="https://katson.com/feed/">Katson.com</source>
     </item>
-    <item>
-      <title>20261207 - Inside the Engine Room Demystifying Business Central Online Infrastructure</title>
-      <link>https://www.youtube.com/watch?v=qTZ3g75n9lk</link>
-      <guid isPermaLink="false">e89524b879fd9622b92a215f1a265d061aeb6f54</guid>
-      <pubDate>Thu, 10 Dec 2026 12:27:39 GMT</pubDate>
-      <description>💡 What Really Powers Business Central Online 💡 Business Central Online is often seen as a black box. You don't worry about the infrastructure, Microsoft does. But what is inside that box, and why does it matter for your development, your migrations and your cloud readiness? Duilio Tacconi and…</description>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCWL0RbbT6ILzzCd6Ix7t0AQ">Areopa webinars</source>
-    </item>
   </channel>
 </rss>
