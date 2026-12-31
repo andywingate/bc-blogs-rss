@@ -792,53 +792,5 @@
       <description>Learn how to use Business Central preview sandboxes to test upcoming features and prepare for major updates, including early access update risks.</description>
       <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
     </item>
-    <item>
-      <title>Configure Copilot and agent capabilities - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/enable-ai</link>
-      <guid isPermaLink="false">943045812fa2593dba32e343657ed3996665cf2a</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Learn how to control Copilot and agent features in Business Central, including deactivation, user access, and data governance controls.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Copilot and agents country/region availability and supported languages - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-agents-region-language-availability</link>
-      <guid isPermaLink="false">8857c4605bfcb0dc6144a46cdf1d1bb712327bb8</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Learn how geographic availability, language support, and environment localization determine access to Copilot and agent features in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Copilot FAQ - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-overview</link>
-      <guid isPermaLink="false">40e1312d857731338fd37e785118f2868db4c5be</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>This article answers common questions about Copilot in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Welcome to Microsoft Dynamics 365 Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/welcome</link>
-      <guid isPermaLink="false">325ea60e068148f9a940d5007ff25966f41234c4</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Learn about capabilities and work scenarios in Business Central that help companies manage their business, including finance, manufacturing, sales, shipping, project management, services, and more.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Business Central AI - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/ai-in-bc</link>
-      <guid isPermaLink="false">20b6403c3401534b8380ca47204325a08f0cf593</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Get an overview of the powerful AI capabilities in Business Central.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
-    <item>
-      <title>Responsible AI FAQs for Dynamics 365 Business Central - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/responsible-ai-overview</link>
-      <guid isPermaLink="false">1f62a5a02f4d3300aec5646aec83c753d8ef3258</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:00 GMT</pubDate>
-      <description>Responsible AI FAQs provide information about the AI technology used in Business Central, along with key considerations and details about how the AI is used, how it was tested and evaluated, and any specific limitations.</description>
-      <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
-    </item>
   </channel>
 </rss>
