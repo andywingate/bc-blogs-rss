@@ -128,21 +128,5 @@
       <description>Skip PR warning comparison when no baseline build exists (#2503) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; When a target branch has no successful CI/CD build, AL-Go uses run ID `0` to indicate that no baseline exists. With `failOn:…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Clarify leaf report shape in DO and domain/snapshot discovery in READ…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/f42e4585f2c1e88b7e6aca5725e2979cc1b25ba7</link>
-      <guid isPermaLink="false">051af23b298a577124e2853ce6c15b28f614f1d8</guid>
-      <pubDate>Thu, 10 Dec 2026 13:07:22 GMT</pubDate>
-      <description>Clarify leaf report shape in DO and domain/snapshot discovery in READ (#316) Carries the reviewed content of #315 (head fe64057) onto main. #315 was stacked on #314 and merged into #314's branch after #314 had already landed, so its changes never reached main. Only skills/do.md and skills/read.md…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
-    <item>
-      <title>Measure and improve how agents discover knowledge (ADO 663696) (#314)</title>
-      <link>https://github.com/microsoft/BCQuality/commit/caa0c5638310709f993d1da9c107960c30e2414c</link>
-      <guid isPermaLink="false">bb085f824467b17e2f592e9b24a46ce290776d6b</guid>
-      <pubDate>Thu, 10 Dec 2026 13:03:11 GMT</pubDate>
-      <description>Measure and improve how agents discover knowledge (ADO 663696) (#314) * Add opt-in knowledge discovery measurement (ADO 663696, step 1) Retrieval helpers append deterministic trace records when BCQUALITY_DISCOVERY_TRACE is set; output and contracts are unchanged. Measure-KnowledgeDiscovery…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
