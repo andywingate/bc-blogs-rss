@@ -144,13 +144,5 @@
       <description>Measure and improve how agents discover knowledge (ADO 663696) (#314) * Add opt-in knowledge discovery measurement (ADO 663696, step 1) Retrieval helpers append deterministic trace records when BCQUALITY_DISCOVERY_TRACE is set; output and contracts are unchanged. Measure-KnowledgeDiscovery…</description>
       <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
     </item>
-    <item>
-      <title>knowledge(sales-purchase): posting checks must accept credit document…</title>
-      <link>https://github.com/microsoft/BCQuality/commit/04d49a5d017651a7671221f9ada2906e604bfa33</link>
-      <guid isPermaLink="false">86c84dd1aca5afe58a67000a1cbd8a8f0c92d334</guid>
-      <pubDate>Thu, 10 Dec 2026 10:53:01 GMT</pubDate>
-      <description>knowledge(sales-purchase): posting checks must accept credit documents the system creates (#312) * knowledge(sales-purchase): posting checks must accept credit documents the system creates (Cancel/Correct) * knowledge(sales-purchase): admit E-Document Check helpers with credit-document rules into…</description>
-      <source url="https://github.com/microsoft/BCQuality/commits/main.atom">Recent Commits to BCQuality:main</source>
-    </item>
   </channel>
 </rss>
