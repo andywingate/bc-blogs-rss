@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Business Central Trivia: What’s New for 2027</title>
+      <link>https://www.dvlprlife.com/2026/12/business-central-trivia-whats-new-for-2027/</link>
+      <guid isPermaLink="false">b2603947cdb3d231f0b78344cd063d78c85fed7b</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Business Central Trivia starts 2027 with a daily crossword, a daily word search, 25 new badges, and a new design.</description>
+      <source url="https://www.dvlprlife.com/feed.xml">DvlprLife.com</source>
+    </item>
     <item>
       <title>2026 in Review: Six Rooms, Thirty-Two Posts, and a big THANK YOU!</title>
       <link>http://www.theworkbench.blog/2026/12/2026-in-review-six-rooms-thirty-two.html</link>
