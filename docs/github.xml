@@ -120,13 +120,5 @@
       <description>Normalize warning paths using per-build repository roots (#2502) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; Existing AL1025 warnings can appear new when their messages embed different hosted/self-hosted checkout paths. Record the…</description>
       <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
     </item>
-    <item>
-      <title>Skip PR warning comparison when no baseline build exists (#2503)</title>
-      <link>https://github.com/microsoft/AL-Go/commit/ecc47346db1ee2049484317006a4495ecd3ef598</link>
-      <guid isPermaLink="false">233cff40b66ee1fbddc8beaa93cb53f9e31e553e</guid>
-      <pubDate>Fri, 11 Dec 2026 14:25:56 GMT</pubDate>
-      <description>Skip PR warning comparison when no baseline build exists (#2503) ### ❔What, Why &amp; How &lt;!-- Include description of the changes that will help reviewers in their task --&gt; When a target branch has no successful CI/CD build, AL-Go uses run ID `0` to indicate that no baseline exists. With `failOn:…</description>
-      <source url="https://github.com/microsoft/AL-Go/commits/main.atom">Recent Commits to AL-Go:main</source>
-    </item>
   </channel>
 </rss>
