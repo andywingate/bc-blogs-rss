@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 16.5s.
+Fetched 129 sources in 6.6s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 92 | 120/123 |
+| blogs | 92 | 119/123 |
 | learn | 93 | 2/2 |
 | github | 14 | 6/6 |
 
@@ -15,6 +15,7 @@ Fetched 129 sources in 16.5s.
 | [Business Central explained](https://bc365.co/feed/) | 72 (auto-skipped) | not a feed (SAXParseException) | 2026-12-08 |
 | [JAVIER ARMESTO](https://javiarmesto.substack.com/feed) | 54 (auto-skipped) | HTTP 403 | 2026-12-26 |
 | [Digital Revolution Awards](https://www.digitalrevolutionawards.com/feed/) | 53 (auto-skipped) | HTTP 403 | never |
-| [hougaard.com](https://www.hougaard.com/feed/) | 1 | ReadTimeout: HTTPSConnectionPool(host='www.hougaard.com', port=443): Read timed out. (read timeout=15) | 2027-01-01 |
+| [Katson.com](https://katson.com/feed/) | 1 | not a feed (SAXParseException) | 2027-01-01 |
+| [Kauffmann @ Dynamics 365 Business Central](https://www.kauffmann.nl/feed/) | 1 | not a feed (SAXParseException) | 2027-01-01 |
 
 2 source(s) auto-skipped this run (retry every 24h).
