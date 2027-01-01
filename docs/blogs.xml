@@ -792,13 +792,5 @@
       <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to check whether a field is a Normal field via AL (IsNormalField).As you might know, there are three field classes in Business Central: FieldClass Property But what if we want to check whether a field is a Normal…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
-    <item>
-      <title>Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself</title>
-      <link>https://katson.com/copilots-agents-bc-3-the-agenda-wont-build-itself/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=copilots-agents-bc-3-the-agenda-wont-build-itself</link>
-      <guid isPermaLink="false">d65c176d25810e178501c13723ca05ebad2a5349</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
-      <description>Four AL copilots that turn the Cronus Events brief into projects, sessions and an agenda in Business Central, with structured output and tool calling. The post Copilots &amp; Agents for BC #3: The Agenda Won’t Build Itself first appeared on Katson.com | MVP .</description>
-      <source url="https://katson.com/feed/">Katson.com</source>
-    </item>
   </channel>
 </rss>

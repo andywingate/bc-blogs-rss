@@ -1,10 +1,10 @@
 # Aggregator run
 
-Fetched 129 sources in 8.7s.
+Fetched 129 sources in 8.4s.
 
 | Output | Items | Sources OK |
 |---|---|---|
-| blogs | 99 | 121/123 |
+| blogs | 98 | 121/123 |
 | learn | 98 | 2/2 |
 | github | 15 | 6/6 |
 
