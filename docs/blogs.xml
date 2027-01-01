@@ -744,13 +744,5 @@
       <description>Cumulative Update (December, 2026) for Microsoft Dynamics 365 Business Central is now released. BC29: CU02 Cloud (SaaS): Managing Production and Sandbox Environments in the Admin Center Version: W1 29.2 (Platform 29.0.59471.0 + Application 29.2.59433.59544) On-Premises: Update 29.2 for Microsoft…</description>
       <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
     </item>
-    <item>
-      <title>Business Skills en Business Central: enseñar a Copilot cómo trabaja nuestra empresa</title>
-      <link>https://javiarmesto.substack.com/p/business-skills-en-business-central</link>
-      <guid isPermaLink="false">c4502d16e81b43e29c9c7417de94fb7413f34e66</guid>
-      <pubDate>Fri, 11 Dec 2026 16:34:05 GMT</pubDate>
-      <description>La misma pregunta, dos respuestas distintas. Tres pruebas en Early Access y una reflexión sobre el control de los procesos.</description>
-      <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
-    </item>
   </channel>
 </rss>
