@@ -1276,12 +1276,11 @@
   "site": "https://www.wanamics.fr"
  },
  "https://www.youtube.com/feeds/videos.xml?channel_id=UC2SnEeamdCLN98MXFprKd_w": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 15,
-  "last_attempt": "2027-01-01T22:20:58Z",
   "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
   "last_error_at": "2027-01-01T22:20:58Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2027-01-01",
   "name": "saurav dhyani",
   "newest_item": "2026-10-09",
