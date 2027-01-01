@@ -154,11 +154,12 @@
   "site": "https://blog.wingate365.com/"
  },
  "https://businesscentralgeek.com/feed": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2027-01-01T19:19:51Z",
   "last_error": "SSLError: HTTPSConnectionPool(host='businesscentralgeek.com', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.",
-  "last_error_at": "2026-12-16T08:18:30Z",
-  "last_status": "ok",
+  "last_error_at": "2027-01-01T19:19:51Z",
+  "last_status": "error",
   "last_success": "2027-01-01",
   "name": "Business Central Geek",
   "newest_item": "2024-06-27",
