@@ -948,11 +948,11 @@
  },
  "https://thatnavguy.com/feed/": {
   "consecutive_failures": 0,
-  "item_count": 249,
+  "item_count": 250,
   "last_status": "ok",
   "last_success": "2027-01-01",
   "name": "That NAV Guy",
-  "newest_item": "2026-12-23",
+  "newest_item": "2027-01-01",
   "site": "https://thatnavguy.com/"
  },
  "https://thedynamicsexplorer.com/feed/": {
