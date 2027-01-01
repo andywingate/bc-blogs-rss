@@ -784,13 +784,5 @@
       <description>📄 Step-by-step guide: https://github.com/msangicode/connect-bc-mcp-to-claude In this video I connect the Microsoft Dynamics 365 Business Central MCP server to Claude, step by step. The same setup works on claude.ai and in Claude Desktop: add the connector once and it's available in both. What we…</description>
       <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCMZ2ZkBvwVc0hFXBJs7G36w">Tek Na Msangi</source>
     </item>
-    <item>
-      <title>Dynamics 365 Business Central: How to check whether a field is a Normal field via AL (IsNormalField)</title>
-      <link>https://yzhums.com/70625/</link>
-      <guid isPermaLink="false">58fa36fc74a4bfab0851483efb5e1ce6d04a6570</guid>
-      <pubDate>Fri, 11 Dec 2026 02:18:18 GMT</pubDate>
-      <description>Hi, Readers.Today I would like to share another mini tip about Business Central, how to check whether a field is a Normal field via AL (IsNormalField).As you might know, there are three field classes in Business Central: FieldClass Property But what if we want to check whether a field is a Normal…</description>
-      <source url="https://yzhums.com/feed/">Dynamics 365 Lab</source>
-    </item>
   </channel>
 </rss>
