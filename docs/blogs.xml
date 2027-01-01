@@ -768,13 +768,5 @@
       <description>Memory in Copilot Studio moved from preview to general availability in a batch of documentation dated November 18. Four new pages came with it. I read all four, and the limits are the part worth your time. That's not a complaint. A feature that remembers what your users tell it will end up in…</description>
       <source url="https://dynamicsgpblogster.blogspot.com/feeds/posts/default?alt=rss">The Dynamics GP Blogster</source>
     </item>
-    <item>
-      <title>The budget: the missing piece when we work with agents</title>
-      <link>https://techspheredynamics.com/2026/12/11/aldc-the-budget-for-agent-factories/</link>
-      <guid isPermaLink="false">841e60f9e252ca40c0e459e9a37e8ac66cb2d7c7</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-      <description>We stopped counting credits, but we did not stop consuming. In the previous post I described how ALDC moved from assisted agents to an agent factory. This is the piece that factory introduces and that I think matters most: giving a development job not only a what and a how, but also a budget. With…</description>
-      <source url="https://techspheredynamics.com/feed/">Tech Sphere Dynamics</source>
-    </item>
   </channel>
 </rss>
