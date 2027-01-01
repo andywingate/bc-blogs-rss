@@ -430,11 +430,11 @@
   "site": "https://github.com/waldo1001/waldo.BCObservatory/commits/main"
  },
  "https://ivansingleton.dev/category/business-central/feed/": {
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "item_count": 10,
-  "last_attempt": "2027-01-01T09:37:22Z",
+  "last_attempt": "2027-01-01T09:47:26Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2027-01-01T09:37:22Z",
+  "last_error_at": "2027-01-01T09:47:26Z",
   "last_status": "error",
   "last_success": "2027-01-01",
   "name": "Business Central - Ivan Singleton",
@@ -487,12 +487,11 @@
   "site": "https://katson.com"
  },
  "https://kimdandnavbc.com/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2027-01-01T09:37:22Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='kimdandnavbc.com', port=443): Read timed out. (read timeout=15)",
   "last_error_at": "2027-01-01T09:37:22Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2027-01-01",
   "name": "kimdandnavbc.com",
   "newest_item": "2026-12-15",
@@ -656,12 +655,11 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 2,
+  "consecutive_failures": 0,
   "item_count": 10,
-  "last_attempt": "2027-01-01T09:37:22Z",
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7f149428a150",
   "last_error_at": "2027-01-01T09:37:22Z",
-  "last_status": "error",
+  "last_status": "ok",
   "last_success": "2027-01-01",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
