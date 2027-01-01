@@ -1265,11 +1265,12 @@
   "site": "https://www.thedynamicsmindset.com/"
  },
  "https://www.wanamics.fr/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 503",
-  "last_error_at": "2027-01-01T03:41:59Z",
-  "last_status": "ok",
+  "last_attempt": "2027-01-01T18:13:44Z",
+  "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.wanamics.fr', port=443): Read timed out. (read timeout=15)",
+  "last_error_at": "2027-01-01T18:13:44Z",
+  "last_status": "error",
   "last_success": "2027-01-01",
   "name": "Wanamics",
   "newest_item": "2026-03-10",
