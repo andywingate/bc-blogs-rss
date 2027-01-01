@@ -654,11 +654,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 415",
-  "last_error_at": "2027-01-01T01:50:14Z",
-  "last_status": "ok",
+  "last_attempt": "2027-01-01T02:40:03Z",
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7f5a3fabee10",
+  "last_error_at": "2027-01-01T02:40:03Z",
+  "last_status": "error",
   "last_success": "2027-01-01",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
