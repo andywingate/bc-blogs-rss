@@ -784,13 +784,5 @@
       <description>Read an overview of the tasks necessary to set up, initialize, and configure Business Central to suit your needs.</description>
       <source url="https://learn.microsoft.com/api/search/rss?$filter=scopes%2fany(t%3A%20t%20eq%20%27dynamics365-bc-app%27)&amp;locale=en-us">Microsoft Learn - in dynamics365-bc-app</source>
     </item>
-    <item>
-      <title>Prepare for Major Updates with Preview Environments - Business Central</title>
-      <link>https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/preview-environments</link>
-      <guid isPermaLink="false">03ef0b5f54f65e3794394472a11e8c446a9397f0</guid>
-      <pubDate>Fri, 11 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Learn how to use Business Central preview sandboxes to test upcoming features and prepare for major updates, including early access update risks.</description>
-      <source url="https://docs.microsoft.com/api/search/rss?locale=en-us&amp;$filter=scopes/any(t:%20t%20eq%20%27BusinessCentral%27)">Microsoft Learn - in BusinessCentral</source>
-    </item>
   </channel>
 </rss>

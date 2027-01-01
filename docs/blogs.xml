@@ -6,8 +6,16 @@
     <description>D365 BC Blogs: merged and de-duplicated feed</description>
     <language>en</language>
     <atom:link href="https://andywingate.github.io/bc-blogs-rss/blogs.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 18:05:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:00:00 GMT</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Aardvark Labs Year End Review 2026-2027</title>
+      <link>https://aardvarklabs.blog/2027/01/01/aardvark-labs-year-end-review-2026-2027/</link>
+      <guid isPermaLink="false">6a0d242c173beec405b7c8c3202924a48c7a617a</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+      <description>Aardvark Labs reflects on a rewarding 2026 filled with blogging, videos, events, projects, and community connections. The blog welcomed over 28,000 visitors, while the new YouTube channel attracted more than 500 viewers. Conferences, exploration of AI and Business Central, and ongoing learning…</description>
+      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
+    </item>
     <item>
       <title>Happy New Year 2027</title>
       <link>http://mohana-dynamicsnav.blogspot.com/2026/12/happy-new-year-2027.html</link>
@@ -743,14 +751,6 @@
       <pubDate>Fri, 11 Dec 2026 16:27:06 GMT</pubDate>
       <description>ALDC y el jardín · 1/3. La persona decide qué se construye y firma el resultado.</description>
       <source url="https://javiarmesto.substack.com/feed">JAVIER ARMESTO</source>
-    </item>
-    <item>
-      <title>Business Central’s New Match Production Configuration Feature Explained</title>
-      <link>https://aardvarklabs.blog/2026/12/11/business-centrals-new-match-production-configuration-feature-explained/</link>
-      <guid isPermaLink="false">fd16302df937b8eb4a3a757465e22c3671d2cccd</guid>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
-      <description>Dynamics 365 Business Central’s Match Production Database Configuration feature lets sandbox environments temporarily mirror production-like database performance for more realistic testing. The configuration lasts 72 hours, triggers a restart, and can be used three times monthly. It supports…</description>
-      <source url="https://aardvarklabs.blog/feed/">Aardvark Labs</source>
     </item>
   </channel>
 </rss>
