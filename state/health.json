@@ -430,11 +430,12 @@
   "site": "https://github.com/waldo1001/waldo.BCObservatory/commits/main"
  },
  "https://ivansingleton.dev/category/business-central/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
+  "last_attempt": "2027-01-01T08:40:01Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2026-12-31T20:12:36Z",
-  "last_status": "ok",
+  "last_error_at": "2027-01-01T08:40:01Z",
+  "last_status": "error",
   "last_success": "2027-01-01",
   "name": "Business Central - Ivan Singleton",
   "newest_item": "2026-07-26",
