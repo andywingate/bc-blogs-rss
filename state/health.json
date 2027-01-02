@@ -430,11 +430,11 @@
   "site": "https://github.com/waldo1001/waldo.BCObservatory/commits/main"
  },
  "https://ivansingleton.dev/category/business-central/feed/": {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "item_count": 10,
-  "last_attempt": "2027-01-02T00:28:18Z",
+  "last_attempt": "2027-01-02T00:46:12Z",
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='ivansingleton.dev', port=443): Read timed out. (read timeout=15)",
-  "last_error_at": "2027-01-02T00:28:18Z",
+  "last_error_at": "2027-01-02T00:46:12Z",
   "last_status": "error",
   "last_success": "2027-01-01",
   "name": "Business Central - Ivan Singleton",
@@ -655,11 +655,12 @@
   "site": "https://msdyn365bc.blogspot.com/"
  },
  "https://msdynamicsblogs.com/feed/": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "item_count": 10,
-  "last_error": "HTTP 415",
-  "last_error_at": "2027-01-01T22:47:58Z",
-  "last_status": "ok",
+  "last_attempt": "2027-01-02T00:46:12Z",
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='msdynamicsblogs.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msdynamicsblogs.com', port=443) at 0x7f69f4ab1580",
+  "last_error_at": "2027-01-02T00:46:12Z",
+  "last_status": "error",
   "last_success": "2027-01-02",
   "name": "MS Dynamics Blogs (Dynamics Insights)",
   "newest_item": "2026-12-09",
