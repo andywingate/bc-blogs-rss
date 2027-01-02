@@ -728,13 +728,5 @@
       <description>Manual testing was the bottleneck in our Business Central development. Now Claude clicks through every task in the sandbox like a real user, tries to break it, and documents each run with screenshots.</description>
       <source url="https://aimeetsbc.com/rss.xml">ai meets bc</source>
     </item>
-    <item>
-      <title>Multi-entity architecture: designing coherence without erasing independence</title>
-      <link>https://www.linkedin.com/pulse/multi-entity-architecture-designing-coherence-without-alfredo-iorio-4y5te</link>
-      <guid isPermaLink="false">79bcc1147fb8a69a03fa6ee3b6bcd930ba557879</guid>
-      <pubDate>Sat, 12 Dec 2026 12:09:47 GMT</pubDate>
-      <description>How to design multi-entity architecture so each entity stays independent while the group can still operate as one.</description>
-      <source url="https://rss.app/feeds/Ao6sRNc2VZsjeNL5.xml">The Architecture of Business | LinkedIn</source>
-    </item>
   </channel>
 </rss>
